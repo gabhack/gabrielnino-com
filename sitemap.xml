@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://gabrielnino.com/</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://gabrielnino.com/libros/</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.95</priority></url>
+  <url><loc>https://gabrielnino.com/turing/</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://gabrielnino.com/blog/</loc><lastmod>2026-12-09</lastmod><changefreq>daily</changefreq><priority>0.95</priority></url>
+  <url><loc>https://gabrielnino.com/blog/production-mcp-servers-python-fastmcp-n8n-architecture/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://gabrielnino.com/blog/aws-dva-c03-vs-dva-c02-exam-changes-study-guide/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://gabrielnino.com/blog/aws-saa-c03-vpc-peering-transit-gateway-privatelink-traps/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://gabrielnino.com/blog/aws-dea-c01-glue-vs-emr-vs-athena-decision-matrix/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://gabrielnino.com/blog/aws-mla-c01-sagemaker-production-mlops-drift-playbook/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://gabrielnino.com/blog/aws-aif-c01-bedrock-rag-guardrails-exam-cheat-sheet/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://gabrielnino.com/blog/aws-clf-c02-shared-responsibility-billing-traps/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://gabrielnino.com/blog/aws-clf-c02-and-aif-c01-30-day-dual-cert-roadmap/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://gabrielnino.com/blog/azure-ai-103-vs-ai-102-agentic-architecture-guide/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://gabrielnino.com/blog/azure-ai-901-study-guide-responsible-ai-fundamentals/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://gabrielnino.com/blog/google-cloud-generative-ai-leader-exam-blueprint/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://gabrielnino.com/blog/claude-certified-architect-ccar-f-agentic-systems-guide/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://gabrielnino.com/blog/mastering-claude-code-hooks-worktrees-headless-cicd/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://gabrielnino.com/blog/comptia-security-plus-sy0-801-pbq-strategy-guide/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://gabrielnino.com/blog/secuestraron-nuestro-aws-un-viernes-respuesta-incidentes-iam/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://gabrielnino.com/blog/de-mi-cliente-a-la-ia-del-demo-a-produccion-rentable/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://gabrielnino.com/blog/aws-finops-tres-asesinos-de-costo-en-cuentas-reales/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://gabrielnino.com/blog/comptia-secai-cy0-001-ai-security-owasp-llm-guide/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://gabrielnino.com/blog/llm-gateway-corporativo-amazon-bedrock-prompt-caching/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://gabrielnino.com/blog/arquitectura-saas-multi-tenant-aws-fargate-postgresql/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+</urlset>

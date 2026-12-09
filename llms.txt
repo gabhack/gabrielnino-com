@@ -1,0 +1,45 @@
+# Gabriel Niño — AWS Cloud & AI Architect · TuringTec S.A.S.
+
+> Personal hub, 38-edition Amazon KDP technical book catalog, TuringTec product ecosystem, and 100-article KDP SEO blog.
+
+- Homepage: https://gabrielnino.com/
+- Amazon Author Central: https://www.amazon.com/author/gabrieln
+- KDP Book Catalog: https://gabrielnino.com/libros/
+- Turing Ecosystem: https://gabrielnino.com/turing/
+- Blog (100-article 5-round hub): https://gabrielnino.com/blog/
+
+## Core Turing Initiatives
+- Turing Agentes: Empleados IA 24/7 por WhatsApp oficial con voz humana (https://turingagentes.com/)
+- CloudCert Lab: Simulador interactivo para 14 certificaciones Cloud, IA y Seguridad (https://gabhack.github.io/cloudcert-lab/)
+- Turing KDP Editorial: Editorial técnica independiente en Amazon Kindle, Paperback y Hardcover (https://www.amazon.com/author/gabrieln)
+- FerreteroIA: Mostrador inteligente por voz, texto y foto para ferreterías (https://turingagentes.com/blog/ferreteroia-agente-whatsapp-inventario-ferreterias-guia)
+- AWS Cloud & AI DevTools: 39 calculadoras y auditores gratuitos que corren 100% en tu navegador (https://gabhack.github.io/aws-cloud-tools/)
+- AWS & AI FinOps Guard: CLI + Servidor MCP + Extensión VS Code contra desperdicio en AWS (https://github.com/gabhack/aws-finops-guard)
+- AWS AI SaaS Terraform Starter: Arquitectura open-core lista para lanzar SaaS de IA en AWS (https://github.com/gabhack/aws-ai-saas-terraform-starter)
+- TuringTec Agent Studio & Kits: Sandboxes interactivos B2B, 15 workflows n8n y kits descargables (https://gabhack.github.io/turingtec-agent-studio/)
+- Apify Cloud & FinOps MCP Suite: 3 servidores MCP listos para Claude, Cursor y Windsurf (https://github.com/gabhack/apify-cloud-mcp-suite)
+- TuringPay: Pasarela universal de cobros multi-riel de TuringTec S.A.S. (https://checkout.wompi.co/l/VPOS_cgWIv3)
+- Suite SaaS · EstimationLab · NetERP · DocAI: Laboratorio de productos internos: cotización técnica, NL→SQL sobre ERP y crédito (https://gabbler407.gumroad.com/)
+- TuringTube & Academia (Udemy + BIT): 9 cursos en Udemy (2,340 preguntas), docencia universitaria y canales tech (https://www.youtube.com/@turingagentes)
+
+## Live Round 1 Articles
+- [Building Production MCP Servers with Python FastMCP and Self-Hosted n8n (Architecture Guide)](https://gabrielnino.com/blog/production-mcp-servers-python-fastmcp-n8n-architecture/) — Keyword: production MCP server python fastmcp n8n
+- [AWS DVA-C03 vs DVA-C02: Every Blueprint Change, New Serverless Trap, and 21-Day Study Plan](https://gabrielnino.com/blog/aws-dva-c03-vs-dva-c02-exam-changes-study-guide/) — Keyword: AWS DVA-C03 exam changes study guide
+- [AWS SAA-C03 Networking Masterclass: VPC Peering vs Transit Gateway vs PrivateLink](https://gabrielnino.com/blog/aws-saa-c03-vpc-peering-transit-gateway-privatelink-traps/) — Keyword: AWS SAA-C03 VPC peering vs Transit Gateway vs PrivateLink
+- [AWS DEA-C01 Data Engineering Blueprint: Glue vs EMR vs Athena vs Redshift Serverless](https://gabrielnino.com/blog/aws-dea-c01-glue-vs-emr-vs-athena-decision-matrix/) — Keyword: AWS DEA-C01 Glue vs EMR vs Athena
+- [Passing AWS MLA-C01: SageMaker Pipelines, Model Monitor, and Feature Store in Real Production](https://gabrielnino.com/blog/aws-mla-c01-sagemaker-production-mlops-drift-playbook/) — Keyword: AWS MLA-C01 SageMaker MLOps study guide
+- [AWS AI Practitioner (AIF-C01) Cheat Sheet: Amazon Bedrock, RAG, Knowledge Bases, and Guardrails](https://gabrielnino.com/blog/aws-aif-c01-bedrock-rag-guardrails-exam-cheat-sheet/) — Keyword: AWS AIF-C01 Bedrock RAG Guardrails cheat sheet
+- [AWS Cloud Practitioner (CLF-C02): The 12 Billing, IAM, and Shared Responsibility Traps](https://gabrielnino.com/blog/aws-clf-c02-shared-responsibility-billing-traps/) — Keyword: AWS CLF-C02 exam traps shared responsibility billing
+- [How to Pass Both AWS CLF-C02 and AIF-C01 in 30 Days Using Active Recall](https://gabrielnino.com/blog/aws-clf-c02-and-aif-c01-30-day-dual-cert-roadmap/) — Keyword: pass AWS CLF-C02 and AIF-C01 together 30 days
+- [Microsoft Azure AI-103 Exam Guide: Building Production AI Apps & Agents on Azure AI Foundry](https://gabrielnino.com/blog/azure-ai-103-vs-ai-102-agentic-architecture-guide/) — Keyword: Microsoft Azure AI-103 exam guide AI Foundry agents
+- [Microsoft Azure AI-901 Study Guide: Responsible AI, Vision, NLP, and Azure OpenAI Scenarios](https://gabrielnino.com/blog/azure-ai-901-study-guide-responsible-ai-fundamentals/) — Keyword: Microsoft Azure AI-901 study guide practice questions
+- [Google Cloud Certified Generative AI Leader: Vertex AI, Gemini Grounding, and Enterprise ROI](https://gabrielnino.com/blog/google-cloud-generative-ai-leader-exam-blueprint/) — Keyword: Google Cloud Generative AI Leader exam guide
+- [Claude Certified Architect Foundations (CCAR-F): Agentic Loops, Tool Design, and MCP Mastery](https://gabrielnino.com/blog/claude-certified-architect-ccar-f-agentic-systems-guide/) — Keyword: Claude Certified Architect Foundations CCAR-F study guide
+- [Mastering Claude Code in Real Engineering Teams: CLAUDE.md, Security Hooks, and Git Worktrees](https://gabrielnino.com/blog/mastering-claude-code-hooks-worktrees-headless-cicd/) — Keyword: Claude Code CLAUDE.md hooks git worktrees CI CD
+- [CompTIA Security+ (SY0-801) V8 Blueprint: How to Crush the New Cloud, Zero Trust, and PBQ Scenarios](https://gabrielnino.com/blog/comptia-security-plus-sy0-801-pbq-strategy-guide/) — Keyword: CompTIA Security+ SY0-801 study guide PBQ examples
+- [Secuestraron nuestro AWS un viernes: las 6 acciones de contención en los primeros 15 minutos](https://gabrielnino.com/blog/secuestraron-nuestro-aws-un-viernes-respuesta-incidentes-iam/) — Keyword: respuesta a incidentes AWS credenciales filtradas IAM
+- [De mi cliente a la IA: por qué el 80% de los demos con LLMs mueren antes de facturar](https://gabrielnino.com/blog/de-mi-cliente-a-la-ia-del-demo-a-produccion-rentable/) — Keyword: arquitectura IA en produccion empresas costos RAG
+- [FinOps en AWS sin humo: cómo cazar los tres asesinos silenciosos de tu factura mensual](https://gabrielnino.com/blog/aws-finops-tres-asesinos-de-costo-en-cuentas-reales/) — Keyword: reducir costos AWS NAT Gateway EBS RDS FinOps
+- [CompTIA SecAI+ (CY0-001) Blueprint: Defending RAG, MCP Tools, and LLMs Against Prompt Injection](https://gabrielnino.com/blog/comptia-secai-cy0-001-ai-security-owasp-llm-guide/) — Keyword: CompTIA SecAI+ CY0-001 study guide AI security
+- [Cómo diseñar un LLM Gateway corporativo en Amazon Bedrock con Prompt Caching y control de gasto](https://gabrielnino.com/blog/llm-gateway-corporativo-amazon-bedrock-prompt-caching/) — Keyword: LLM Gateway Amazon Bedrock Prompt Caching arquitectura AWS
+- [Arquitectura SaaS Multi-Tenant en AWS: schema-per-tenant en PostgreSQL, Fargate y cero caídas](https://gabrielnino.com/blog/arquitectura-saas-multi-tenant-aws-fargate-postgresql/) — Keyword: arquitectura SaaS multi tenant AWS PostgreSQL Fargate
