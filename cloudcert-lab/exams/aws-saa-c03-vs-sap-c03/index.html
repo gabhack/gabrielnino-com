@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-density="comfortable">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AWS Solutions Architect Associate (SAA-C03) vs Professional (SAP-C03) (2026–2027): Cost, Difficulty &amp; Roadmap | CloudCert Lab</title>
+  <meta name="description" content="Compare AWS Certified Solutions Architect Associate (SAA-C03, $150, 130 min) vs Professional (SAP-C03, $300, 180 min, 5 new domains incl. Bedrock GenAI, VPC Lattice &amp; Fault Injection Service) with free mock exams." />
+  <link rel="canonical" href="https://gabrielnino.com/cloudcert-lab/exams/aws-saa-c03-vs-sap-c03/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="AWS SAA-C03 vs SAP-C03 (2026–2027): Associate vs Professional Solutions Architect" />
+  <meta property="og:description" content="Side-by-side comparison of AWS SAA-C03 and the new SAP-C03 Professional exam: exam length, fees, multi-account scope, GenAI/Bedrock additions &amp; free practice tests." />
+  <meta property="og:url" content="https://gabrielnino.com/cloudcert-lab/exams/aws-saa-c03-vs-sap-c03/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <script src="https://gumroad.com/js/gumroad.js" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CloudCert Lab", "item": "https://gabrielnino.com/cloudcert-lab/"}, {"@type": "ListItem", "position": 2, "name": "Exam Guides", "item": "https://gabrielnino.com/cloudcert-lab/exams/"}, {"@type": "ListItem", "position": 3, "name": "AWS SAA-C03 vs SAP-C03 (2026–2027)", "item": "https://gabrielnino.com/cloudcert-lab/exams/aws-saa-c03-vs-sap-c03/"}]}, {"@type": "Article", "headline": "AWS Solutions Architect Associate (SAA-C03) vs Professional (SAP-C03) (2026–2027): Cost, Difficulty & Roadmap", "description": "Complete side-by-side comparison of AWS Certified Solutions Architect Associate (SAA-C03) and Professional (SAP-C03).", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "CloudCert Lab"}, "mainEntityOfPage": "https://gabrielnino.com/cloudcert-lab/exams/aws-saa-c03-vs-sap-c03/"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need SAA-C03 before taking AWS SAP-C03?", "acceptedAnswer": {"@type": "Answer", "text": "AWS does not enforce formal prerequisites, so you can technically sit SAP-C03 directly. However, passing SAA-C03 first ($150) is strongly recommended—and passing SAP-C03 ($300) automatically renews your existing SAA-C03 certification for 3 more years."}}, {"@type": "Question", "name": "How much harder is AWS SAP-C03 than SAA-C03?", "acceptedAnswer": {"@type": "Answer", "text": "SAP-C03 is dramatically denser: 75 long multi-paragraph scenarios in 180 minutes ($300) focused on multi-account AWS Organizations, Control Tower, Transit Gateway/VPC Lattice, Fault Injection Service, and enterprise Amazon Bedrock/RAG architectures—compared to SAA-C03's 65 single-workload questions in 130 minutes ($150)."}}]}]}</script>
+  <script>
+    (function () {
+      var t = localStorage.getItem("cloudcert_theme");
+      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8NYSKT483"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Y8NYSKT483');
+    document.addEventListener('click', function(e){
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if(!a) return;
+      var h = a.getAttribute('href') || '';
+      if(h.includes('gumroad.com')) gtag('event', 'click_gumroad_checkout', {link_url: h});
+      else if(h.includes('amazon.com')) gtag('event', 'click_kdp_book', {link_url: h});
+    });
+  </script>
+</head>
+<body class="has-sticky-cro">
+  <div class="accent-bar" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-group" href="../../" style="text-decoration:none; color:inherit;">
+        <div class="brand-mark">CC</div>
+        <div>
+          <div class="brand-title">CloudCert Lab</div>
+          <div class="brand-sub">AWS · SAA-C03 vs SAP-C03 Architecture Path</div>
+        </div>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../../?exam=aws-sap-c03&amp;mode=study">Free SAP-C03 Qs</a>
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=aws-saa-c03-vs-sap-c03">Unlock 4,220 Qs ($19.99)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="exam-breadcrumb" aria-label="Breadcrumb">
+      <a href="../../">All 16 Cloud, AI &amp; Security Certs</a>
+      <span>/</span>
+      <a href="../">Exam Guides</a>
+      <span>/</span>
+      <span>AWS SAA-C03 vs SAP-C03 (2026–2027)</span>
+    </nav>
+
+    <section class="card hero">
+      <div>
+        <span class="badge badge-brand">AWS SOLUTIONS ARCHITECT PATH · 2026–2027</span>
+        <h1>AWS SAA-C03 vs SAP-C03: Associate vs Professional Solutions Architect</h1>
+        <p><strong>BLUF:</strong> <strong>AWS SAA-C03</strong> ($150, 65 Qs, 130 min) tests single-workload design across core AWS building blocks. <strong>AWS SAP-C03</strong> ($300, 75 dense multi-paragraph Qs, 180 min) tests enterprise multi-account governance, AWS Organizations/Control Tower, VPC Lattice, Fault Injection Service (FIS), and production Amazon Bedrock/RAG architectures across <strong>5 updated domains</strong>. Passing SAP-C03 automatically renews SAA-C03 for 3 years.</p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:0.55rem; min-width:235px;">
+        <a class="btn btn-primary" href="../../?exam=aws-saa-c03&amp;mode=study">Practice SAA-C03 Free (15 Qs) →</a>
+        <a class="btn" href="../../?exam=aws-sap-c03&amp;mode=study">Practice SAP-C03 Free (15 Qs)</a>
+        <a class="btn" href="../aws-sap-c02-vs-sap-c03/">SAP-C02 vs SAP-C03 Changes</a>
+        <a class="btn btn-ghost" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=aws-saa-c03-vs-sap-c03">Pro Vault — Both Exams ($19.99)</a>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:1.25rem; overflow-x:auto;">
+      <h2 style="margin:0 0 0.55rem; font-size:1.15rem;">Side-by-Side Comparison: AWS SAA-C03 vs SAP-C03</h2>
+      <table class="domain-table">
+        <thead>
+          <tr>
+            <th>Dimension</th>
+            <th>AWS SAA-C03 (Associate)</th>
+            <th>AWS SAP-C03 (Professional)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Exam Fee &amp; Duration</strong></td><td><strong>$150 USD</strong> · 130 min · 65 Qs</td><td><strong>$300 USD</strong> · 180 min · 75 Qs</td></tr>
+          <tr><td><strong>Scope</strong></td><td>Single-account multi-tier web, serverless &amp; DB workloads</td><td><strong>Multi-account enterprise governance</strong>, hybrid networking, migrations &amp; DR</td></tr>
+          <tr><td><strong>Key New 2026–2027 Tech</strong></td><td>Core VPC, EC2, RDS, S3, Lambda, CloudFront</td><td><strong>Amazon Bedrock RAG &amp; Guardrails</strong>, VPC Lattice, Fault Injection Service (FIS), Resilience Hub</td></tr>
+          <tr><td><strong>Auto-Renewal Benefit</strong></td><td>Valid 3 years</td><td>Valid 3 years + <strong>automatically renews SAA-C03</strong></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="cro-paywall">
+      <span class="badge badge-brand">ALL 16 CERTIFICATIONS · 4,220 PRO SCENARIOS · $19.99 ONE-TIME</span>
+      <h3>Unlock Both AWS SAA-C03 &amp; SAP-C03 Full Timed Mocks in One Vault</h3>
+      <p style="margin:0; color:var(--muted); font-size:var(--fs-sm);">
+        Skip paying $49.99 per course—get <strong>SAA-C03</strong>, <strong>SAP-C03</strong>, <strong>AIP-C01</strong>, <strong>DVA-C03</strong>, and 12 more AWS/Azure/GCP/CompTIA/Claude certifications (4,220 Qs + Offline HTML Simulator + 16-Cert Master Cheat Sheets PDF) for a single <strong>$19.99 USD</strong> payment.
+      </p>
+      <div style="display:flex; gap:0.65rem; flex-wrap:wrap; margin-top:0.9rem;">
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=aws-saa-c03-vs-sap-c03">Unlock Pro Vault ($19.99 One-Time) →</a>
+        <a class="btn" href="https://gabrielnino.com/aws-cloud-tools/tools/aws-eks-auto-mode-vs-karpenter-fargate-calculator/" target="_blank" rel="noopener">Free EKS Auto Mode vs Karpenter Calculator →</a>
+      </div>
+    </section>
+    <section class="kdp-cross-sell">
+      <div>
+        <span class="badge badge-info">Kindle Unlimited $0.00 · Companion Amazon Book</span>
+        <div style="font-weight:700; margin-top:0.3rem;">AWS Certified Solutions Architect Associate (SAA-C03) Practice Tests</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);">Lock down Associate mastery before SAP-C03 with 4 full practice exams on Kindle Unlimited ($0.00) or Paperback ($16.99).</div>
+      </div>
+      <a class="btn" href="https://www.amazon.com/dp/B0HRVB8PZ3" target="_blank" rel="noopener">View Book on Amazon (KU $0) →</a>
+    </section>
+
+    <footer class="seo-footer">
+      <div class="seo-footer-grid">
+        <div>
+          <h4>AWS Solutions Architect Guides</h4>
+          <ul>
+            <li><a href="../aws-saa-c03/">AWS SAA-C03 Practice Exam (260 Qs)</a></li>
+            <li><a href="../aws-sap-c03/">AWS SAP-C03 Practice Exam (260 Qs)</a></li>
+            <li><a href="../aws-sap-c02-vs-sap-c03/">AWS SAP-C02 vs SAP-C03 Blueprint</a></li>
+            <li><a href="../aws-aip-c01-vs-mla-c02/">AWS AIP-C01 vs MLA-C02</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Free AWS Architecture &amp; FinOps Calculators</h4>
+          <ul>
+            <li><a href="https://gabrielnino.com/aws-cloud-tools/tools/aws-eks-auto-mode-vs-karpenter-fargate-calculator/" target="_blank" rel="noopener">EKS Auto Mode vs Karpenter vs Fargate Calculator</a></li>
+            <li><a href="https://gabrielnino.com/aws-cloud-tools/tools/aws-vpc-lattice-vs-transit-gateway-privatelink-calculator/" target="_blank" rel="noopener">VPC Lattice vs Transit Gateway Calculator</a></li>
+            <li><a href="https://gabrielnino.com/aws-cloud-tools/" target="_blank" rel="noopener">All 60 Free AWS &amp; AI DevTools →</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="seo-footer-bottom">
+        <span>© 2026 CloudCert Lab by TuringTec · Updated 2026-12-13</span>
+        <span><a href="../../">Simulator Home</a> · <a href="../">All Exam Guides</a></span>
+      </div>
+    </footer>
+  </main>
+
+  <div class="sticky-cro-bar" role="region" aria-label="Pro Vault offer">
+    <div class="sticky-cro-inner">
+      <span><strong>Studying SAA-C03 or SAP-C03?</strong> Unlock 4,220 scenarios (16 certs + Master Cheat Sheets PDF) for $19.99 one-time.</span>
+      <a class="btn btn-primary btn-sm" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=sticky_bar&amp;utm_campaign=pro_vault_2026&amp;utm_content=aws-saa-c03-vs-sap-c03">Unlock Pro Vault ($19.99) →</a>
+    </div>
+  </div>
+</body>
+</html>

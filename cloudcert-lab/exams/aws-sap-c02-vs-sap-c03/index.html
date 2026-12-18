@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-density="comfortable">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AWS SAP-C02 vs SAP-C03 (Launched Nov 17, 2026): 5-Domain Blueprint &amp; Migration Guide | CloudCert Lab</title>
+  <meta name="description" content="Complete 2026–2027 guide to the new AWS Certified Solutions Architect – Professional (SAP-C03, launched Nov 17, 2026): 5 official domains (25%/25%/15%/15%/20%), Amazon Bedrock &amp; Agentic RAG, VPC Lattice, KMS post-quantum cryptography (ML-DSA/ML-KEM), AWS FIS, Resilience Hub &amp; free sample scenarios." />
+  <link rel="canonical" href="https://gabrielnino.com/cloudcert-lab/exams/aws-sap-c02-vs-sap-c03/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="AWS SAP-C02 vs SAP-C03 (Nov 2026): 5-Domain Blueprint &amp; Migration Guide" />
+  <meta property="og:description" content="New AWS SAP-C03 ($300, 75 Qs, 180 min, 720/1000 pass bar) expands from 4 to 5 domains with Bedrock Guardrails, VPC Lattice, post-quantum KMS, and AWS Resilience Hub." />
+  <meta property="og:url" content="https://gabrielnino.com/cloudcert-lab/exams/aws-sap-c02-vs-sap-c03/" />
+  <meta property="og:image" content="https://gabrielnino.com/cloudcert-lab/assets/og/aws-sap-c02-vs-sap-c03.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AWS SAP-C02 vs SAP-C03 (Nov 2026): 5-Domain Blueprint &amp; Migration Guide" />
+  <meta name="twitter:description" content="All 5 AWS SAP-C03 domains (25%/25%/15%/15%/20%), new GenAI/Resilience/Post-Quantum KMS services, and 3 Pro-level practice scenarios." />
+  <meta name="twitter:image" content="https://gabrielnino.com/cloudcert-lab/assets/og/aws-sap-c02-vs-sap-c03.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <script src="https://gumroad.com/js/gumroad.js" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CloudCert Lab", "item": "https://gabrielnino.com/cloudcert-lab/"}, {"@type": "ListItem", "position": 2, "name": "Exam Guides", "item": "https://gabrielnino.com/cloudcert-lab/exams/"}, {"@type": "ListItem", "position": 3, "name": "AWS SAP-C02 vs SAP-C03 (Nov 2026)", "item": "https://gabrielnino.com/cloudcert-lab/exams/aws-sap-c02-vs-sap-c03/"}]}, {"@type": "Article", "headline": "AWS SAP-C02 vs SAP-C03 (Launched Nov 17, 2026): 5-Domain Blueprint & Migration Guide", "description": "Complete 2026-2027 guide to AWS Certified Solutions Architect Professional SAP-C03: 5 official domains (25%/25%/15%/15%/20%), Bedrock RAG & Guardrails, VPC Lattice, post-quantum KMS, AWS FIS, and Route 53 ARC.", "dateModified": "2026-12-07", "author": {"@type": "Organization", "name": "CloudCert Lab"}, "mainEntityOfPage": "https://gabrielnino.com/cloudcert-lab/exams/aws-sap-c02-vs-sap-c03/"}, {"@type": "Course", "name": "AWS Solutions Architect & GenAI Professional (SAA-C03 + AIP-C01) Prep Track", "description": "Master the SAP-C03 5-domain blueprint with 260 SAA-C03 scenarios and 260 AWS GenAI Developer Pro (AIP-C01) scenarios covering Bedrock RAG, VPC Lattice, and resilience.", "url": "https://gabrielnino.com/cloudcert-lab/exams/aws-sap-c02-vs-sap-c03/", "provider": {"@type": "Organization", "name": "CloudCert Lab", "sameAs": "https://gabrielnino.com/cloudcert-lab/"}, "offers": [{"@type": "Offer", "category": "Free", "price": "0", "priceCurrency": "USD", "url": "https://gabrielnino.com/cloudcert-lab/?exam=aws-saa-c03&mode=study"}, {"@type": "Offer", "category": "Paid", "price": "19.99", "priceCurrency": "USD", "url": "https://gabbler407.gumroad.com/l/cloudcert-lab-pro"}]}, {"@type": "LearningResource", "@id": "https://gabrielnino.com/cloudcert-lab/exams/aws-sap-c02-vs-sap-c03/#guide", "name": "AWS SAP-C02 vs SAP-C03 Migration & 5-Domain Blueprint Guide", "description": "Side-by-side comparison of AWS Solutions Architect Professional SAP-C02 vs SAP-C03 (launched November 17, 2026) with 3 sample architectural scenarios.", "url": "https://gabrielnino.com/cloudcert-lab/exams/aws-sap-c02-vs-sap-c03/", "learningResourceType": "Exam Blueprint Guide", "educationalLevel": "Professional Certification", "isAccessibleForFree": true}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When did AWS SAP-C03 replace SAP-C02 and what is the exam format?", "acceptedAnswer": {"@type": "Answer", "text": "AWS Certified Solutions Architect - Professional (SAP-C03) launched live in production on November 17, 2026, replacing SAP-C02. The exam costs $300 USD, includes 75 questions (65 scored plus 10 unscored pilot questions), runs 180 minutes, and requires a scaled passing score of 720 out of 1000."}}, {"@type": "Question", "name": "What are the 5 official exam domains and weights in AWS SAP-C03?", "acceptedAnswer": {"@type": "Answer", "text": "SAP-C03 reorganizes the blueprint from 4 domains into 5 domains: Domain 1 Architecture Design and Implementation Built for the Cloud (25%), Domain 2 Security, Compliance, and Governance (25%), Domain 3 Cost-Optimized Architecture Design (15%), Domain 4 Resilience, Migration, and Business Continuity (15%), and Domain 5 Operational Excellence and Automation (20%)."}}, {"@type": "Question", "name": "What new AWS services and architectures were added in SAP-C03?", "acceptedAnswer": {"@type": "Answer", "text": "SAP-C03 adds Amazon Bedrock, RAG pipelines, Agentic workflows, and Bedrock Guardrails; AWS VPC Lattice and Amazon ECS Service Connect; post-quantum cryptography in AWS KMS (ML-DSA and ML-KEM); AI/ML inference cost optimization; and resilience engineering via AWS Fault Injection Service (FIS), AWS Resilience Hub, and Route 53 Application Recovery Controller (ARC), while retiring legacy IoT and WorkSpaces topics."}}]}]}</script>
+  <script>
+    (function () {
+      var t = localStorage.getItem("cloudcert_theme");
+      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8NYSKT483"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Y8NYSKT483');
+    document.addEventListener('click', function(e){
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if(!a) return;
+      var h = a.getAttribute('href') || '';
+      if(h.includes('gumroad.com')) gtag('event', 'click_gumroad_checkout', {link_url: h});
+      else if(h.includes('amazon.com')) gtag('event', 'click_kdp_book', {link_url: h});
+      else if(h.includes('udemy.com')) gtag('event', 'click_udemy_course', {link_url: h});
+    });
+  </script>
+</head>
+<body class="has-sticky-cro">
+  <div class="accent-bar" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-group" href="../../" style="text-decoration:none; color:inherit;">
+        <div class="brand-mark">CC</div>
+        <div>
+          <div class="brand-title">CloudCert Lab</div>
+          <div class="brand-sub">AWS · SAP-C02 vs SAP-C03 (Nov 2026 Launch)</div>
+        </div>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../../?exam=aws-saa-c03&amp;mode=study">Free SAA-C03 Qs</a>
+        <a class="btn" href="../aws-aip-c01/">Free AIP-C01 Pro Qs</a>
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=aws-sap-c02-vs-sap-c03" rel="noopener">Unlock 4,220 Qs ($19.99)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="exam-breadcrumb" aria-label="Breadcrumb">
+      <a href="../../">All 16 Cloud, AI &amp; Security Certs</a>
+      <span>/</span>
+      <a href="../">Exam Guides</a>
+      <span>/</span>
+      <span>AWS SAP-C02 vs SAP-C03 (Nov 2026)</span>
+    </nav>
+
+    <section class="card hero">
+      <div>
+        <span class="badge badge-brand">AWS PROFESSIONAL · LIVE SINCE NOV 17, 2026 · $300 EXAM</span>
+        <h1>AWS SAP-C02 vs SAP-C03 (2026–2027): Complete 5-Domain Blueprint &amp; Migration Guide</h1>
+        <p><strong>BLUF:</strong> AWS launched the live production <strong>Certified Solutions Architect – Professional (SAP-C03)</strong> exam on <strong>November 17, 2026</strong>, replacing SAP-C02. While exam length (<strong>75 questions · 65 scored + 10 unscored</strong>), time (<strong>180 minutes</strong>), passing bar (<strong>720/1000</strong>), and price (<strong>$300 USD</strong>) remain intact, SAP-C03 splits the blueprint into <strong>5 newly weighted domains</strong> and introduces <strong>Amazon Bedrock &amp; Agentic RAG</strong>, <strong>VPC Lattice</strong>, <strong>Post-Quantum KMS (ML-DSA / ML-KEM)</strong>, and <strong>AWS FIS / Resilience Hub / Route 53 ARC</strong>.</p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:0.55rem; min-width:240px;">
+        <a class="btn btn-primary" href="../../?exam=aws-saa-c03&amp;mode=study">Practice Architecture (SAA-C03 Free) →</a>
+        <a class="btn" href="../../?exam=aws-aip-c01&amp;mode=study">Practice GenAI Pro (AIP-C01 Free)</a>
+        <a class="btn" href="https://www.amazon.com/dp/B0HQZ2X6W8" target="_blank" rel="noopener">69 AWS Architecture Patterns Book</a>
+        <a class="btn btn-ghost" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=aws-sap-c02-vs-sap-c03" rel="noopener">Pro Vault — 4,220 Qs ($19.99)</a>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:1.25rem; overflow-x:auto;">
+      <h2 style="margin:0 0 0.45rem; font-size:1.15rem;">Official 5-Domain Blueprint: AWS SAP-C02 vs SAP-C03</h2>
+      <p style="margin:0 0 0.75rem; font-size:var(--fs-sm); color:var(--muted);">
+        Security &amp; Governance climbs into a dedicated 25% pillar, Operational Excellence expands to 20%, and Cost Optimization is broken out into its own 15% domain including GenAI inference FinOps.
+      </p>
+      <table class="domain-table">
+        <thead>
+          <tr>
+            <th>SAP-C03 Domain</th>
+            <th>SAP-C03 Weight (Nov 17, 2026)</th>
+            <th>Shift vs. SAP-C02 (4 Domains)</th>
+            <th>High-Yield Services &amp; New Exam Topics</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Domain 1: Architecture Design &amp; Implementation Built for the Cloud</strong></td>
+            <td><strong>25%</strong></td>
+            <td>Replaces Legacy Design for New Solutions (29%)</td>
+            <td>EventBridge cross-region/account routing, Step Functions, API Gateway, SQS/SNS, <strong>ECS Service Connect</strong>, EKS, <strong>AWS VPC Lattice</strong>, <strong>Amazon Bedrock &amp; Agentic RAG</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Domain 2: Security, Compliance &amp; Governance</strong></td>
+            <td><strong>25%</strong></td>
+            <td>Elevated into a standalone 25% Security pillar</td>
+            <td>AWS Organizations, Control Tower, cross-account IAM, ABAC, Bedrock Guardrails, <strong>Post-Quantum KMS (ML-DSA &amp; ML-KEM)</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Domain 3: Cost-Optimized Architecture Design</strong></td>
+            <td><strong>15%</strong></td>
+            <td>Separated from legacy Cost Control (~12.5%)</td>
+            <td>Savings Plans, RI, Spot, S3 storage tiers, Cost Explorer, Trusted Advisor, <strong>AI/ML token &amp; Bedrock inference cost optimization</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Domain 4: Resilience, Migration &amp; Business Continuity</strong></td>
+            <td><strong>15%</strong></td>
+            <td>Consolidates Migration (20%) + DR</td>
+            <td>Multi-Region active-active/passive, DMS, AWS Backup, <strong>AWS Fault Injection Service (FIS)</strong>, <strong>AWS Resilience Hub</strong>, <strong>Route 53 ARC</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Domain 5: Operational Excellence &amp; Automation</strong></td>
+            <td><strong>20%</strong></td>
+            <td>Expanded from Continuous Improvement (25% mixed)</td>
+            <td>Systems Manager Automation &amp; Patch Manager, CloudWatch, CloudTrail, OpenSearch, IaC pipelines, container/serverless observability</td>
+          </tr>
+          <tr>
+            <td><strong>Retired / De-emphasized Scope</strong></td>
+            <td><strong>Out of Scope</strong></td>
+            <td>Removed from SAP-C02</td>
+            <td>Legacy AWS IoT families, Amazon WorkSpaces, niche media services, and raw application/model-training code</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card" style="margin-top:1.25rem;">
+      <h2 style="margin:0 0 0.35rem; font-size:1.18rem;">3 Free SAP-C03 Architectural Scenarios (Pro-Level Explanations &amp; Exam Hacks)</h2>
+      <p style="margin:0 0 0.9rem; color:var(--muted); font-size:var(--fs-sm);">
+        Drill the exact architectural trade-offs introduced in November 2026: VPC Lattice multi-account service mesh, Route 53 ARC + AWS FIS chaos resilience, and post-quantum KMS governance.
+      </p>
+
+      <article class="sample-q">
+        <div class="q-meta">
+          <span class="badge badge-brand">SAP-C03 · Domain 1 (25%)</span>
+          <span class="badge badge-info">VPC Lattice + Cross-Account Mesh</span>
+        </div>
+        <div class="q-stem">
+          1. A global fintech operates 45 AWS accounts with overlapping VPC CIDR blocks across Amazon EKS clusters, Amazon ECS services using Service Connect, and AWS Lambda functions. Security architects require zero-trust service-to-service mTLS/IAM authentication, weighted canary traffic splitting, and unified access logging without deploying Transit Gateway peering or managing Envoy sidecars in every VPC. Which architecture satisfies these constraints with the least operational overhead?
+        </div>
+        <ul class="q-options">
+          <li><strong>A)</strong> Connect all 45 VPCs through AWS Transit Gateway, deploy an internal Network Load Balancer in each account, and configure Istio sidecar proxies across EKS and ECS tasks.</li>
+          <li><strong>B)</strong> Create an AWS VPC Lattice service network shared via AWS RAM across the 45 accounts, associate the VPCs and target groups (EKS, ECS, Lambda), and enforce IAM auth policies on the service network.</li>
+          <li><strong>C)</strong> Establish a full mesh of VPC Peering connections between accounts and run AWS App Mesh virtual gateways on Amazon EC2 instances.</li>
+          <li><strong>D)</strong> Expose every internal microservice through public Amazon API Gateway REST endpoints protected by AWS WAF and IP allowlists.</li>
+        </ul>
+        <details class="q-reveal">
+          <summary>Reveal Answer, Full Architectural Rationale &amp; Exam Hack</summary>
+          <div class="q-explain">
+            <p><strong>Correct Answer: B.</strong> <strong>AWS VPC Lattice</strong> natively handles overlapping VPC CIDR ranges, spans EKS, ECS, EC2, and Lambda targets uniformly at Layer 7, enforces IAM Auth Policies and weighted routing natively, and shares cleanly across multi-account Organizations via AWS Resource Access Manager (RAM) with zero sidecar management.</p>
+            <p><strong>Why others fail:</strong> Option A breaks on overlapping CIDRs and adds heavy Istio sidecar ops; Option C fails completely with overlapping CIDRs and requires O(n²) peering; Option D unnecessarily routes internal east-west traffic over public endpoints.</p>
+            <div class="q-hack"><strong>SAP-C03 Exam Hack:</strong> Overlapping VPC CIDRs + mixed compute (EKS + ECS + Lambda) + IAM service-to-service auth = <strong>AWS VPC Lattice + AWS RAM</strong>.</div>
+          </div>
+        </details>
+      </article>
+
+      <article class="sample-q">
+        <div class="q-meta">
+          <span class="badge badge-brand">SAP-C03 · Domain 4 (15%)</span>
+          <span class="badge badge-info">Route 53 ARC + AWS FIS</span>
+        </div>
+        <div class="q-stem">
+          2. An enterprise payment platform runs active-active across us-east-1 and us-west-2 with an RPO of under 5 seconds and RTO of under 2 minutes. Regulators require automated pre-failover readiness audits, safe zonal isolation that prevents split-brain writes during partial AZ degradation, and scheduled fault-injection drills that verify failover behavior in production. Which AWS combination should the Solutions Architect implement?
+        </div>
+        <ul class="q-options">
+          <li><strong>A)</strong> Configure Amazon Route 53 weighted routing with standard health checks and manually run AWS CloudFormation stack updates during quarterly disaster recovery meetings.</li>
+          <li><strong>B)</strong> Deploy Amazon Route 53 Application Recovery Controller (ARC) readiness checks and zonal shift/routing controls, manage recovery targets with AWS Resilience Hub, and run automated chaos experiments with AWS Fault Injection Service (FIS).</li>
+          <li><strong>C)</strong> Enable AWS Backup cross-region copy every 1 hour and restore Amazon RDS snapshots into us-west-2 only after an Amazon SNS alert fires.</li>
+          <li><strong>D)</strong> Move all workloads into a single Region with Multi-AZ Auto Scaling Groups and rely on AWS Trusted Advisor daily checks.</li>
+        </ul>
+        <details class="q-reveal">
+          <summary>Reveal Answer, Full Architectural Rationale &amp; Exam Hack</summary>
+          <div class="q-explain">
+            <p><strong>Correct Answer: B.</strong> <strong>Route 53 Application Recovery Controller (ARC)</strong> provides deterministic data-plane routing controls (avoiding split-brain control-plane dependencies during outages) and readiness checks, <strong>AWS Resilience Hub</strong> scores RTO/RPO posture continuously, and <strong>AWS FIS</strong> injects controlled faults to prove failover reliability.</p>
+            <p><strong>Why others fail:</strong> Option A relies on manual runbooks and lacks zonal isolation safety rules; Option C violates the &lt;5s RPO / &lt;2m RTO requirement (1h snapshots); Option D fails multi-Region availability requirements.</p>
+            <div class="q-hack"><strong>SAP-C03 Exam Hack:</strong> Multi-Region active-active + split-brain prevention + chaos verification = <strong>Route 53 ARC + AWS Resilience Hub + AWS FIS</strong>.</div>
+          </div>
+        </details>
+      </article>
+
+      <article class="sample-q">
+        <div class="q-meta">
+          <span class="badge badge-brand">SAP-C03 · Domain 2 &amp; 3 (40%)</span>
+          <span class="badge badge-info">Bedrock Guardrails + Inference FinOps</span>
+        </div>
+        <div class="q-stem">
+          3. A healthcare enterprise deploys an internal clinical summarization workflow using Amazon Bedrock across 12 business units. Compliance requires runtime PII redaction, prompt-injection blocking, and post-quantum-ready digital signatures on archived audit bundles in AWS KMS, while Finance demands a 50%+ cost reduction on repetitive 12,000-token clinical guideline prefixes sent in every request. Which design meets all requirements?
+        </div>
+        <ul class="q-options">
+          <li><strong>A)</strong> Train a custom foundation model from scratch on Amazon SageMaker EC2 P5 instances and disable all system-prompt prefixes.</li>
+          <li><strong>B)</strong> Route requests through Amazon Bedrock Guardrails (PII redaction + denied-topic/prompt-attack filters), enable Bedrock Prompt Caching for the shared 12K-token clinical prefix, and sign archived logs using AWS KMS ML-DSA asymmetric keys.</li>
+          <li><strong>C)</strong> Store clinical guidelines inside unencrypted Amazon S3 public buckets and rely on IAM user policies alone to prevent prompt injection inside LLM outputs.</li>
+          <li><strong>D)</strong> Purchase 24/7 Provisioned Throughput at peak capacity for all 12 business units even for sporadic batch summarization jobs.</li>
+        </ul>
+        <details class="q-reveal">
+          <summary>Reveal Answer, Full Architectural Rationale &amp; Exam Hack</summary>
+          <div class="q-explain">
+            <p><strong>Correct Answer: B.</strong> <strong>Amazon Bedrock Guardrails</strong> enforces runtime PII redaction and prompt-attack protection (which IAM alone cannot inspect), <strong>Bedrock Prompt Caching</strong> slashes input token cost and latency on repeated long prefixes, and <strong>AWS KMS ML-DSA</strong> provides NIST-standardized post-quantum digital signatures.</p>
+            <p><strong>Why others fail:</strong> Option A destroys ROI with unnecessary custom pre-training; Option C confuses IAM API auth with runtime LLM content inspection and violates encryption; Option D wastes budget on idle 24/7 throughput.</p>
+            <div class="q-hack"><strong>SAP-C03 Exam Hack:</strong> Long repeated LLM prefixes = <strong>Bedrock Prompt Caching</strong>; runtime PII/jailbreaks = <strong>Bedrock Guardrails</strong>; post-quantum KMS = <strong>ML-DSA / ML-KEM</strong>.</div>
+          </div>
+        </details>
+      </article>
+    </section>
+
+    <section class="cro-paywall">
+      <span class="badge badge-brand">PROTECT YOUR $300 SAP-C03 EXAM FEE · $19.99 ONE-TIME</span>
+      <h3>Master AWS Architecture + GenAI Pro Before Paying $300 at Pearson VUE</h3>
+      <p style="margin:0; color:var(--muted); font-size:var(--fs-sm);">
+        Overlap <strong>AWS SAA-C03 (260 architecture scenarios)</strong> + <strong>AWS AIP-C01 Pro (260 Bedrock/Agentic/FinOps scenarios)</strong> + <strong>9 more AWS, Azure AI-103 &amp; GCP certifications (4,220 Qs · 44 timed mocks + 275-Hack Cheat Sheets PDF)</strong> in the Pro Vault for a single <strong>$19.99 USD</strong> payment — saving <strong>93%</strong> vs. one $300 retake.
+      </p>
+      <div style="display:flex; gap:0.65rem; flex-wrap:wrap; margin-top:0.9rem;">
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=aws-sap-c02-vs-sap-c03" rel="noopener">Unlock All 4,220 Qs ($19.99 One-Time) →</a>
+        <a class="btn" href="../../?exam=aws-saa-c03&amp;mode=study">Free SAA-C03 Diagnostic (15 Qs)</a>
+        <a class="btn btn-ghost" href="https://www.udemy.com/course/aws-solutions-architect-associate-saa-c03-practice-exams-m/?couponCode=SAAC03DEC26&amp;referralCode=7A6DE3C64FBA7EF1F2F0" target="_blank" rel="noopener">Udemy SAA-C03 ($12.99 Launch Deal) →</a>
+      </div>
+    </section>
+
+    <section class="kdp-cross-sell">
+      <div>
+        <span class="badge badge-info">Amazon Hardcover &amp; Kindle · 68 Production Cloud Patterns</span>
+        <div style="font-weight:700; margin-top:0.3rem;">Companion Books: AWS SAA-C03 Architecture &amp; Exam Prep Guide (68 Patterns) + Practice Tests</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);">Master multi-account VPC, Bedrock, DR, and cost trade-offs offline on Kindle Unlimited ($0.00) or Hardcover.</div>
+      </div>
+      <a class="btn" href="https://www.amazon.com/dp/B0HQZ2X6W8" target="_blank" rel="noopener">View Architecture Guide →</a>
+    </section>
+
+    <section style="margin-top:1.6rem;">
+      <h2 style="margin:0 0 0.5rem; font-size:1.15rem;">Frequently Asked Questions — AWS SAP-C03</h2>
+      <div class="faq-item">
+        <h3>When did AWS SAP-C03 replace SAP-C02 and what is the exam format?</h3>
+        <p>AWS Certified Solutions Architect – Professional (SAP-C03) launched live in production on November 17, 2026, replacing SAP-C02. The exam costs $300 USD, includes 75 questions (65 scored plus 10 unscored pilot questions), runs 180 minutes, and requires a scaled passing score of 720 out of 1000.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What are the 5 official exam domains and weights in AWS SAP-C03?</h3>
+        <p>SAP-C03 reorganizes the blueprint from 4 domains into 5 domains: Domain 1 Architecture Design and Implementation Built for the Cloud (25%), Domain 2 Security, Compliance, and Governance (25%), Domain 3 Cost-Optimized Architecture Design (15%), Domain 4 Resilience, Migration, and Business Continuity (15%), and Domain 5 Operational Excellence and Automation (20%).</p>
+      </div>
+      <div class="faq-item">
+        <h3>Which CloudCert Lab banks give the best preparation for SAP-C03 right now?</h3>
+        <p>Combining <strong>AWS SAA-C03</strong> (core multi-VPC, HA, serverless, and cost trade-offs) with <strong>AWS AIP-C01 Pro</strong> (Amazon Bedrock, RAG, Agentic Guardrails, and LLM FinOps) covers both pillars of the new SAP-C03 blueprint inside one $19.99 Pro Vault.</p>
+      </div>
+    </section>
+
+    <footer class="seo-footer">
+      <div class="seo-footer-grid">
+        <div>
+          <h4>AWS Architecture &amp; Pro Exam Guides</h4>
+          <ul>
+            <li><a href="../aws-saa-c03/">AWS SAA-C03 Practice Exam (260 Qs)</a></li>
+            <li><a href="../aws-aip-c01/">AWS GenAI Developer Pro (AIP-C01) Practice Exam (260 Qs)</a></li>
+            <li><a href="../aws-aip-c01-guide/">AWS GenAI Developer Pro (AIP-C01) Complete Study Guide</a></li>
+            <li><a href="../aws-ans-c01-retirement-2026/">AWS ANS-C01 Retiring Dec 31, 2026 (Next Path)</a></li>
+            <li><a href="../aws-dva-c02-vs-dva-c03/">AWS DVA-C02 vs DVA-C03 (New Dec 2026)</a></li>
+            <li><a href="../aws-mla-c01-vs-mla-c02/">AWS MLA-C01 vs MLA-C02 (Bedrock MLOps)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Free Multi-Cloud Tools &amp; Resources</h4>
+          <ul>
+            <li><a href="../cloud-ai-exam-costs-passing-scores-2026/">Cloud &amp; AI Exam Costs, Passing Scores &amp; Retake Fees</a></li>
+            <li><a href="../cloud-cert-study-plan-generator-2026/">2026–2027 Interactive Study Plan Generator</a></li>
+            <li><a href="../free-cloud-ai-exam-cheat-sheet-2026/">Free 48-Hack Multi-Cloud Cheat Sheet</a></li>
+            <li><a href="https://github.com/gabhack/apify-cloud-mcp-suite" target="_blank" rel="noopener">Apify Cloud &amp; FinOps MCP Server Suite (GitHub)</a></li>
+            <li><a href="../../">CloudCert Lab Interactive Simulator</a></li>
+          </ul>
+        </div>
+      </div>
+      <div>Updated 2026-12-07 · CloudCert Lab Independent Practice Exam Simulator.</div>
+    </footer>
+  </main>
+
+  <aside class="sticky-cro-bar" aria-label="Quick exam actions">
+    <div class="sticky-cro-inner">
+      <div style="font-size:var(--fs-sm);">
+        <strong>AWS SAP-C03 ($300 Exam):</strong> Drill SAA-C03 + AIP-C01 Pro + all 16 certs (<strong>4,220 Qs for $19.99 once</strong>)
+      </div>
+      <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+        <a class="btn" href="../../?exam=aws-saa-c03&amp;mode=study">Start Free 15 Qs</a>
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=aws-sap-c02-vs-sap-c03" rel="noopener">Unlock 4,220 Qs ($19.99) →</a>
+      </div>
+    </div>
+  </aside>
+</body>
+</html>

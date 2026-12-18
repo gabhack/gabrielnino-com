@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-density="comfortable">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CompTIA Security+ (SY0-801) Free Practice Exam — 360 Scenarios &amp; PBQs (2026–2027) | CloudCert Lab</title>
+  <meta name="description" content="Practice CompTIA Security+ (SY0-801 V8) scenarios free: Zero Trust Architecture, Threat Intelligence, Cloud/Hybrid Security, SOC Operations &amp; PBQ-style cases." />
+  <link rel="canonical" href="https://gabrielnino.com/cloudcert-lab/exams/comptia-sy0-801/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="CompTIA Security+ (SY0-801) Free Practice Exam — 360 Scenarios &amp; PBQs (2026–2027)" />
+  <meta property="og:description" content="Practice CompTIA Security+ (SY0-801 V8) scenarios free: Zero Trust Architecture, Threat Intelligence, Cloud/Hybrid Security, SOC Operations &amp; PBQ-style cases." />
+  <meta property="og:url" content="https://gabrielnino.com/cloudcert-lab/exams/comptia-sy0-801/" />
+  <meta property="og:image" content="https://gabrielnino.com/cloudcert-lab/assets/og/home.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="CompTIA Security+ (SY0-801) Free Practice Exam — 360 Scenarios &amp; PBQs (2026–2027)" />
+  <meta name="twitter:description" content="Practice CompTIA Security+ (SY0-801 V8) scenarios free: Zero Trust Architecture, Threat Intelligence, Cloud/Hybrid Security, SOC Operations &amp; PBQ-style cases." />
+  <meta name="twitter:image" content="https://gabrielnino.com/cloudcert-lab/assets/og/home.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <script src="https://gumroad.com/js/gumroad.js" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CloudCert Lab", "item": "https://gabrielnino.com/cloudcert-lab/"}, {"@type": "ListItem", "position": 2, "name": "CompTIA SY0-801 Practice Exam", "item": "https://gabrielnino.com/cloudcert-lab/exams/comptia-sy0-801/"}]}, {"@type": "Course", "name": "CompTIA Security+ (SY0-801) Practice Exams 2026–2027", "description": "Practice CompTIA Security+ (SY0-801 V8) scenarios free: Zero Trust Architecture, Threat Intelligence, Cloud/Hybrid Security, SOC Operations & PBQ-style cases.", "url": "https://gabrielnino.com/cloudcert-lab/exams/comptia-sy0-801/", "provider": {"@type": "Organization", "name": "CloudCert Lab", "sameAs": "https://gabrielnino.com/cloudcert-lab/"}, "offers": [{"@type": "Offer", "category": "Free", "price": "0", "priceCurrency": "USD", "url": "https://gabrielnino.com/cloudcert-lab/?exam=comptia-sy0-801&mode=study"}, {"@type": "Offer", "category": "Paid", "price": "19.99", "priceCurrency": "USD", "url": "https://gabbler407.gumroad.com/l/cloudcert-lab-pro"}]}, {"@type": ["LearningResource", "Quiz"], "@id": "https://gabrielnino.com/cloudcert-lab/exams/comptia-sy0-801/#quiz", "name": "CompTIA SY0-801 Free Practice Test & Diagnostic", "description": "Practice CompTIA Security+ (SY0-801 V8) scenarios free: Zero Trust Architecture, Threat Intelligence, Cloud/Hybrid Security, SOC Operations & PBQ-style cases.", "url": "https://gabrielnino.com/cloudcert-lab/exams/comptia-sy0-801/", "learningResourceType": "Practice Test", "educationalLevel": "Professional Certification", "isAccessibleForFree": true, "educationalAlignment": {"@type": "AlignmentObject", "alignmentType": "educationalSubject", "targetName": "CompTIA Security+ (SY0-801) Official Exam Objectives"}, "hasPart": [{"@type": "Question", "name": "A global financial enterprise is transitioning from a perimeter VPN to a NIST SP 800-207 Zero Trust Architecture across hybrid cloud and branch offices. When an endpoint EDR agent reports suspicious process injection mid-session, the security architecture must evaluate updated risk telemetry, calculate a revised access decision, and immediately terminate the active tunnel to the treasury application. Which mapping of Zero Trust Control Plane and Data Plane components executes this sequence?", "acceptedAnswer": {"@type": "Answer", "text": "Option B: The Policy Engine evaluates telemetry to revoke authorization, the Policy Administrator signals session teardown in the Control Plane, and the Policy Enforcement Point terminates the connection in the Data Plane. — Option B is correct because in Zero Trust Architecture the Control Plane houses the Policy Engine (which computes trust and grant/revoke decisions) and the Policy Administrator (which establishes or tears down session pathways), while the Data Plane contains the Policy Enforcement Point that actually permits, monitors, or blocks user-to-resource traffic. Option A fails because it reverses the roles of the Policy Engine and Policy Enforcement Point. Option C fails because the Policy Administrator operates in the Control Plane and static IP allowlists violate Zero Trust continuous verification. Option D fails because caching trust for 24 hours creates an implicit trust window that ignores mid-session compromise."}}, {"@type": "Question", "name": "A regional hospital operates an MRI imaging console running an embedded operating system whose vendor prohibits third-party OS patching under FDA device certification rules. A newly disclosed network vulnerability affects the console's legacy SMB service. Because the primary patch control cannot be applied, the security architect places the console in an isolated VLAN with strict firewall allowlisting to only the PACS archive server and deploys an inline IPS signature blocking malformed SMB frames. What type of security control best describes this combined approach?", "acceptedAnswer": {"@type": "Answer", "text": "Option C: Compensating technical control. — Option C is correct because a compensating control provides alternative risk reduction when the primary control (vendor patching) is infeasible due to regulatory or technical constraints, and VLAN isolation plus inline IPS are technical controls. Option D fails because deterrent controls discourage attacks (such as warning banners or lighting) and managerial controls focus on governance policies rather than network appliances. Option A fails because directive controls mandate behavior via policies or signs rather than enforcing packet filtering. Option B fails because corrective controls restore systems after an incident and physical controls protect tangible facilities."}}, {"@type": "Question", "name": "An international commodities trading desk processes high-value electronic settlement instructions between partner banks. Regulators require that once a trader submits a settlement order, the platform must provide mathematical proof of the exact submitter identity and verify that the payload was unaltered in transit so neither party can later deny executing the order. Which security property and implementation satisfy this requirement?", "acceptedAnswer": {"@type": "Answer", "text": "Option A: Non-repudiation and integrity enforced through asymmetric digital signatures generated with the sender's private key and verified with their certificate. — Option A is correct because signing a cryptographic hash of the settlement payload with the sender's unique private key binds the message to the originator (non-repudiation) and exposes any tampering (integrity) when verified with the public key certificate. Option C fails because availability ensures uptime rather than proving transaction authorship. Option D fails because a shared symmetric key is known to both parties, allowing either side to forge a message and repudiate it. Option B fails because Base64 is reversible encoding, not cryptography, and offers zero integrity or non-repudiation."}}, {"@type": "Question", "name": "A telecommunications carrier is standardizing AAA administration across 400 core routers and switches. Security engineering requires that every individual CLI command executed by a network engineer be authorized separately before running, and that the entire authentication and authorization packet payload be encrypted across the management network. Which AAA protocol best meets both requirements?", "acceptedAnswer": {"@type": "Answer", "text": "Option D: TACACS+ over TCP port 49 with per-command authorization enabled. — Option D is correct because TACACS+ separates authentication, authorization, and accounting cleanly, supports granular per-command CLI authorization on network infrastructure, and encrypts the entire packet body over reliable TCP port 49. Option A fails because RADIUS combines authentication and authorization, encrypts only the password attribute rather than the full payload, and lacks native per-command CLI granularity. Option B fails because plain LDAP on TCP 389 is unencrypted and is a directory protocol rather than a dedicated router command-authorization AAA server. Option C fails because Kerberos provides ticket-based authentication rather than granular per-command router CLI authorization."}}, {"@type": "Question", "name": "A healthcare SaaS provider is auditing its public TLS configuration after threat intelligence warns that adversaries are recording encrypted internet traffic today for future offline decryption. The security architect wants to ensure that even if a web server's long-term RSA private key is compromised next year, previously recorded HTTPS sessions remain mathematically undecryptable. Which configuration achieves this guarantee?", "acceptedAnswer": {"@type": "Answer", "text": "Option C: Enforce TLS 1.3 utilizing Ephemeral Elliptic Curve Diffie-Hellman (ECDHE) key exchange to guarantee Perfect Forward Secrecy. — Option C is correct because TLS 1.3 mandates ephemeral key exchange (ECDHE), generating unique per-session symmetric keys that are discarded immediately after the session closes; compromising the long-term server private key cannot reconstruct past session keys (Perfect Forward Secrecy). Option D fails because static RSA key exchange derives session keys directly from the long-term server private key, exposing all past recordings if that key leaks. Option A fails because 3DES-CBC is deprecated (vulnerable to Sweet32) and TLS compression enables CRIME attacks without providing forward secrecy. Option B fails because SHA-1 is cryptographically broken and static pre-shared keys destroy forward secrecy."}}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many free CompTIA Security+ (SY0-801) practice questions can I take right now?", "acceptedAnswer": {"@type": "Answer", "text": "You can review 5 full scenario-based questions on this page and launch our interactive 15-question SY0-801 Free Diagnostic in the simulator with zero sign-up. The Pro Vault unlocks all 4 full-length 90-question timed mocks (360 SY0-801 scenarios + 3,340 more across 15 other Cloud & AI certifications — 4,220 total)."}}, {"@type": "Question", "name": "What is the official passing score, time limit, and fee for CompTIA Security+ SY0-801?", "acceptedAnswer": {"@type": "Answer", "text": "CompTIA Security+ runs 90 minutes for up to 90 multiple-choice and PBQ questions, requires a scaled passing score of 750 out of 900 (~83%), and costs $404 USD per voucher."}}, {"@type": "Question", "name": "Does this SY0-801 bank cover PBQ-style scenarios and Zero Trust?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All 360 questions across 4 timed mocks cover NIST SP 800-207 Zero Trust Control/Data Plane splits, compensating controls, firewall/VLAN segmentation, EDR/SIEM/SOAR triage, and incident response."}}, {"@type": "Question", "name": "Is CloudCert Lab Pro a recurring subscription or a one-time payment?", "acceptedAnswer": {"@type": "Answer", "text": "It is a single one-time payment of $19.99 USD via Gumroad. It activates all 16 certifications (4,220 scenarios across 64 timed mock exams), includes the standalone Offline HTML bundle and Master Cheat Sheets PDF, and includes 2026–2027 updates."}}]}, {"@type": "EducationalOccupationalCredential", "name": "CompTIA SY0-801", "credentialCategory": "Professional Certification", "educationalLevel": "Core Cybersecurity", "identifier": "SY0-801", "recognizedBy": {"@type": "Organization", "name": "CompTIA", "url": "https://www.comptia.org/certifications/security"}, "url": "https://gabrielnino.com/cloudcert-lab/exams/comptia-sy0-801/"}]}</script>
+  <script>
+    (function () {
+      var t = localStorage.getItem("cloudcert_theme");
+      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8NYSKT483"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Y8NYSKT483');
+    document.addEventListener('click', function(e){
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if(!a) return;
+      var h = a.getAttribute('href') || '';
+      if(h.includes('gumroad.com')) gtag('event', 'click_gumroad_checkout', {link_url: h});
+      else if(h.includes('amazon.com')) gtag('event', 'click_kdp_book', {link_url: h});
+      else if(h.includes('udemy.com')) gtag('event', 'click_udemy_course', {link_url: h});
+    });
+  </script>
+</head>
+<body class="has-sticky-cro">
+  <div class="accent-bar" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-group" href="../../" style="text-decoration:none; color:inherit;">
+        <div class="brand-mark">CC</div>
+        <div>
+          <div class="brand-title">CloudCert Lab</div>
+          <div class="brand-sub">CompTIA · SY0-801 (2026–2027)</div>
+        </div>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../../?exam=comptia-sy0-801&amp;mode=study">Start Free 15 Qs</a>
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=comptia-sy0-801" rel="noopener">Unlock 4,220 Qs ($19.99)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="exam-breadcrumb" aria-label="Breadcrumb">
+      <a href="../../">All 16 Certifications</a>
+      <span>/</span>
+      <a href="../">Exam Guides</a>
+      <span>/</span>
+      <span>CompTIA SY0-801 Practice Exam</span>
+    </nav>
+
+    <section class="card hero">
+      <div>
+        <span class="badge badge-brand">COMPTIA SECURITY+ · SY0-801 (V8) · UPDATED 2026–2027</span>
+        <h1>CompTIA Security+ (SY0-801) Free Practice Exam — 360 Scenarios &amp; PBQs (2026–2027)</h1>
+        <p>Built for the latest CompTIA Security+ (SY0-801) exam objectives, this simulator trains you on NIST SP 800-207 Zero Trust Architecture, threat actor attribution, cryptographic controls, SIEM/SOAR SOC playbooks, and PBQ-style incident scenarios.</p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:0.55rem; min-width:235px;">
+        <a class="btn btn-primary" href="../../?exam=comptia-sy0-801&amp;mode=study">Launch Free 15-Q Simulator →</a>
+        <a class="btn" href="../../?exam=comptia-sy0-801&amp;mode=exam">Take Free Timed Diagnostic</a>
+        <a class="btn" href="../../?tool=calculator&amp;cert=comptia-sy0-801">Pass Readiness Calculator</a>
+        <a class="btn btn-ghost" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=comptia-sy0-801" rel="noopener">Unlock All 360 Qs + 13 Certs ($19.99)</a>
+      </div>
+    </section>
+
+    <section class="stats-grid" aria-label="Exam specifications">
+      <div class="stat-card">
+        <div class="stat-label">Exam Pacing</div>
+        <div class="stat-value">90 min</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Passing Benchmark</div>
+        <div class="stat-value">750 / 900 (~83%)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Full Pro Question Bank</div>
+        <div class="stat-value">360 Qs (4 Mocks)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Retake Protection</div>
+        <div class="stat-value">$404 Fee vs $19.99 (95% Off)</div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:1.25rem;">
+      <h2 style="margin:0 0 0.35rem; font-size:1.15rem;">Official CompTIA SY0-801 Blueprint Domains &amp; 2026–2027 Weights</h2>
+      <p style="margin:0 0 0.65rem; font-size:var(--fs-sm); line-height:1.55;">
+        <strong>Quick Answer:</strong> CompTIA Security+ (SY0-801) runs <strong>90 minutes</strong> with up to <strong>90 questions</strong> (including Performance-Based Questions / PBQs) and a <strong>750/900</strong> passing score ($404 USD). The highest-weighted domain is <strong>Security Operations (27%)</strong>, followed by <strong>Threats, Vulnerabilities, and Attacks (24%)</strong> and <strong>Security Architecture (19%)</strong>.
+      </p>
+      <p style="margin:0 0 0.75rem; color:var(--muted); font-size:var(--fs-sm);">4 Full-Length 90-Question Mock Tests (360 Scenarios + PBQ Cases) · Zero Trust, Threats, Security Architecture &amp; SOC Ops</p>
+      <table class="domain-table">
+        <thead><tr><th>Domain</th><th>Scored Exam Objective Area (2026–2027 Official Weight)</th></tr></thead>
+        <tbody><tr><td><strong>Domain 1</strong></td><td>Domain 1: General Security Concepts (16%)</td></tr><tr><td><strong>Domain 2</strong></td><td>Domain 2: Threats, Vulnerabilities, and Attacks (24%)</td></tr><tr><td><strong>Domain 3</strong></td><td>Domain 3: Security Architecture (19%)</td></tr><tr><td><strong>Domain 4</strong></td><td>Domain 4: Security Operations (27%)</td></tr><tr><td><strong>Domain 5</strong></td><td>Domain 5: Security Program Management and Oversight (14%)</td></tr></tbody>
+      </table>
+    </section>
+
+    <section style="margin-top:1.5rem;">
+      <h2 style="margin:0 0 0.35rem; font-size:1.2rem;">5 Free SY0-801 Scenario-Based Sample Questions (With Explanations &amp; Exam Hacks)</h2>
+      <p style="margin:0 0 0.75rem; color:var(--muted); font-size:var(--fs-sm);">
+        Test yourself on real production-grade scenarios below, or <a href="../../?exam=comptia-sy0-801&amp;mode=study">launch the interactive 15-question simulator</a> for live timing and domain analytics.
+      </p>
+      <article class="seo-sample-q">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.55rem;">
+            <span class="badge badge-info">Sample Q1 · Domain 1: General Security Concepts (16%)</span>
+            <span class="badge badge-neutral">SINGLE-SELECT</span>
+          </div>
+          <p style="margin:0 0 0.5rem; font-weight:600;">A global financial enterprise is transitioning from a perimeter VPN to a NIST SP 800-207 Zero Trust Architecture across hybrid cloud and branch offices. When an endpoint EDR agent reports suspicious process injection mid-session, the security architecture must evaluate updated risk telemetry, calculate a revised access decision, and immediately terminate the active tunnel to the treasury application. Which mapping of Zero Trust Control Plane and Data Plane components executes this sequence?</p>
+          <ol type="A"><li><strong>A.</strong> The Policy Enforcement Point calculates trust scores in the Control Plane while the Policy Engine forwards application packets in the Data Plane.</li><li><strong>B.</strong> The Policy Engine evaluates telemetry to revoke authorization, the Policy Administrator signals session teardown in the Control Plane, and the Policy Enforcement Point terminates the connection in the Data Plane.</li><li><strong>C.</strong> The Data Plane Policy Administrator evaluates endpoint risk while the Control Plane firewall relies on static source IP allowlists.</li><li><strong>D.</strong> An implicit trust zone caches the initial SAML assertion for 24 hours so active TCP flows remain uninterrupted until scheduled re-authentication.</li></ol>
+          <details>
+            <summary>Reveal Verified Answer (B), Technical Explanation &amp; Exam Hack</summary>
+            <div style="margin-top:0.65rem; font-size:var(--fs-sm);">
+              <p style="margin:0 0 0.5rem;"><strong style="color:var(--success);">Correct Answer: Option B</strong></p>
+              <p style="margin:0;">Option B is correct because in Zero Trust Architecture the Control Plane houses the Policy Engine (which computes trust and grant/revoke decisions) and the Policy Administrator (which establishes or tears down session pathways), while the Data Plane contains the Policy Enforcement Point that actually permits, monitors, or blocks user-to-resource traffic. Option A fails because it reverses the roles of the Policy Engine and Policy Enforcement Point. Option C fails because the Policy Administrator operates in the Control Plane and static IP allowlists violate Zero Trust continuous verification. Option D fails because caching trust for 24 hours creates an implicit trust window that ignores mid-session compromise.</p>
+              <div class="usecase-callout"><strong>Production Use Case:</strong> Modern ZTNA deployments link EDR risk signals directly to the Policy Engine so compromised laptops lose application access within seconds.</div>
+              <div class="hack-callout"><strong>Exam Hack:</strong> Control Plane = Policy Engine (decides) + Policy Administrator (orchestrates); Data Plane = Policy Enforcement Point (enforces).</div>
+            </div>
+          </details>
+        </article><article class="seo-sample-q">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.55rem;">
+            <span class="badge badge-info">Sample Q2 · Domain 1: General Security Concepts (16%)</span>
+            <span class="badge badge-neutral">SINGLE-SELECT</span>
+          </div>
+          <p style="margin:0 0 0.5rem; font-weight:600;">A regional hospital operates an MRI imaging console running an embedded operating system whose vendor prohibits third-party OS patching under FDA device certification rules. A newly disclosed network vulnerability affects the console&#x27;s legacy SMB service. Because the primary patch control cannot be applied, the security architect places the console in an isolated VLAN with strict firewall allowlisting to only the PACS archive server and deploys an inline IPS signature blocking malformed SMB frames. What type of security control best describes this combined approach?</p>
+          <ol type="A"><li><strong>A.</strong> Directive operational control.</li><li><strong>B.</strong> Corrective physical control.</li><li><strong>C.</strong> Compensating technical control.</li><li><strong>D.</strong> Deterrent managerial control.</li></ol>
+          <details>
+            <summary>Reveal Verified Answer (C), Technical Explanation &amp; Exam Hack</summary>
+            <div style="margin-top:0.65rem; font-size:var(--fs-sm);">
+              <p style="margin:0 0 0.5rem;"><strong style="color:var(--success);">Correct Answer: Option C</strong></p>
+              <p style="margin:0;">Option C is correct because a compensating control provides alternative risk reduction when the primary control (vendor patching) is infeasible due to regulatory or technical constraints, and VLAN isolation plus inline IPS are technical controls. Option D fails because deterrent controls discourage attacks (such as warning banners or lighting) and managerial controls focus on governance policies rather than network appliances. Option A fails because directive controls mandate behavior via policies or signs rather than enforcing packet filtering. Option B fails because corrective controls restore systems after an incident and physical controls protect tangible facilities.</p>
+              <div class="usecase-callout"><strong>Production Use Case:</strong> Healthcare and OT/ICS environments rely heavily on compensating network segmentation and virtual patching when certified appliances cannot be modified.</div>
+              <div class="hack-callout"><strong>Exam Hack:</strong> Cannot apply primary patch -&gt; substitute with VLAN + IPS/WAF = Compensating technical control.</div>
+            </div>
+          </details>
+        </article><article class="seo-sample-q">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.55rem;">
+            <span class="badge badge-info">Sample Q3 · Domain 1: General Security Concepts (16%)</span>
+            <span class="badge badge-neutral">SINGLE-SELECT</span>
+          </div>
+          <p style="margin:0 0 0.5rem; font-weight:600;">An international commodities trading desk processes high-value electronic settlement instructions between partner banks. Regulators require that once a trader submits a settlement order, the platform must provide mathematical proof of the exact submitter identity and verify that the payload was unaltered in transit so neither party can later deny executing the order. Which security property and implementation satisfy this requirement?</p>
+          <ol type="A"><li><strong>A.</strong> Non-repudiation and integrity enforced through asymmetric digital signatures generated with the sender&#x27;s private key and verified with their certificate.</li><li><strong>B.</strong> Obfuscation enforced through Base64 encoding and private VLAN numbering.</li><li><strong>C.</strong> Availability enforced through active-active load balancers and RAID 10 storage arrays.</li><li><strong>D.</strong> Confidentiality enforced through symmetric AES-256 encryption using a single shared secret key known to both banks.</li></ol>
+          <details>
+            <summary>Reveal Verified Answer (A), Technical Explanation &amp; Exam Hack</summary>
+            <div style="margin-top:0.65rem; font-size:var(--fs-sm);">
+              <p style="margin:0 0 0.5rem;"><strong style="color:var(--success);">Correct Answer: Option A</strong></p>
+              <p style="margin:0;">Option A is correct because signing a cryptographic hash of the settlement payload with the sender&#x27;s unique private key binds the message to the originator (non-repudiation) and exposes any tampering (integrity) when verified with the public key certificate. Option C fails because availability ensures uptime rather than proving transaction authorship. Option D fails because a shared symmetric key is known to both parties, allowing either side to forge a message and repudiate it. Option B fails because Base64 is reversible encoding, not cryptography, and offers zero integrity or non-repudiation.</p>
+              <div class="usecase-callout"><strong>Production Use Case:</strong> Financial messaging networks and e-signature workflows rely on PKI digital signatures paired with immutable audit logs to establish legal non-repudiation.</div>
+              <div class="hack-callout"><strong>Exam Hack:</strong> Cannot deny sending + tamper proof = Non-repudiation via asymmetric digital signature (private key signs).</div>
+            </div>
+          </details>
+        </article><article class="seo-sample-q">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.55rem;">
+            <span class="badge badge-info">Sample Q4 · Domain 1: General Security Concepts (16%)</span>
+            <span class="badge badge-neutral">SINGLE-SELECT</span>
+          </div>
+          <p style="margin:0 0 0.5rem; font-weight:600;">A telecommunications carrier is standardizing AAA administration across 400 core routers and switches. Security engineering requires that every individual CLI command executed by a network engineer be authorized separately before running, and that the entire authentication and authorization packet payload be encrypted across the management network. Which AAA protocol best meets both requirements?</p>
+          <ol type="A"><li><strong>A.</strong> RADIUS over UDP port 1812 using PAP.</li><li><strong>B.</strong> LDAP over TCP port 389 with anonymous bind disabled.</li><li><strong>C.</strong> Kerberos v5 over UDP port 88 using single-factor tickets.</li><li><strong>D.</strong> TACACS+ over TCP port 49 with per-command authorization enabled.</li></ol>
+          <details>
+            <summary>Reveal Verified Answer (D), Technical Explanation &amp; Exam Hack</summary>
+            <div style="margin-top:0.65rem; font-size:var(--fs-sm);">
+              <p style="margin:0 0 0.5rem;"><strong style="color:var(--success);">Correct Answer: Option D</strong></p>
+              <p style="margin:0;">Option D is correct because TACACS+ separates authentication, authorization, and accounting cleanly, supports granular per-command CLI authorization on network infrastructure, and encrypts the entire packet body over reliable TCP port 49. Option A fails because RADIUS combines authentication and authorization, encrypts only the password attribute rather than the full payload, and lacks native per-command CLI granularity. Option B fails because plain LDAP on TCP 389 is unencrypted and is a directory protocol rather than a dedicated router command-authorization AAA server. Option C fails because Kerberos provides ticket-based authentication rather than granular per-command router CLI authorization.</p>
+              <div class="usecase-callout"><strong>Production Use Case:</strong> Carrier and enterprise NetOps teams use TACACS+ servers (such as Cisco ISE) to restrict junior engineers to read-only show commands while logging every change.</div>
+              <div class="hack-callout"><strong>Exam Hack:</strong> Per-command router CLI authorization + full packet encryption over TCP 49 = TACACS+.</div>
+            </div>
+          </details>
+        </article><article class="seo-sample-q">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.55rem;">
+            <span class="badge badge-info">Sample Q5 · Domain 1: General Security Concepts (16%)</span>
+            <span class="badge badge-neutral">SINGLE-SELECT</span>
+          </div>
+          <p style="margin:0 0 0.5rem; font-weight:600;">A healthcare SaaS provider is auditing its public TLS configuration after threat intelligence warns that adversaries are recording encrypted internet traffic today for future offline decryption. The security architect wants to ensure that even if a web server&#x27;s long-term RSA private key is compromised next year, previously recorded HTTPS sessions remain mathematically undecryptable. Which configuration achieves this guarantee?</p>
+          <ol type="A"><li><strong>A.</strong> Switch all HTTPS listeners from AES-GCM to 3DES in CBC mode with TLS session compression enabled.</li><li><strong>B.</strong> Use self-signed SHA-1 certificates with shared pre-shared symmetric keys stored in web server configuration files.</li><li><strong>C.</strong> Enforce TLS 1.3 utilizing Ephemeral Elliptic Curve Diffie-Hellman (ECDHE) key exchange to guarantee Perfect Forward Secrecy.</li><li><strong>D.</strong> Deploy TLS 1.2 with static RSA key exchange using a 4096-bit server certificate rotated every three years.</li></ol>
+          <details>
+            <summary>Reveal Verified Answer (C), Technical Explanation &amp; Exam Hack</summary>
+            <div style="margin-top:0.65rem; font-size:var(--fs-sm);">
+              <p style="margin:0 0 0.5rem;"><strong style="color:var(--success);">Correct Answer: Option C</strong></p>
+              <p style="margin:0;">Option C is correct because TLS 1.3 mandates ephemeral key exchange (ECDHE), generating unique per-session symmetric keys that are discarded immediately after the session closes; compromising the long-term server private key cannot reconstruct past session keys (Perfect Forward Secrecy). Option D fails because static RSA key exchange derives session keys directly from the long-term server private key, exposing all past recordings if that key leaks. Option A fails because 3DES-CBC is deprecated (vulnerable to Sweet32) and TLS compression enables CRIME attacks without providing forward secrecy. Option B fails because SHA-1 is cryptographically broken and static pre-shared keys destroy forward secrecy.</p>
+              <div class="usecase-callout"><strong>Production Use Case:</strong> Modern web gateways and CDNs enforce TLS 1.3 with ECDHE cipher suites to ensure Perfect Forward Secrecy by default.</div>
+              <div class="hack-callout"><strong>Exam Hack:</strong> Past captured traffic stays safe even if server private key leaks = Perfect Forward Secrecy (ECDHE / TLS 1.3).</div>
+            </div>
+          </details>
+        </article>
+    </section>
+
+    <section class="card" style="margin-top:1.5rem;">
+      <span class="badge badge-info">2026–2027 CHEAT SHEET PREVIEW (5 EXAM HACKS)</span>
+      <h2 style="margin:0.45rem 0 0.35rem; font-size:1.15rem;">Top SY0-801 Exam Traps &amp; Rapid-Fire Memory Hacks</h2>
+      <p style="margin:0 0 0.65rem; color:var(--muted); font-size:var(--fs-sm);">
+        Preview 5 high-yield SY0-801 elimination rules. Full Master Exam Hacks Cheat Sheets PDF included free inside the Pro Vault.
+      </p>
+      <div class="hack-callout" style="margin-top:0.6rem;">
+          <strong>Hack #1 (Domain 1: General Security Concepts (16%)):</strong> Control Plane = Policy Engine (decides) + Policy Administrator (orchestrates); Data Plane = Policy Enforcement Point (enforces).
+        </div><div class="hack-callout" style="margin-top:0.6rem;">
+          <strong>Hack #2 (Domain 1: General Security Concepts (16%)):</strong> Cannot apply primary patch -&gt; substitute with VLAN + IPS/WAF = Compensating technical control.
+        </div><div class="hack-callout" style="margin-top:0.6rem;">
+          <strong>Hack #3 (Domain 1: General Security Concepts (16%)):</strong> Cannot deny sending + tamper proof = Non-repudiation via asymmetric digital signature (private key signs).
+        </div><div class="hack-callout" style="margin-top:0.6rem;">
+          <strong>Hack #4 (Domain 1: General Security Concepts (16%)):</strong> Per-command router CLI authorization + full packet encryption over TCP 49 = TACACS+.
+        </div><div class="hack-callout" style="margin-top:0.6rem;">
+          <strong>Hack #5 (Domain 1: General Security Concepts (16%)):</strong> Past captured traffic stays safe even if server private key leaks = Perfect Forward Secrecy (ECDHE / TLS 1.3).
+        </div>
+    </section>
+
+    <section class="cro-paywall">
+      <span class="badge badge-brand">ALL 16 CERTIFICATIONS · $799+ VALUE → $19.99 (SAVE 97%)</span>
+      <h3>Protect Your $404 Exam Fee — Unlock All 360 SY0-801 Scenarios</h3>
+      <p style="margin:0; color:var(--muted); font-size:var(--fs-sm);">
+        Instead of paying <strong>$49.99 per course ($799+ total)</strong> or risking a <strong>$404 USD</strong> retake fee, get instant browser activation for all 4 timed 90-question SY0-801 exams <strong>plus 3,340 more scenarios across 15 Cloud &amp; AI certifications (4,220 scenarios · 64 mocks total)</strong>, the downloadable offline HTML pack, and the Master Cheat Sheets PDF for a single one-time payment of <strong>$19.99 USD</strong>.
+      </p>
+      <div style="display:flex; gap:0.65rem; flex-wrap:wrap; margin-top:0.9rem;">
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=comptia-sy0-801" rel="noopener">Unlock Pro Vault on Gumroad ($19.99 One-Time) →</a>
+        <a class="btn" href="../../?exam=comptia-sy0-801&amp;mode=study">Try 15 Questions Free First</a>
+        <a class="btn btn-ghost" href="../../?tool=calculator&amp;cert=comptia-sy0-801">Pass Readiness Calculator →</a>
+      </div>
+      <div class="cro-trust-row">
+        <span>✓ One-Time Payment ($0/month)</span>
+        <span>✓ Instant AES-256 Pro Key + Offline ZIP + Cheat Sheets PDF</span>
+        <span>✓ Lifetime 2026–2027 Updates</span>
+      </div>
+    </section>
+
+    <section class="kdp-cross-sell">
+      <div>
+        <span class="badge badge-info">Kindle Unlimited $0.00 · Companion Cloud &amp; Security Books</span>
+        <div style="font-weight:700; margin-top:0.3rem;">Companion Books on Amazon: Multi-Cloud, AI Security &amp; MCP Engineering Series</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);">Pair Security+ SY0-801 drills with our hands-on AWS, Azure, and self-hosted AI security guides on Kindle Unlimited ($0.00).</div>
+      </div>
+      <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+        <a class="btn btn-primary" href="https://www.amazon.com/dp/B0HTKF39YF" target="_blank" rel="noopener">Browse Series on Amazon (KU $0) →</a>
+        <a class="btn" href="https://www.amazon.com/author/gabrieln" target="_blank" rel="noopener">All Books →</a>
+      </div>
+    </section>
+
+    <section style="margin-top:1.75rem;">
+      <h2 style="margin:0 0 0.5rem; font-size:1.15rem;">Frequently Asked Questions — CompTIA SY0-801</h2>
+      <div class="faq-item">
+          <h3>How many free CompTIA Security+ (SY0-801) practice questions can I take right now?</h3>
+          <p>You can review 5 full scenario-based questions on this page and launch our interactive 15-question SY0-801 Free Diagnostic in the simulator with zero sign-up. The Pro Vault unlocks all 4 full-length 90-question timed mocks (360 SY0-801 scenarios + 3,340 more across 15 other Cloud &amp; AI certifications — 4,220 total).</p>
+        </div><div class="faq-item">
+          <h3>What is the official passing score, time limit, and fee for CompTIA Security+ SY0-801?</h3>
+          <p>CompTIA Security+ runs 90 minutes for up to 90 multiple-choice and PBQ questions, requires a scaled passing score of 750 out of 900 (~83%), and costs $404 USD per voucher.</p>
+        </div><div class="faq-item">
+          <h3>Does this SY0-801 bank cover PBQ-style scenarios and Zero Trust?</h3>
+          <p>Yes. All 360 questions across 4 timed mocks cover NIST SP 800-207 Zero Trust Control/Data Plane splits, compensating controls, firewall/VLAN segmentation, EDR/SIEM/SOAR triage, and incident response.</p>
+        </div><div class="faq-item">
+          <h3>Is CloudCert Lab Pro a recurring subscription or a one-time payment?</h3>
+          <p>It is a single one-time payment of $19.99 USD via Gumroad. It activates all 16 certifications (4,220 scenarios across 64 timed mock exams), includes the standalone Offline HTML bundle and Master Cheat Sheets PDF, and includes 2026–2027 updates.</p>
+        </div>
+    </section>
+
+    <footer class="seo-footer">
+      <div class="seo-footer-grid">
+        <div>
+          <h4>Explore Other Free 2026–2027 Practice Exams</h4>
+          <ul>
+            <li><a href="../comptia-sy0-801/">CompTIA Security+ (SY0-801) Practice Exam (360 Qs)</a></li>
+            <li><a href="../claude-ccar-f/">Claude Certified Architect Foundations (CCAR-F · 240 Qs)</a></li>
+            <li><a href="../comptia-secai-cy0-001/">CompTIA SecAI+ (CY0-001) AI Security (240 Qs)</a></li>
+            <li><a href="../azure-ai-103/">Microsoft Azure AI-103 Practice Exam (260 Qs)</a></li>
+            <li><a href="../aws-aip-c01/">AWS GenAI Developer Pro AIP-C01 Exam (260 Qs)</a></li>
+            <li><a href="../aws-dva-c03/">AWS DVA-C03 Practice Exam (260 Qs)</a></li>
+            <li><a href="../aws-saa-c03/">AWS SAA-C03 Practice Exam (260 Qs)</a></li>
+            <li><a href="../aws-aif-c01/">AWS AIF-C01 Practice Exam (260 Qs)</a></li>
+            <li><a href="../azure-ai-901/">Microsoft Azure AI-901 Practice Exam (260 Qs)</a></li>
+            <li><a href="../gcp-genai-leader/">Google Cloud GenAI Leader Practice Exam (260 Qs)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>2026–2027 Exam Comparisons &amp; Quick Links</h4>
+          <ul>
+            <li><a href="../cloud-cert-study-plan-generator-2026/">Interactive 2026–2027 Study Plan Generator</a></li>
+            <li><a href="../cloud-ai-exam-costs-passing-scores-2026/">Exam Costs, Passing Scores &amp; Retake Fees ($99–$404)</a></li>
+            <li><a href="../free-cloud-ai-exam-cheat-sheet-2026/">Free 48-Hack Multi-Cloud Exam Cheat Sheet</a></li>
+            <li><a href="../aws-ans-c01-retirement-2026/">AWS ANS-C01 Retirement Path (Dec 31, 2026)</a></li>
+            <li><a href="../../">CloudCert Lab Home (All 16 Simulators)</a></li>
+            <li><a href="../../?unlock=1">Activate Pro License Key</a></li>
+            <li><a href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=comptia-sy0-801" rel="noopener">Pro Vault — All 4,220 Questions ($19.99)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div>Updated 2026-12-09 · CloudCert Lab Independent Practice Exam Simulator.</div>
+    </footer>
+  </main>
+  <aside class="sticky-cro-bar" aria-label="Quick exam actions">
+    <div class="sticky-cro-inner">
+      <div style="font-size:var(--fs-sm);">
+        <strong>CompTIA SY0-801:</strong> 15 Free Qs online · 360 Pro Qs + 15 more certs for <strong>$19.99 once</strong>
+      </div>
+      <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+        <a class="btn" href="../../?exam=comptia-sy0-801&amp;mode=study">Start Free 15 Qs</a>
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=comptia-sy0-801" rel="noopener">Unlock 4,220 Qs ($19.99) →</a>
+      </div>
+    </div>
+  </aside>
+</body>
+</html>

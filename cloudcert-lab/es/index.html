@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light" data-density="comfortable">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CloudCert Lab en Español — Simulador de Exámenes Cloud, Security+ e IA (2026–2027)</title>
+  <meta name="description" content="Aprueba CompTIA Security+ SY0-801, CompTIA SecAI+, Claude CCAR-F, AWS (AIP-C01 Pro, DVA-C03, SAA-C03, AIF-C01, CLF-C02, MLA-C01, DEA-C01), Microsoft Azure (AI-103, AI-901) o Google Cloud GenAI Leader al primer intento. 240 preguntas gratis sin registro o 4,220 escenarios Pro (64 simulacros) por $19.99 pago único." />
+  <link rel="canonical" href="https://gabrielnino.com/cloudcert-lab/es/" />
+  <link rel="alternate" hreflang="en" href="https://gabrielnino.com/cloudcert-lab/" />
+  <link rel="alternate" hreflang="es" href="https://gabrielnino.com/cloudcert-lab/es/" />
+  <link rel="alternate" hreflang="x-default" href="https://gabrielnino.com/cloudcert-lab/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:title" content="CloudCert Lab en Español — Simulador Cloud, Security+ e IA (4,220 Escenarios)" />
+  <meta property="og:description" content="Practica 240 escenarios reales gratis sin crear cuenta en 16 certificaciones CompTIA, Claude AI, AWS, Azure y Google Cloud — o desbloquea los 64 simulacros Pro + ZIP Offline por $19.99 pago único." />
+  <meta property="og:url" content="https://gabrielnino.com/cloudcert-lab/es/" />
+  <meta property="og:image" content="https://gabrielnino.com/cloudcert-lab/assets/og/home.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="CloudCert Lab en Español — Simulador Cloud, Security+ e IA (2026–2027)" />
+  <meta name="twitter:description" content="16 blueprints oficiales 2026–2027: CompTIA Security+ SY0-801 y SecAI+, Claude CCAR-F, Azure AI-103 y AI-901, Google Cloud GenAI Leader y 9 exámenes AWS incl. AIP-C01 Pro y DVA-C03." />
+  <meta name="twitter:image" content="https://gabrielnino.com/cloudcert-lab/assets/og/home.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <script src="https://gumroad.com/js/gumroad.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://gabrielnino.com/cloudcert-lab/#website",
+        "url": "https://gabrielnino.com/cloudcert-lab/",
+        "name": "CloudCert Lab",
+        "inLanguage": ["en", "es"]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://gabrielnino.com/cloudcert-lab/#app",
+        "name": "CloudCert Lab — Simulador de Exámenes Cloud e IA (AWS, Azure y GCP)",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web Browser",
+        "inLanguage": "es",
+        "url": "https://gabrielnino.com/cloudcert-lab/es/",
+        "description": "Simulador interactivo de certificaciones Cloud, Seguridad e IA con 16 blueprints oficiales 2026-2027 de CompTIA (Security+ SY0-801, SecAI+ CY0-001), Anthropic Claude (CCAR-F), AWS (AIP-C01 Pro, DVA-C03, AIF-C01, MLA-C01, DEA-C01, DVA-C02, SAA-C03, CLF-C02), Microsoft Azure (AI-103, AI-901) y Google Cloud GenAI Leader. 240 preguntas gratis sin registro y Bóveda Pro de 4,220 escenarios por $19.99 pago único.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Diagnóstico Gratuito (240 Escenarios)",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Bóveda Pro Acceso Total (4,220 Escenarios · 64 Simulacros + PDF Exam Hacks + ZIP Offline)",
+            "price": "19.99",
+            "priceCurrency": "USD",
+            "url": "https://gabbler407.gumroad.com/l/cloudcert-lab-pro"
+          }
+        ]
+      },
+      {
+        "@type": "Course",
+        "name": "CloudCert Lab en Español — Preparación de Certificaciones Cloud, Seguridad e IA 2026–2027",
+        "description": "Simulador interactivo con 16 certificaciones oficiales 2026-2027 de CompTIA, Anthropic Claude, AWS, Microsoft Azure y Google Cloud: 240 preguntas gratis y 4,220 escenarios en la Bóveda Pro.",
+        "provider": {
+          "@type": "Organization",
+          "name": "CloudCert Lab",
+          "sameAs": "https://gabrielnino.com/cloudcert-lab/es/"
+        },
+        "hasCourseInstance": {
+          "@type": "CourseInstance",
+          "courseMode": "online",
+          "courseWorkload": "PT15H"
+        },
+        "offers": {
+          "@type": "Offer",
+          "category": "Paid",
+          "price": "19.99",
+          "priceCurrency": "USD",
+          "url": "https://gabbler407.gumroad.com/l/cloudcert-lab-pro"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "inLanguage": "es",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué certificaciones Cloud, Seguridad e IA incluye el simulador CloudCert Lab?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Incluye 16 certificaciones interactivas 2026-2027: CompTIA Security+ (SY0-801) y SecAI+ (CY0-001), Claude Certified Architect Foundations (CCAR-F), Microsoft Azure AI-103 y AI-901, Google Cloud Generative AI Leader y 9 exámenes oficiales de AWS (AIP-C01 Pro, DVA-C03 nuevo Dic 2026, AIF-C01, MLA-C01, DEA-C01, DVA-C02, SAA-C03 y CLF-C02) con 240 preguntas gratis y 4,220 escenarios en la Bóveda Pro."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿CloudCert Lab Pro es suscripción mensual o pago único?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Es un pago único de $19.99 USD en Gumroad (frente a $49.99 por cada curso individual o suscripciones de $29/mes), e incluye los 64 simulacros cronometrados, el simulador HTML offline ZIP y el PDF Maestro de Exam Hacks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿En qué idioma están las preguntas del examen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Toda la interfaz, navegación, calculadora de riesgo y guías funcionan en español, mientras las preguntas y nombres oficiales de servicios (Amazon Bedrock, Microsoft Foundry, IAM, Vertex AI) mantienen la nomenclatura técnica real en inglés para evitar traducciones confusas el día del examen."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem("cloudcert_theme");
+      if (savedTheme === "dark" || savedTheme === "light") {
+        document.documentElement.setAttribute("data-theme", savedTheme);
+      }
+      const savedDensity = localStorage.getItem("cloudcert_density");
+      if (savedDensity) {
+        document.documentElement.setAttribute("data-density", savedDensity);
+      }
+    })();
+  </script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8NYSKT483"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Y8NYSKT483');
+    document.addEventListener('click', function(e){
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if(!a) return;
+      var h = a.getAttribute('href') || '';
+      if(h.includes('gumroad.com')) gtag('event', 'click_gumroad_checkout', {link_url: h});
+      else if(h.includes('amazon.com')) gtag('event', 'click_kdp_book', {link_url: h});
+      else if(h.includes('udemy.com')) gtag('event', 'click_udemy_course', {link_url: h});
+    });
+  </script>
+</head>
+<body class="has-sticky-cro">
+  <div class="accent-bar" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-group" href="./" style="text-decoration:none; color:inherit;">
+        <div class="brand-mark">CC</div>
+        <div>
+          <div class="brand-title">CloudCert Lab</div>
+          <div class="brand-sub">AWS · Azure · GCP · CompTIA · Claude AI (2026–2027)</div>
+        </div>
+      </a>
+
+      <div class="topbar-actions">
+        <span class="badge badge-neutral">PLAN GRATIS (240 Preg.)</span>
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab_es&amp;utm_medium=es_landing&amp;utm_campaign=pro_vault_2026&amp;utm_content=home_es" rel="noopener">Desbloquear 4,220 Preg.</a>
+        <nav class="lang-switch" aria-label="Selector de idioma">
+          <a class="lang-pill" href="../" hreflang="en" rel="alternate">EN</a>
+          <a class="lang-pill active" href="./" hreflang="es" rel="alternate">ES</a>
+        </nav>
+        <button id="btnThemeEs" class="btn" type="button" title="Cambiar tema Claro/Oscuro">Tema</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="promoBannerEs" class="kdp-cross-sell" style="margin-top:0; margin-bottom:1rem; background:var(--brand-soft); border-color:var(--brand);">
+      <div>
+        <span class="badge badge-brand">BLUEPRINTS 2026–2027 · COMPTIA SY0-801 Y SECAI+ · CLAUDE CCAR-F · AZURE AI-103 · DVA-C03</span>
+        <div style="font-weight:700; margin-top:0.25rem;">Interfaz en español + terminología técnica oficial de AWS, Azure, GCP, CompTIA y Claude</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);">Abre cualquiera de las 16 certificaciones abajo con el simulador en español y preguntas reales sin crear cuenta.</div>
+      </div>
+      <a class="btn btn-primary" href="../?exam=comptia-sy0-801&amp;mode=study&amp;lang=es">Probar SY0-801 Gratis →</a>
+    </div>
+
+    <div class="card hero">
+      <div>
+        <span class="badge badge-brand">SIMULADOR MULTI-CLOUD, SEGURIDAD E IA 2026–2027 · SIN REGISTRO</span>
+        <h1>Aprueba tu Certificación Cloud, Seguridad o IA al Primer Intento — Sin Pagar Repeticiones Costosas</h1>
+        <p>
+          Entrena con <strong>4,220 preguntas basadas en escenarios reales</strong> en 16 certificaciones de AWS, Microsoft Azure, Google Cloud, CompTIA y Anthropic.
+          Empieza <strong>15 preguntas gratis por certificación al instante</strong> (240 gratis, cero tarjetas) con diagnóstico por dominio y Exam Hacks — o desbloquea los
+          <strong>64 simulacros cronometrados + ZIP Offline + PDF de Exam Hacks por $19.99 USD pago único</strong>.
+        </p>
+        <div class="hero-util-links">
+          <a href="../exams/free-cloud-ai-exam-cheat-sheet-2026/">Hoja Gratis de 48 Exam Hacks</a>
+          <a href="../?tool=calculator&amp;lang=es">Calculadora de Riesgo de Retake</a>
+          <a href="../exams/cloud-cert-study-plan-generator-2026/">Generador de Plan de Estudio 2026</a>
+          <a href="https://www.amazon.com/author/gabrieln" target="_blank" rel="noopener">Libros en Amazon Kindle (KU $0)</a>
+        </div>
+      </div>
+      <div class="hero-cta-box">
+        <a class="btn btn-primary" href="#catalogo-es">Probar 15 Preguntas Gratis Ahora →</a>
+        <a class="btn" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab_es&amp;utm_medium=es_landing&amp;utm_campaign=pro_vault_2026&amp;utm_content=home_es" rel="noopener">Desbloquear Bóveda Pro ($19.99 Único)</a>
+        <div class="hero-microcopy">✓ Sin crear cuenta para 240 preguntas gratis · ✓ Simulador Offline ZIP + PDF Exam Hacks</div>
+      </div>
+    </div>
+
+    <div class="trust-strip" aria-label="Ventajas del simulador">
+      <span class="trust-pill"><span class="trust-check">✓</span> 16 Blueprints Oficiales 2026–2027 (AWS · Azure · GCP · CompTIA · Claude)</span>
+      <span class="trust-pill"><span class="trust-check">✓</span> 4,220 Escenarios Reales · 64 Simulacros Cronometrados</span>
+      <span class="trust-pill"><span class="trust-check">✓</span> 240 Preguntas Gratis Sin Registro</span>
+      <span class="trust-pill"><span class="trust-check">✓</span> $19.99 Pago Único vs $99–$404 Retake Oficial</span>
+      <span class="trust-pill"><span class="trust-check">✓</span> Funciona Online + Simulador HTML Offline Incluido</span>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-label">Certificaciones Interactivas</div>
+        <div class="stat-value">16</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Escenarios de Práctica</div>
+        <div class="stat-value">4,220</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Simulacros Cronometrados</div>
+        <div class="stat-value">64</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Ahorro vs 16 Cursos Sueltos</div>
+        <div class="stat-value" style="color:var(--success);">97% OFF</div>
+      </div>
+    </div>
+
+    <!-- FILTERABLE CATALOG (ALL 16 CERTS STATICALLY RENDERED FOR GOOGLEBOT + ENHANCED WITH JS) -->
+    <div class="filter-bar" id="catalogo-es">
+      <div class="chip-group" role="tablist" aria-label="Filtrar por proveedor cloud">
+        <button class="chip active" data-vendor="ALL" type="button">Todos (16)</button>
+        <button class="chip" data-vendor="AWS" type="button">AWS (9)</button>
+        <button class="chip" data-vendor="Microsoft Azure" type="button">Microsoft Azure (3)</button>
+        <button class="chip" data-vendor="Google Cloud" type="button">Google Cloud</button>
+        <button class="chip" data-vendor="CompTIA" type="button">CompTIA (2)</button>
+        <button class="chip" data-vendor="Anthropic" type="button">Anthropic (1)</button>
+      </div>
+      <input id="searchInputEs" class="search-input" type="search" placeholder="Buscar SY0-801, CCAR-F, SecAI+, AI-103, AIP-C01..." aria-label="Buscar certificación" />
+    </div>
+
+    <div id="certsGridEs" class="certs-grid">
+      <article class="card cert-card" data-vendor="AWS" data-search="aws sap-c03 solutions architect professional control tower vpc lattice bedrock rag resilience">
+        <div>
+          <div class="cert-head"><span class="badge badge-brand">AWS · SAP-C03 Pro ($300)</span><span class="badge badge-neutral">15 Gratis / 260 Pro</span></div>
+          <h3 class="cert-title">AWS Solutions Architect – Professional (SAP-C03)</h3>
+          <p class="cert-sub">4 simulacros nivel Professional (260 escenarios) · Control Tower, VPC Lattice, Bedrock RAG, Resiliencia FIS y FinOps.</p>
+        </div>
+        <div>
+          <div class="cert-meta"><span>⏱ 180 min</span><span>🎯 Aprueba 75%</span><span>📝 4 Simulacros</span></div>
+          <div class="cert-actions" style="margin-top:0.8rem;">
+            <a class="btn btn-primary" href="../?exam=aws-sap-c03&amp;mode=study&amp;lang=es">Gratis (15 Preg.)</a>
+            <a class="btn" href="../?cert=aws-sap-c03&amp;lang=es">4 Simulacros →</a>
+            <a class="btn btn-ghost" href="../exams/aws-sap-c03/">Guía</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card cert-card" data-vendor="Microsoft Azure" data-search="microsoft azure ai-300 mlops genaiops foundry registry observability">
+        <div>
+          <div class="cert-head"><span class="badge badge-brand">Microsoft Azure · AI-300</span><span class="badge badge-neutral">15 Gratis / 260 Pro</span></div>
+          <h3 class="cert-title">Microsoft Azure AI-300 (MLOps &amp; GenAIOps)</h3>
+          <p class="cert-sub">4 simulacros de 65 preguntas (260 escenarios) · Azure ML Registries, Microsoft Foundry, Eval CI/CD y PTU.</p>
+        </div>
+        <div>
+          <div class="cert-meta"><span>⏱ 120 min</span><span>🎯 Aprueba 70%</span><span>📝 4 Simulacros</span></div>
+          <div class="cert-actions" style="margin-top:0.8rem;">
+            <a class="btn btn-primary" href="../?exam=azure-ai-300&amp;mode=study&amp;lang=es">Gratis (15 Preg.)</a>
+            <a class="btn" href="../?cert=azure-ai-300&amp;lang=es">4 Simulacros →</a>
+            <a class="btn btn-ghost" href="../exams/azure-ai-300/">Guía</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card cert-card" data-vendor="Microsoft Azure" data-search="microsoft azure ai-103 ai engineer agents microsoft foundry rag entra id">
+        <div>
+          <div class="cert-head"><span class="badge badge-brand">Microsoft Azure · AI-103</span><span class="badge badge-neutral">15 Gratis / 260 Pro</span></div>
+          <h3 class="cert-title">Microsoft Azure AI Engineer (AI-103 — Agents &amp; Foundry)</h3>
+          <p class="cert-sub">4 simulacros de 65 preguntas (260 escenarios) · Microsoft Foundry, AI Agents, RAG, Seguridad Entra ID y Evaluación.</p>
+        </div>
+        <div>
+          <div class="cert-meta"><span>⏱ 100 min</span><span>🎯 Aprueba 70%</span><span>📝 4 Simulacros</span></div>
+          <div class="cert-actions" style="margin-top:0.8rem;">
+            <a class="btn btn-primary" href="../?exam=azure-ai-103&amp;mode=study&amp;lang=es">Gratis (15 Preg.)</a>
+            <a class="btn" href="../?cert=azure-ai-103&amp;lang=es">4 Simulacros →</a>
+            <a class="btn btn-ghost" href="../exams/azure-ai-103/">Guía</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card cert-card" data-vendor="Microsoft Azure" data-search="microsoft azure ai-901 ai fundamentals foundry rag agents">
+        <div>
+          <div class="cert-head"><span class="badge badge-brand">Microsoft Azure · AI-901</span><span class="badge badge-neutral">15 Gratis / 260 Pro</span></div>
+          <h3 class="cert-title">Microsoft Azure AI Fundamentals (AI-901)</h3>
+          <p class="cert-sub">4 simulacros de 65 preguntas (260 escenarios) · Microsoft Foundry, Agentes IA, RAG e IA Responsable.</p>
+        </div>
+        <div>
+          <div class="cert-meta"><span>⏱ 90 min</span><span>🎯 Aprueba 70%</span><span>📝 4 Simulacros</span></div>
+          <div class="cert-actions" style="margin-top:0.8rem;">
+            <a class="btn btn-primary" href="../?exam=azure-ai-901&amp;mode=study&amp;lang=es">Gratis (15 Preg.)</a>
+            <a class="btn" href="../?cert=azure-ai-901&amp;lang=es">4 Simulacros →</a>
+            <a class="btn btn-ghost" href="../exams/azure-ai-901/">Guía</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card cert-card" data-vendor="Google Cloud" data-search="google cloud gcp genai leader gemini vertex ai agentspace">
+        <div>
+          <div class="cert-head"><span class="badge badge-brand">Google Cloud · GenAI Leader</span><span class="badge badge-neutral">15 Gratis / 260 Pro</span></div>
+          <h3 class="cert-title">Google Cloud Generative AI Leader (2026–2027)</h3>
+          <p class="cert-sub">4 simulacros completos (260 escenarios) · Gemini, Vertex AI, Grounding, Agentspace y Gobernanza IA.</p>
+        </div>
+        <div>
+          <div class="cert-meta"><span>⏱ 90 min</span><span>🎯 Aprueba 70%</span><span>📝 4 Simulacros</span></div>
+          <div class="cert-actions" style="margin-top:0.8rem;">
+            <a class="btn btn-primary" href="../?exam=gcp-genai-leader&amp;mode=study&amp;lang=es">Gratis (15 Preg.)</a>
+            <a class="btn" href="../?cert=gcp-genai-leader&amp;lang=es">4 Simulacros →</a>
+            <a class="btn btn-ghost" href="../exams/gcp-genai-leader/">Guía</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card cert-card" data-vendor="AWS" data-search="aws aip-c01 genai developer pro professional bedrock agents guardrails rag">
+        <div>
+          <div class="cert-head"><span class="badge badge-brand">AWS · AIP-C01 Pro</span><span class="badge badge-neutral">15 Gratis / 260 Pro</span></div>
+          <h3 class="cert-title">AWS Generative AI Developer Pro (AIP-C01)</h3>
+          <p class="cert-sub">4 simulacros nivel Professional (260 escenarios) · Amazon Bedrock RAG, Agents, Guardrails, FinOps y Seguridad.</p>
+        </div>
+        <div>
+          <div class="cert-meta"><span>⏱ 170 min</span><span>🎯 Aprueba 75%</span><span>📝 4 Simulacros</span></div>
+          <div class="cert-actions" style="margin-top:0.8rem;">
+            <a class="btn btn-primary" href="../?exam=aws-aip-c01&amp;mode=study&amp;lang=es">Gratis (15 Preg.)</a>
+            <a class="btn" href="../?cert=aws-aip-c01&amp;lang=es">4 Simulacros →</a>
+            <a class="btn btn-ghost" href="../exams/aws-aip-c01/">Guía</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card cert-card" data-vendor="AWS" data-search="aws dva-c03 developer associate dec 2026 q developer bedrock guardrails lambda">
+        <div>
+          <div class="cert-head"><span class="badge badge-brand">AWS · DVA-C03 (Nuevo Dic 2026)</span><span class="badge badge-neutral">15 Gratis / 260 Pro</span></div>
+          <h3 class="cert-title">AWS Developer Associate (DVA-C03)</h3>
+          <p class="cert-sub">4 simulacros de 65 preguntas (260 escenarios) · Serverless, Amazon Q Developer, Bedrock Guardrails y Testing.</p>
+        </div>
+        <div>
+          <div class="cert-meta"><span>⏱ 130 min</span><span>🎯 Aprueba 72%</span><span>📝 4 Simulacros</span></div>
+          <div class="cert-actions" style="margin-top:0.8rem;">
+            <a class="btn btn-primary" href="../?exam=aws-dva-c03&amp;mode=study&amp;lang=es">Gratis (15 Preg.)</a>
+            <a class="btn" href="../?cert=aws-dva-c03&amp;lang=es">4 Simulacros →</a>
+            <a class="btn btn-ghost" href="../exams/aws-dva-c03/">Guía</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card cert-card" data-vendor="AWS" data-search="aws aif-c01 ai practitioner bedrock sagemaker rag">
+        <div>
+          <div class="cert-head"><span class="badge badge-brand">AWS · AIF-C01</span><span class="badge badge-neutral">15 Gratis / 260 Pro</span></div>
+          <h3 class="cert-title">AWS Certified AI Practitioner (AIF-C01)</h3>
+          <p class="cert-sub">4 simulacros de 65 preguntas (260 escenarios) · Amazon Bedrock, SageMaker, RAG e IA Responsable.</p>
+        </div>
+        <div>
+          <div class="cert-meta"><span>⏱ 90 min</span><span>🎯 Aprueba 70%</span><span>📝 4 Simulacros</span></div>
+          <div class="cert-actions" style="margin-top:0.8rem;">
+            <a class="btn btn-primary" href="../?exam=aws-aif-c01&amp;mode=study&amp;lang=es">Gratis (15 Preg.)</a>
+            <a class="btn" href="../?cert=aws-aif-c01&amp;lang=es">4 Simulacros →</a>
+            <a class="btn btn-ghost" href="../exams/aws-aif-c01/">Guía</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card cert-card" data-vendor="AWS" data-search="aws saa-c03 solutions architect associate high availability security cost">
+        <div>
+          <div class="cert-head"><span class="badge badge-brand">AWS · SAA-C03</span><span class="badge badge-neutral">15 Gratis / 260 Pro</span></div>
+          <h3 class="cert-title">AWS Solutions Architect Associate (SAA-C03)</h3>
+          <p class="cert-sub">4 simulacros de 65 preguntas (260 escenarios) · Alta Disponibilidad, Seguridad, Rendimiento y Optimización de Costos.</p>
+        </div>
+        <div>
+          <div class="cert-meta"><span>⏱ 130 min</span><span>🎯 Aprueba 72%</span><span>📝 4 Simulacros</span></div>
+          <div class="cert-actions" style="margin-top:0.8rem;">
+            <a class="btn btn-primary" href="../?exam=aws-saa-c03&amp;mode=study&amp;lang=es">Gratis (15 Preg.)</a>
+            <a class="btn" href="../?cert=aws-saa-c03&amp;lang=es">4 Simulacros →</a>
+            <a class="btn btn-ghost" href="../exams/aws-saa-c03/">Guía</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card cert-card" data-vendor="AWS" data-search="aws mla-c01 machine learning engineer associate sagemaker pipelines mlops">
+        <div>
+          <div class="cert-head"><span class="badge badge-brand">AWS · MLA-C01</span><span class="badge badge-neutral">15 Gratis / 260 Pro</span></div>
+          <h3 class="cert-title">AWS Machine Learning Engineer Associate (MLA-C01)</h3>
+          <p class="cert-sub">4 simulacros de 65 preguntas (260 escenarios) · SageMaker Pipelines, Feature Store y MLOps en producción.</p>
+        </div>
+        <div>
+          <div class="cert-meta"><span>⏱ 130 min</span><span>🎯 Aprueba 72%</span><span>📝 4 Simulacros</span></div>
+          <div class="cert-actions" style="margin-top:0.8rem;">
+            <a class="btn btn-primary" href="../?exam=aws-mla-c01&amp;mode=study&amp;lang=es">Gratis (15 Preg.)</a>
+            <a class="btn" href="../?cert=aws-mla-c01&amp;lang=es">4 Simulacros →</a>
+            <a class="btn btn-ghost" href="../exams/aws-mla-c01/">Guía</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card cert-card" data-vendor="AWS" data-search="aws dea-c01 data engineer associate glue redshift kinesis iceberg lake formation">
+        <div>
+          <div class="cert-head"><span class="badge badge-brand">AWS · DEA-C01</span><span class="badge badge-neutral">15 Gratis / 260 Pro</span></div>
+          <h3 class="cert-title">AWS Data Engineer Associate (DEA-C01)</h3>
+          <p class="cert-sub">4 simulacros de 65 preguntas (260 escenarios) · Glue, Redshift, Kinesis, Apache Iceberg y Lake Formation.</p>
+        </div>
+        <div>
+          <div class="cert-meta"><span>⏱ 130 min</span><span>🎯 Aprueba 72%</span><span>📝 4 Simulacros</span></div>
+          <div class="cert-actions" style="margin-top:0.8rem;">
+            <a class="btn btn-primary" href="../?exam=aws-dea-c01&amp;mode=study&amp;lang=es">Gratis (15 Preg.)</a>
+            <a class="btn" href="../?cert=aws-dea-c01&amp;lang=es">4 Simulacros →</a>
+            <a class="btn btn-ghost" href="../exams/aws-dea-c01/">Guía</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card cert-card" data-vendor="AWS" data-search="aws dva-c02 developer associate lambda dynamodb api gateway sam x-ray">
+        <div>
+          <div class="cert-head"><span class="badge badge-brand">AWS · DVA-C02</span><span class="badge badge-neutral">15 Gratis / 260 Pro</span></div>
+          <h3 class="cert-title">AWS Developer Associate (DVA-C02)</h3>
+          <p class="cert-sub">4 simulacros de 65 preguntas (260 escenarios) · Lambda, DynamoDB, API Gateway, SAM y AWS X-Ray.</p>
+        </div>
+        <div>
+          <div class="cert-meta"><span>⏱ 130 min</span><span>🎯 Aprueba 72%</span><span>📝 4 Simulacros</span></div>
+          <div class="cert-actions" style="margin-top:0.8rem;">
+            <a class="btn btn-primary" href="../?exam=aws-dva-c02&amp;mode=study&amp;lang=es">Gratis (15 Preg.)</a>
+            <a class="btn" href="../?cert=aws-dva-c02&amp;lang=es">4 Simulacros →</a>
+            <a class="btn btn-ghost" href="../exams/aws-dva-c02/">Guía</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card cert-card" data-vendor="AWS" data-search="aws clf-c02 cloud practitioner iam billing security foundational">
+        <div>
+          <div class="cert-head"><span class="badge badge-brand">AWS · CLF-C02</span><span class="badge badge-neutral">15 Gratis / 260 Pro</span></div>
+          <h3 class="cert-title">AWS Certified Cloud Practitioner (CLF-C02)</h3>
+          <p class="cert-sub">4 simulacros de 65 preguntas (260 escenarios) · Conceptos Cloud, Seguridad IAM, Servicios Core y Facturación.</p>
+        </div>
+        <div>
+          <div class="cert-meta"><span>⏱ 90 min</span><span>🎯 Aprueba 70%</span><span>📝 4 Simulacros</span></div>
+          <div class="cert-actions" style="margin-top:0.8rem;">
+            <a class="btn btn-primary" href="../?exam=aws-clf-c02&amp;mode=study&amp;lang=es">Gratis (15 Preg.)</a>
+            <a class="btn" href="../?cert=aws-clf-c02&amp;lang=es">4 Simulacros →</a>
+            <a class="btn btn-ghost" href="../exams/aws-clf-c02/">Guía</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card cert-card" data-vendor="CompTIA" data-search="comptia security+ sy0-801 cybersecurity zero trust soc operations pbq">
+        <div>
+          <div class="cert-head"><span class="badge badge-brand">CompTIA · SY0-801</span><span class="badge badge-neutral">15 Gratis / 360 Pro</span></div>
+          <h3 class="cert-title">CompTIA Security+ (SY0-801) Practice Exams</h3>
+          <p class="cert-sub">4 simulacros de 90 preguntas (360 escenarios + casos PBQ) · Zero Trust, Amenazas, Arquitectura y Operaciones SOC.</p>
+        </div>
+        <div>
+          <div class="cert-meta"><span>⏱ 90 min</span><span>🎯 Aprueba 83%</span><span>📝 4 Simulacros</span></div>
+          <div class="cert-actions" style="margin-top:0.8rem;">
+            <a class="btn btn-primary" href="../?exam=comptia-sy0-801&amp;mode=study&amp;lang=es">Gratis (15 Preg.)</a>
+            <a class="btn" href="../?cert=comptia-sy0-801&amp;lang=es">4 Simulacros →</a>
+            <a class="btn btn-ghost" href="../exams/comptia-sy0-801/">Guía</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card cert-card" data-vendor="Anthropic" data-search="anthropic claude ccar-f certified architect foundations mcp agentic workflows">
+        <div>
+          <div class="cert-head"><span class="badge badge-brand">Anthropic · Claude CCAR-F</span><span class="badge badge-neutral">15 Gratis / 240 Pro</span></div>
+          <h3 class="cert-title">Claude Certified Architect – Foundations (CCAR-F)</h3>
+          <p class="cert-sub">4 simulacros de 60 preguntas (240 escenarios) · Arquitectura Agéntica, Claude Code, Prompting, MCP Tools y Contexto.</p>
+        </div>
+        <div>
+          <div class="cert-meta"><span>⏱ 90 min</span><span>🎯 Aprueba 72%</span><span>📝 4 Simulacros</span></div>
+          <div class="cert-actions" style="margin-top:0.8rem;">
+            <a class="btn btn-primary" href="../?exam=claude-ccar-f&amp;mode=study&amp;lang=es">Gratis (15 Preg.)</a>
+            <a class="btn" href="../?cert=claude-ccar-f&amp;lang=es">4 Simulacros →</a>
+            <a class="btn btn-ghost" href="../exams/claude-ccar-f/">Guía</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card cert-card" data-vendor="CompTIA" data-search="comptia secai+ cy0-001 ai security prompt injection adversarial ml grc">
+        <div>
+          <div class="cert-head"><span class="badge badge-brand">CompTIA · SecAI+ CY0-001</span><span class="badge badge-neutral">15 Gratis / 240 Pro</span></div>
+          <h3 class="cert-title">CompTIA SecAI+ (CY0-001) AI Cybersecurity</h3>
+          <p class="cert-sub">4 simulacros de 60 preguntas (240 escenarios + casos PBQ) · Seguridad de Sistemas IA, SOC asistido por IA y GRC.</p>
+        </div>
+        <div>
+          <div class="cert-meta"><span>⏱ 90 min</span><span>🎯 Aprueba 75%</span><span>📝 4 Simulacros</span></div>
+          <div class="cert-actions" style="margin-top:0.8rem;">
+            <a class="btn btn-primary" href="../?exam=comptia-secai-cy0-001&amp;mode=study&amp;lang=es">Gratis (15 Preg.)</a>
+            <a class="btn" href="../?cert=comptia-secai-cy0-001&amp;lang=es">4 Simulacros →</a>
+            <a class="btn btn-ghost" href="../exams/comptia-secai-cy0-001/">Guía</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- WHY IT WORKS -->
+    <section class="why-section" aria-labelledby="whyHeadingEs">
+      <span class="badge badge-brand">DISEÑADO PARA APROBAR AL PRIMER INTENTO</span>
+      <h2 id="whyHeadingEs" class="section-heading">Por Qué los Candidatos Eligen CloudCert Lab Frente a Suscripciones Mensuales</h2>
+      <div class="why-grid">
+        <div class="why-card">
+          <span class="badge badge-info">MODO EXAMEN + ESTUDIO</span>
+          <h3>Presión de Examen Real + Feedback Inmediato</h3>
+          <p>Alterna entre simulacros cronometrados de 65 preguntas (estilo Pearson VUE/PSI con banderas y mapa de preguntas) y Modo Estudio paso a paso.</p>
+        </div>
+        <div class="why-card">
+          <span class="badge badge-brand">EXAM HACKS</span>
+          <h3>Por Qué Gana la Correcta + Exam Hacks</h3>
+          <p>Cada escenario explica el criterio arquitectónico real, Production Use Cases y un Exam Hack directo para descartar trampas en segundos.</p>
+        </div>
+        <div class="why-card">
+          <span class="badge badge-warning">RADAR DE DOMINIOS</span>
+          <h3>Detector de Dominios Débiles + Scorecard PNG</h3>
+          <p>Identifica exactamente qué dominio del blueprint te hace reprobar, descarga tu tarjeta de resultados PNG y repite solo tus fallos con 1 clic.</p>
+        </div>
+        <div class="why-card">
+          <span class="badge badge-success">ONLINE + OFFLINE ZIP</span>
+          <h3>Simulador HTML Offline + Flashcards</h3>
+          <p>Repasa tarjetas de recuerdo activo en el celular o descomprime el simulador HTML portátil para vuelos y equipos sin internet.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-COLUMN PRICING COMPARISON -->
+    <section class="pricing-section" aria-labelledby="pricingHeadingEs">
+      <span class="badge badge-brand">PRECIO ÚNICO TRANSPARENTE · CERO SUSCRIPCIONES</span>
+      <h2 id="pricingHeadingEs" class="section-heading">Protege un Examen Oficial de $99–$404 USD por $19.99 Pago Único</h2>
+      <p style="margin:0; color:var(--muted); font-size:var(--fs-sm);">
+        Compara empezar gratis sin cuenta, pagar 16 cursos por separado ($799+ USD) o desbloquear hoy la Bóveda Pro completa 2026–2027.
+      </p>
+
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div>
+            <span class="badge badge-neutral">DIAGNÓSTICO GRATUITO</span>
+            <h3 style="margin:0.5rem 0 0; font-size:1.05rem;">Prueba Antes de Pagar</h3>
+            <div class="pricing-price">$0 <span>siempre · sin registro</span></div>
+            <ul class="pricing-list">
+              <li><span class="ok">✓</span><span>240 escenarios reales (15 gratis por examen)</span></li>
+              <li><span class="ok">✓</span><span>Modo Examen Cronometrado + Estudio + Flashcards</span></li>
+              <li><span class="ok">✓</span><span>Diagnóstico por Dominio + Scorecard PNG</span></li>
+              <li><span class="no">—</span><span>Bloqueado: 64 Simulacros completos (3,980 Pro)</span></li>
+              <li><span class="no">—</span><span>Bloqueado: ZIP Offline y PDF Maestro Exam Hacks</span></li>
+            </ul>
+          </div>
+          <a class="btn" href="#catalogo-es">Iniciar 15 Preguntas Gratis ↑</a>
+        </div>
+
+        <div class="pricing-card pricing-card--featured">
+          <div>
+            <span class="badge badge-warning">MEJOR VALOR · 97% OFF VS CURSOS SUELTOS</span>
+            <h3 style="margin:0.5rem 0 0; font-size:1.1rem;">Bóveda Pro Acceso Total</h3>
+            <div class="pricing-price" style="color:var(--brand);">$19.99 <span>pago único ($1.25/cert) · acceso 2026–2027</span></div>
+            <ul class="pricing-list">
+              <li><span class="ok">✓</span><span><strong>Las 16 Certificaciones Cloud, Seguridad e IA</strong> (CompTIA SY0-801 y SecAI+, Claude CCAR-F, Azure AI-103/901, GCP y 9 AWS)</span></li>
+              <li><span class="ok">✓</span><span><strong>4,220 Escenarios · 64 Simulacros Cronometrados</strong></span></li>
+              <li><span class="ok">✓</span><span><strong>Simulador HTML Offline ZIP</strong> para estudiar sin internet</span></li>
+              <li><span class="ok">✓</span><span><strong>PDF Maestro con Exam Hacks</strong> y reglas de descarte</span></li>
+              <li><span class="ok">✓</span><span>Entrega instantánea de licencia AES-256 · Cero cobros mensuales</span></li>
+            </ul>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:0.45rem;">
+            <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab_es&amp;utm_medium=es_landing&amp;utm_campaign=pro_vault_2026&amp;utm_content=home_es" rel="noopener">Desbloquear 4,220 Preguntas ($19.99) →</a>
+            <a class="btn btn-ghost" href="../?unlock=1&amp;lang=es">¿Ya tienes licencia? Activar en el Simulador</a>
+          </div>
+        </div>
+
+        <div class="pricing-card">
+          <div>
+            <span class="badge badge-info">ALTERNATIVA POR CURSO</span>
+            <h3 style="margin:0.5rem 0 0; font-size:1.05rem;">16 Cursos Sueltos / Suscripciones</h3>
+            <div class="pricing-price">$799+ <span>($49.99/curso o $29/mes)</span></div>
+            <ul class="pricing-list">
+              <li><span class="ok">✓</span><span>240–360 preguntas por curso individual en Udemy</span></li>
+              <li><span class="no">—</span><span>$49.99 por certificación comprada suelta (16 × $49.99)</span></li>
+              <li><span class="no">—</span><span>O plataformas de suscripción mensual ($348/año)</span></li>
+              <li><span class="no">—</span><span>Sin simulador HTML portátil offline</span></li>
+              <li><span class="ok">✓</span><span>¿Prefieres libros? Léelos GRATIS en Kindle Unlimited</span></li>
+            </ul>
+          </div>
+          <a class="btn" href="https://www.amazon.com/author/gabrieln" target="_blank" rel="noopener">Ver Libros en Amazon (KU $0) →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section" aria-labelledby="faqHeadingEs">
+      <span class="badge badge-neutral">PREGUNTAS FRECUENTES</span>
+      <h2 id="faqHeadingEs" class="section-heading">Licencia Sin Suscripción, Idioma del Examen y Modo Offline</h2>
+      <div class="faq-list">
+        <details class="faq-accordion" open>
+          <summary>¿Es un pago único de $19.99 USD o una suscripción mensual?</summary>
+          <div class="faq-body">
+            Es un <strong>pago único de $19.99 USD</strong> vía Gumroad, sin renovaciones automáticas ni cobros mensuales. Desbloqueas las <strong>16 certificaciones interactivas (4,220 preguntas · 64 simulacros completos)</strong>, el simulador HTML Offline ZIP y el PDF Maestro de Exam Hacks.
+          </div>
+        </details>
+        <details class="faq-accordion">
+          <summary>¿Por qué los escenarios técnicos mantienen los nombres oficiales en inglés?</summary>
+          <div class="faq-body">
+            Porque los exámenes oficiales de AWS, Microsoft Azure, Google Cloud, CompTIA y Anthropic utilizan nombres exactos de servicios y arquitecturas (Amazon Bedrock, Microsoft Foundry, IAM, Vertex AI, Zero Trust, MCP) cuya traducción literal suele confundir. En CloudCert Lab navegas, mides tu riesgo de retake y revisas la plataforma en español mientras entrenas con precisión técnica real.
+          </div>
+        </details>
+        <details class="faq-accordion">
+          <summary>¿Cómo activo mi licencia Pro AES-256 después de comprar en Gumroad?</summary>
+          <div class="faq-body">
+            Al instante recibirás en tu recibo de Gumroad tu <strong>Pro Access Key</strong> y los enlaces de descarga del ZIP offline y el PDF. Abre el simulador, pega la clave en <em>Desbloquear</em> y tu navegador descifra localmente los 64 exámenes sin necesidad de crear usuario ni contraseña.
+          </div>
+        </details>
+        <details class="faq-accordion">
+          <summary>¿También ofrecen automatización con agentes IA y FinOps para AWS?</summary>
+          <div class="faq-body">
+            Sí — visita <a href="https://turingagentes.com/studio/es/" target="_blank" rel="noopener">TuringTec Agent Studio en Español</a> para probar demos interactivos de agentes IA en WhatsApp, flujos n8n, extracción de facturas PDF a ERP y nuestra herramienta Open-Core de auditoría FinOps AWS.
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <footer class="seo-footer" aria-label="Guías de estudio y recursos">
+      <div class="seo-footer-grid">
+        <div>
+          <h4>Simulador y Guías IA / Multi-Cloud</h4>
+          <ul>
+            <li><a href="../exams/">Directorio Completo de 49 Guías y Herramientas</a></li>
+            <li><a href="../">CloudCert Lab in English (Simulator)</a></li>
+            <li><a href="../exams/databricks-genai-vs-snowflake-snowpro-genai/">Comparativa: Databricks GenAI vs Snowflake SnowPro Gen AI</a></li>
+            <li><a href="../exams/claude-ccar-f-vs-azure-ai-103-vs-aws-aip-c01/">Comparativa MCP y Agentes: Claude CCAR-F vs Azure AI-103 vs AWS AIP-C01</a></li>
+            <li><a href="../exams/aws-sap-c03-vs-dop-c02/">Comparativa AWS Pro: SAP-C03 vs DOP-C02</a></li>
+            <li><a href="../exams/kubernetes-cka-vs-aws-saa-c03/">Comparativa: Kubernetes CKA vs AWS SAA-C03</a></li>
+            <li><a href="../exams/aws-50-percent-voucher-snowball-calculator/">Calculadora: Ahorro 50% Vouchers AWS</a></li>
+            <li><a href="../exams/comptia-ai-security-roadmap-2026-2027/">Ruta CompTIA AI &amp; Security 2026–2027 (SY0-801, CS0-004, SecAI+, DataAI)</a></li>
+            <li><a href="../exams/comptia-sy0-801/">Simulador CompTIA Security+ (SY0-801 · 360 Preg.)</a></li>
+            <li><a href="../exams/comptia-sy0-701-vs-sy0-801/">Comparativa: CompTIA Security+ SY0-701 vs SY0-801</a></li>
+            <li><a href="../exams/comptia-cysa-cs0-003-vs-cs0-004/">Alerta: CompTIA CySA+ CS0-003 (22 Dic) vs CS0-004</a></li>
+            <li><a href="../exams/claude-ccar-f/">Simulador Claude Certified Architect (CCAR-F · 240 Preg.)</a></li>
+            <li><a href="../exams/comptia-secai-cy0-001/">Simulador CompTIA SecAI+ (CY0-001 · 240 Preg.)</a></li>
+            <li><a href="../exams/aws-sap-c03/">Simulador AWS Solutions Architect Pro (SAP-C03 · 260 Preg.)</a></li>
+            <li><a href="../exams/azure-ai-300/">Simulador Microsoft Azure AI-300 (MLOps &amp; GenAIOps)</a></li>
+            <li><a href="../exams/azure-ai-103/">Simulador Microsoft Azure AI-103 (AI &amp; Agents)</a></li>
+            <li><a href="../exams/azure-az-400-vs-az-401-2027/">Alerta: Azure AZ-400 vs AZ-401 y Renovación 2027</a></li>
+            <li><a href="../exams/aws-aip-c01/">Simulador AWS GenAI Developer Pro (AIP-C01)</a></li>
+            <li><a href="../?tool=calculator&amp;lang=es">Calculadora de Riesgo de Repetición</a></li>
+            <li><a href="../exams/free-cloud-ai-exam-cheat-sheet-2026/">Hoja Gratis de 48 Exam Hacks (2026–2027)</a></li>
+            <li><a href="../exams/cloud-cert-study-plan-generator-2026/">Generador de Plan de Estudio 2026–2027</a></li>
+            <li><a href="../exams/cloud-ai-exam-costs-passing-scores-2026/">Costos Oficiales y Puntajes Mínimos ($99–$300)</a></li>
+            <li><a href="../exams/cloud-ai-exam-glossary-2026/">Glosario de Trampas de Examen Cloud e IA</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Comparativas y Migraciones 2026–2027</h4>
+          <ul>
+            <li><a href="../exams/aws-ans-c01-retirement-2026/">Alerta: Retiro AWS ANS-C01 (31 Dic 2026 · Ruta Recomendada)</a></li>
+            <li><a href="../exams/aws-sap-c02-vs-sap-c03/">Comparativa: AWS SAP-C02 vs SAP-C03 (5 Dominios Nov 2026)</a></li>
+            <li><a href="../exams/aws-dva-c02-vs-dva-c03/">Comparativa: AWS DVA-C02 vs DVA-C03 (Dic 2026)</a></li>
+            <li><a href="../exams/aws-associate-certifications-comparison-2026/">Comparativa AWS Associate: SAA-C03 vs DVA-C03 vs DEA-C01 vs MLA-C01</a></li>
+            <li><a href="../exams/aws-clf-c02-vs-aif-c01-vs-saa-c03/">Comparativa: AWS CLF-C02 vs AIF-C01 vs SAA-C03 (¿Cuál Primero?)</a></li>
+            <li><a href="../exams/azure-ai-900-vs-ai-901/">Comparativa: Azure AI-900 vs AI-901</a></li>
+            <li><a href="../exams/azure-ai-102-vs-ai-103/">Comparativa: Azure AI-102 vs AI-103 (Foundry y Agentes)</a></li>
+            <li><a href="../exams/aws-mla-c01-vs-mla-c02/">Comparativa: AWS MLA-C01 vs MLA-C02 (Bedrock MLOps)</a></li>
+            <li><a href="../exams/aws-aip-c01-vs-mla-c02/">Comparativa: AWS AIP-C01 vs MLA-C02 (GenAI Pro vs ML)</a></li>
+            <li><a href="../exams/aws-aip-c01-guide/">Guía de Estudio: AWS GenAI Developer Pro (AIP-C01)</a></li>
+            <li><a href="../exams/ai-certifications-comparison-2026/">Azure AI-901 vs AWS AIF-C01 vs GCP GenAI Leader</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Bóveda Pro, Libros y Ecosistema TuringTec</h4>
+          <ul>
+            <li><a href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab_es&amp;utm_medium=es_landing&amp;utm_campaign=pro_vault_2026&amp;utm_content=home_es" rel="noopener">Desbloquear 4,220 Escenarios Pro ($19.99 Pago Único)</a></li>
+            <li><a href="https://www.amazon.com/dp/B0HV81FR33" target="_blank" rel="noopener">Libro Microsoft Azure AI-103 Practice Tests (KU $0)</a></li>
+            <li><a href="https://www.amazon.com/dp/B0HTKF39YF" target="_blank" rel="noopener">Manual: Building Production MCP Servers &amp; AI Agents (Python &amp; n8n · KU $0)</a></li>
+            <li><a href="https://www.amazon.com/dp/B0HTK8KRM5" target="_blank" rel="noopener">Libro AWS DVA-C03 Practice Tests (Nuevo Dic 2026 · KU $0)</a></li>
+            <li><a href="https://www.amazon.com/author/gabrieln" target="_blank" rel="noopener">Serie de Libros en Amazon Kindle (Gratis con KU)</a></li>
+            <li><a href="https://turingagentes.com/studio/es/" target="_blank" rel="noopener">TuringTec Agent Studio (Agentes IA B2B en Español)</a></li>
+            <li><a href="https://github.com/gabhack/aws-finops-guard" target="_blank" rel="noopener">AWS FinOps &amp; LLM Guard (CLI + MCP Open-Core)</a></li>
+            <li><a href="https://github.com/gabhack/apify-cloud-mcp-suite" target="_blank" rel="noopener">Suite Open-Source Apify Cloud &amp; FinOps MCP (GitHub)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        CloudCert Lab · Simulador independiente de preparación para certificaciones 2026–2027. No afiliado con Amazon Web Services, Microsoft ni Google Cloud.
+      </div>
+    </footer>
+  </main>
+
+  <aside class="sticky-cro-bar" aria-label="Acciones rápidas del simulador">
+    <div class="sticky-cro-inner">
+      <div style="font-size:var(--fs-sm);">
+        <strong>16 Certs · 4,220 Escenarios:</strong> 240 Preg. gratis · Bóveda Pro + ZIP Offline por <strong>$19.99 pago único</strong>
+      </div>
+      <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+        <a class="btn" href="#catalogo-es">Probar 15 Gratis</a>
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab_es&amp;utm_medium=sticky_bar&amp;utm_campaign=pro_vault_2026" rel="noopener">Desbloquear 4,220 ($19.99) →</a>
+      </div>
+    </div>
+  </aside>
+
+  <script>
+    (function () {
+      const promoEl = document.getElementById("promoBannerEs");
+      if (promoEl) {
+        const now = Date.now();
+        const dec6StartMs = Date.parse("2026-12-06T08:00:00Z");
+        const dec7EndMs = Date.parse("2026-12-08T08:00:00Z");
+        const dec9EndMs = Date.parse("2026-12-10T08:00:00Z");
+        if (now >= dec6StartMs && now < dec7EndMs) {
+          promoEl.innerHTML = `
+            <div>
+              <span class="badge badge-brand">PROMO GRATIS 48H (DIC 6–7) · $0.00 KINDLE · NUEVO AWS DVA-C03</span>
+              <div style="font-weight:700; margin-top:0.25rem;">El libro Kindle AWS Developer Associate (DVA-C03) está GRATIS ($0.00) hoy y mañana (260 escenarios + 150 Q&amp;As)</div>
+              <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="../?exam=aws-dva-c03&amp;mode=study&amp;lang=es">Probar DVA-C03 Gratis (15 Preg.)</a> · <a href="https://www.amazon.com/dp/B0HTKF39YF" target="_blank" rel="noopener">Nuevo Manual MCP &amp; AI Agents (KU $0)</a></div>
+            </div>
+            <a class="btn btn-primary" href="https://www.amazon.com/dp/B0HTK8KRM5" target="_blank" rel="noopener">Descargar DVA-C03 Gratis ($0) →</a>
+          `;
+        } else if (now >= dec7EndMs && now < dec9EndMs) {
+          promoEl.innerHTML = `
+            <div>
+              <span class="badge badge-brand">PROMO GRATIS 48H (DIC 8–9) · $0.00 KINDLE · AWS DEA-C01</span>
+              <div style="font-weight:700; margin-top:0.25rem;">El libro Kindle AWS Data Engineer Associate (DEA-C01) está GRATIS ($0.00) Dic 8–9 (260 escenarios)</div>
+              <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="../?exam=aws-dea-c01&amp;mode=study&amp;lang=es">Probar DEA-C01 Gratis (15 Preg.)</a> · <a href="https://www.amazon.com/dp/B0HTKF39YF" target="_blank" rel="noopener">Manual MCP &amp; AI Agents (KU $0)</a></div>
+            </div>
+            <a class="btn btn-primary" href="https://www.amazon.com/dp/B0GX51KRYL" target="_blank" rel="noopener">Descargar DEA-C01 Gratis ($0) →</a>
+          `;
+        }
+      }
+      let vendor = "ALL";
+      const cards = Array.from(document.querySelectorAll("#certsGridEs .cert-card"));
+      const search = document.getElementById("searchInputEs");
+      function applyFilter() {
+        const q = (search.value || "").trim().toLowerCase();
+        cards.forEach((c) => {
+          const okVendor = vendor === "ALL" || c.dataset.vendor === vendor;
+          const okQuery = !q || (c.dataset.search || "").includes(q) || c.textContent.toLowerCase().includes(q);
+          c.style.display = okVendor && okQuery ? "" : "none";
+        });
+      }
+      document.querySelectorAll(".chip").forEach((chip) => {
+        chip.addEventListener("click", () => {
+          document.querySelectorAll(".chip").forEach((b) => b.classList.remove("active"));
+          chip.classList.add("active");
+          vendor = chip.dataset.vendor;
+          applyFilter();
+        });
+      });
+      if (search) search.addEventListener("input", applyFilter);
+      const btnTheme = document.getElementById("btnThemeEs");
+      if (btnTheme) {
+        btnTheme.addEventListener("click", () => {
+          const curr = document.documentElement.getAttribute("data-theme") || "light";
+          const next = curr === "dark" ? "light" : "dark";
+          document.documentElement.setAttribute("data-theme", next);
+          localStorage.setItem("cloudcert_theme", next);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

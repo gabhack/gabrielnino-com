@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>CloudCert Lab — Free AWS, Azure, GCP & AI Certification Guides</title>
+    <link>https://gabrielnino.com/cloudcert-lab/</link>
+    <description>Free interactive exam simulators, study guides, comparisons and cheat sheets for 16 Cloud & AI certifications.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 18 Dec 2026 00:44:33 +0000</lastBuildDate>
+    <atom:link href="https://gabrielnino.com/cloudcert-lab/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CloudCert Lab — Free Multi-Cloud, Security+ &amp;amp; AI Certification Simulator (2026–2027)</title>
+      <link>https://gabrielnino.com/cloudcert-lab/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Pass CompTIA Security+ SY0-801, CompTIA SecAI+, Claude CCAR-F, AWS (AIP-C01 Pro, DVA-C03, SAA-C03, AIF-C01, MLA-C01, DEA-C01, DVA-C02, CLF-C02), Microsoft Azure (AI-103, AI-901), and Google Cloud GenAI Leader on the first try. 240 free scenario questions (no sign-up) or 4,220 Pro Vault scenarios across 64 timed mocks for $19.99 once.</description>
+    </item>
+    <item>
+      <title>CloudCert Lab en Español — Simulador de Exámenes Cloud, Security+ e IA (2026–2027)</title>
+      <link>https://gabrielnino.com/cloudcert-lab/es/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/es/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Aprueba CompTIA Security+ SY0-801, CompTIA SecAI+, Claude CCAR-F, AWS (AIP-C01 Pro, DVA-C03, SAA-C03, AIF-C01, CLF-C02, MLA-C01, DEA-C01), Microsoft Azure (AI-103, AI-901) o Google Cloud GenAI Leader al primer intento. 240 preguntas gratis sin registro o 4,220 escenarios Pro (64 simulacros) por $19.99 pago único.</description>
+    </item>
+    <item>
+      <title>All 16 Cloud, Security+ &amp;amp; AI Practice Exam Guides &amp;amp; 49 Free Tools (2026–2027) | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Complete index of 49 free 2026–2027 multi-cloud, cybersecurity, data, and AI certification practice exams (CompTIA Security+ SY0-801, CompTIA SecAI+, Claude CCAR-F, Azure AI-103, AWS AIP-C01 &amp;amp; DVA-C03, Databricks &amp;amp; Snowflake GenAI), comparisons, and study calculators.</description>
+    </item>
+    <item>
+      <title>Microsoft Azure AI Fundamentals (AI-901) Free Practice Exam &amp;amp; 2026 Blueprint Guide | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/azure-ai-901/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/azure-ai-901/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Practice free 2026 Microsoft Azure AI-901 exam questions covering Microsoft Foundry, Foundry SDK &amp;amp; Responses API, Agentic AI, Content Understanding &amp;amp; Responsible AI.</description>
+    </item>
+    <item>
+      <title>Google Cloud Generative AI Leader Free Practice Exam &amp;amp; 2026–2027 Study Guide | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/gcp-genai-leader/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/gcp-genai-leader/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Practice free 2026 Google Cloud Generative AI Leader exam questions covering Gemini Enterprise, Vertex AI Agent Platform, Agent Search, Grounding, SAIF security &amp;amp; AI governance.</description>
+    </item>
+    <item>
+      <title>AWS Certified AI Practitioner (AIF-C01) Free Practice Questions &amp;amp; Exam Guide (2026) | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/aws-aif-c01/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/aws-aif-c01/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Free AWS Certified AI Practitioner (AIF-C01) scenario-based practice test with full explanations on Amazon Bedrock, SageMaker, RAG, Guardrails &amp;amp; Responsible AI.</description>
+    </item>
+    <item>
+      <title>AWS Machine Learning Engineer Associate (MLA-C01) Free Practice Exam &amp;amp; MLOps Guide | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/aws-mla-c01/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/aws-mla-c01/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Free AWS MLA-C01 practice scenarios covering SageMaker Pipelines, Feature Store, Model Monitor, distributed training, Bedrock MLOps &amp;amp; production ML architecture.</description>
+    </item>
+    <item>
+      <title>AWS Certified Data Engineer Associate (DEA-C01) Free Practice Exam &amp;amp; Lakehouse Guide | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/aws-dea-c01/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/aws-dea-c01/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Free AWS DEA-C01 scenario practice test covering AWS Glue, Amazon Redshift, Kinesis, Apache Iceberg, Lake Formation &amp;amp; secure cloud data pipelines.</description>
+    </item>
+    <item>
+      <title>AWS Certified Developer Associate (DVA-C02) Free Practice Exam &amp;amp; Serverless Guide | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c02/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c02/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Free AWS DVA-C02 practice questions with detailed explanations on AWS Lambda, DynamoDB, API Gateway, AWS SAM, Cognito, CI/CD CodePipeline &amp;amp; X-Ray debugging.</description>
+    </item>
+    <item>
+      <title>AWS Solutions Architect Associate (SAA-C03) Free Practice Exam &amp;amp; Architecture Guide | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/aws-saa-c03/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/aws-saa-c03/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Free AWS SAA-C03 scenario-based practice questions covering Multi-AZ resilience, VPC networking, IAM security, RDS/Aurora, CloudFront &amp;amp; cost-optimized architectures.</description>
+    </item>
+    <item>
+      <title>AWS Certified Cloud Practitioner (CLF-C02) Free Practice Exam &amp;amp; 2026 Study Guide | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/aws-clf-c02/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/aws-clf-c02/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Free AWS CLF-C02 practice questions covering AWS Cloud Concepts, Shared Responsibility Model, Core Services, IAM Security &amp;amp; AWS Billing/Pricing models.</description>
+    </item>
+    <item>
+      <title>AWS Certified Developer Associate (DVA-C03) Free Practice Exam — New Dec 2026 Blueprint | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c03/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c03/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>First-mover AWS Developer Associate (DVA-C03) practice questions (effective Dec 1, 2026) covering Amazon Q Developer, Bedrock Converse &amp;amp; Guardrails, Lambda SnapStart, SAM &amp;amp; Testing.</description>
+    </item>
+    <item>
+      <title>Microsoft Azure AI-103 Free Practice Exam — Developing AI Apps &amp;amp; Agents (2026–2027) | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/azure-ai-103/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/azure-ai-103/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Practice Microsoft Azure AI-103 (successor to AI-102) scenarios free: Microsoft Foundry, Foundry Agent Service, MCP Servers, Hybrid RAG with Azure AI Search &amp;amp; Content Safety.</description>
+    </item>
+    <item>
+      <title>AWS Certified Generative AI Developer Pro (AIP-C01) Free Practice Exam (2026–2027) | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/aws-aip-c01/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/aws-aip-c01/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Practice free 2026 AWS GenAI Developer Pro (AIP-C01) exam questions covering Amazon Bedrock AgentCore, Knowledge Bases RAG, Guardrails, Prompt Flows &amp;amp; LLM-as-a-Judge.</description>
+    </item>
+    <item>
+      <title>CompTIA Security+ (SY0-801) Free Practice Exam — 360 Scenarios &amp;amp; PBQs (2026–2027) | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/comptia-sy0-801/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/comptia-sy0-801/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Practice CompTIA Security+ (SY0-801 V8) scenarios free: Zero Trust Architecture, Threat Intelligence, Cloud/Hybrid Security, SOC Operations &amp;amp; PBQ-style cases.</description>
+    </item>
+    <item>
+      <title>Claude Certified Architect Foundations (CCAR-F) Free Practice Exam — Agentic AI &amp;amp; MCP | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/claude-ccar-f/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/claude-ccar-f/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Practice Claude Certified Architect Foundations (CCAR-F) scenarios free: Messages API stop_reason loops, Claude Code CLAUDE.md/hooks, structured outputs, MCP tools &amp;amp; context management.</description>
+    </item>
+    <item>
+      <title>CompTIA SecAI+ (CY0-001) Free Practice Exam — Securing AI Systems &amp;amp; AI SOC | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/comptia-secai-cy0-001/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/comptia-secai-cy0-001/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Practice CompTIA SecAI+ (CY0-001) scenarios free: securing LLMs &amp;amp; RAG pipelines, prompt injection defense, adversarial ML, AI-assisted SOC triage, and AI governance/GRC.</description>
+    </item>
+    <item>
+      <title>AWS SAP-C03 Free Practice Exam — 260 Scenarios (2026–2027) | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/aws-sap-c03/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/aws-sap-c03/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Practice AWS SAP-C03 scenarios free: 4 Full-Length 65-Question Mock Tests (260 Scenarios) · Multi-Account Control Tower, VPC Lattice, Bedrock RAG &amp;amp; Resilience. 15 free diagnostics or 260 Pro scenarios + 15 other certs (4,220 Qs) for $19.99 once.</description>
+    </item>
+    <item>
+      <title>Microsoft Azure AI-300 Free Practice Exam — 260 Scenarios (2026–2027) | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/azure-ai-300/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/azure-ai-300/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Practice Microsoft Azure AI-300 scenarios free: 4 Full-Length 65-Question Mock Tests (260 Scenarios) · Azure ML Registries, Microsoft Foundry, Eval &amp;amp; AI Optimization. 15 free diagnostics or 260 Pro scenarios + 15 other certs (4,220 Qs) for $19.99 once.</description>
+    </item>
+    <item>
+      <title>Azure AI-901 vs AWS AIF-C01 vs Google Cloud GenAI Leader (2026–2027 Comparison) | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/ai-certifications-comparison-2026/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/ai-certifications-comparison-2026/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare the top 3 foundational Cloud &amp;amp; Generative AI certifications of 2026-2027: Microsoft Azure AI-901, AWS AIF-C01, and Google Cloud Generative AI Leader. Difficulty, domains &amp;amp; free practice tests.</description>
+    </item>
+    <item>
+      <title>AWS Certified Generative AI Developer – Professional (AIP-C01) Exam Guide (2026–2027) | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/aws-aip-c01-guide/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/aws-aip-c01-guide/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Complete 2026-2027 study guide for AWS Certified Generative AI Developer Professional (AIP-C01): 5 official domains (31%/26%/20%/12%/11%), Amazon Bedrock RAG, Agents, Guardrails &amp;amp; $300 retake protection.</description>
+    </item>
+    <item>
+      <title>AWS AIP-C01 vs MLA-C02 (2026–2027): Generative AI Developer Pro vs ML Engineer Associate | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/aws-aip-c01-vs-mla-c02/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/aws-aip-c01-vs-mla-c02/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare AWS Certified Generative AI Developer Professional (AIP-C01) vs Machine Learning Engineer Associate (MLA-C02, GA Jan 14, 2027): difficulty, exam fees, Bedrock vs SageMaker focus, career ROI &amp; free practice tests.</description>
+    </item>
+    <item>
+      <title>AWS ANS-C01 Retirement (Dec 31, 2026): No Replacement Exam — Next Cert Path &amp;amp; Free Practice | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/aws-ans-c01-retirement-2026/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/aws-ans-c01-retirement-2026/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>AWS Certified Advanced Networking – Specialty (ANS-C01) retires permanently on December 31, 2026 with no direct replacement. Compare next certification paths (SAA-C03, SAP-C03, AIP-C01), practice 3 free AWS networking scenarios, and protect your $300 exam fee.</description>
+    </item>
+    <item>
+      <title>AWS SAA-C03 vs DVA-C03 vs DEA-C01 vs MLA-C01 (2026–2027 Associate Guide) | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/aws-associate-certifications-comparison-2026/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/aws-associate-certifications-comparison-2026/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare all 4 AWS Associate certifications in 2026-2027: Solutions Architect (SAA-C03), Developer (DVA-C03 Dec 2026), Data Engineer (DEA-C01) &amp;amp; ML Engineer (MLA-C01). Exam fees, pass bars &amp;amp; free mock tests.</description>
+    </item>
+    <item>
+      <title>AWS CLF-C02 vs AIF-C01 vs SAA-C03 (2026–2027): Which AWS Certification First? | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/aws-clf-c02-vs-aif-c01-vs-saa-c03/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/aws-clf-c02-vs-aif-c01-vs-saa-c03/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Should you take AWS Cloud Practitioner (CLF-C02), AI Practitioner (AIF-C01), or Solutions Architect Associate (SAA-C03) first in 2026-2027? Difficulty, salary ROI &amp;amp; free mock tests.</description>
+    </item>
+    <item>
+      <title>AWS DVA-C02 vs DVA-C03 (Dec 2026): Complete Exam Blueprint &amp;amp; Migration Guide | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c02-vs-dva-c03/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c02-vs-dva-c03/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Side-by-side comparison of AWS Certified Developer Associate DVA-C02 vs new DVA-C03 (effective Dec 1, 2026): domain weight shifts, Amazon Q Developer, Bedrock Guardrails &amp;amp; Lambda SnapStart.</description>
+    </item>
+    <item>
+      <title>AWS MLA-C01 vs MLA-C02 (2026–2027): Bedrock, Foundation Models, RAG &amp;amp; Agentic MLOps Guide | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/aws-mla-c01-vs-mla-c02/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/aws-mla-c01-vs-mla-c02/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare AWS Machine Learning Engineer Associate MLA-C01 vs MLA-C02 (2026-2027): Amazon Bedrock, Foundation Model fine-tuning, RAG Knowledge Bases, Agentic MLOps, SageMaker HyperPod &amp;amp; free practice questions.</description>
+    </item>
+    <item>
+      <title>AWS SAP-C02 vs SAP-C03 (Launched Nov 17, 2026): 5-Domain Blueprint &amp;amp; Migration Guide | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/aws-sap-c02-vs-sap-c03/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/aws-sap-c02-vs-sap-c03/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Complete 2026–2027 guide to the new AWS Certified Solutions Architect – Professional (SAP-C03, launched Nov 17, 2026): 5 official domains (25%/25%/15%/15%/20%), Amazon Bedrock &amp;amp; Agentic RAG, VPC Lattice, KMS post-quantum cryptography (ML-DSA/ML-KEM), AWS FIS, Resilience Hub &amp;amp; free sample scenarios.</description>
+    </item>
+    <item>
+      <title>Microsoft Azure AI-102 vs AI-103 (2026–2027): Retirement, Microsoft Foundry, RAG &amp;amp; Agents Guide | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/azure-ai-102-vs-ai-103/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/azure-ai-102-vs-ai-103/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare retiring Microsoft Azure AI-102 vs new AI-103 (2026-2027): Microsoft Foundry Hubs &amp;amp; Projects, Agentic AI orchestration, RAG grounding, Azure AI Content Safety &amp;amp; free practice questions.</description>
+    </item>
+    <item>
+      <title>Microsoft Azure AI-103 vs AWS AIP-C01 (2026–2027): Generative AI &amp;amp; Agents Developer Cert Comparison | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/azure-ai-103-vs-aws-aip-c01/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/azure-ai-103-vs-aws-aip-c01/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare Microsoft Azure AI-103 (Azure AI Apps &amp;amp; Agents Developer Associate) vs AWS Certified Generative AI Developer Professional (AIP-C01): Microsoft Foundry vs Amazon Bedrock, RAG, MCP agents, fees &amp;amp; free practice tests.</description>
+    </item>
+    <item>
+      <title>Microsoft Azure AI-900 vs AI-901 (2026): Retirement, Microsoft Foundry &amp;amp; Practice Guide | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/azure-ai-900-vs-ai-901/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/azure-ai-900-vs-ai-901/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare retiring Microsoft Azure AI-900 vs new AI-901 (2026-2027): Microsoft Foundry Hubs &amp;amp; Projects, Agentic AI workflows, RAG, Entra ID &amp;amp; 15 free practice questions.</description>
+    </item>
+    <item>
+      <title>Azure AZ-400 vs AZ-401 &amp;amp; 2026–2027 Azure Overhaul (AI-200, AI-103, SC-500) | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/azure-az-400-vs-az-401-2027/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/azure-az-400-vs-az-401-2027/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Complete Microsoft Azure 2026–2027 certification overhaul guide: AZ-400 retiring Feb 1, 2027 (replaced by AZ-401 Agentic DevOps), AZ-204 to AI-200, AI-102 to AI-103, and AZ-500 to SC-500. Free AI-103 &amp;amp; AI-901 diagnostics.</description>
+    </item>
+    <item>
+      <title>Claude Certified Architect (CCAR-F) vs AWS AI Practitioner (AIF-C01) (2026–2027) | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/claude-ccar-f-vs-aws-aif-c01/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/claude-ccar-f-vs-aws-aif-c01/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare Anthropic Claude Certified Architect Foundations (CCAR-F: $125, 720 pass, 27% Agentic Architecture + 18% MCP) vs AWS Certified AI Practitioner (AIF-C01: $100, 700 pass, 3-yr validity) with free mock exams.</description>
+    </item>
+    <item>
+      <title>2026–2027 Cloud &amp;amp; AI Certification Costs, Passing Scores &amp;amp; Retake Fees (AWS, Azure, GCP) | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/cloud-ai-exam-costs-passing-scores-2026/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/cloud-ai-exam-costs-passing-scores-2026/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Official 2026-2027 comparison of AWS (DVA-C03 Dec 2026, SAA-C03, AIF-C01, CLF-C02, DEA-C01, MLA-C01, AIP-C01), Microsoft Azure AI-901, and Google Cloud GenAI Leader exam fees ($99-$300), passing scores, durations, and retake wait rules.</description>
+    </item>
+    <item>
+      <title>2026–2027 Cloud &amp;amp; AI Certification Exam Traps Glossary (AWS, Azure &amp;amp; GCP) | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/cloud-ai-exam-glossary-2026/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/cloud-ai-exam-glossary-2026/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Concise 2026-2027 exam definitions and elimination rules for AWS (DVA-C03, AIF-C01, SAA-C03, MLA-C01, DEA-C01, CLF-C02), Azure AI-901 &amp;amp; Google Cloud GenAI Leader.</description>
+    </item>
+    <item>
+      <title>2026–2027 Cloud &amp;amp; AI Certification Study Plan Generator &amp;amp; Path Finder | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/cloud-cert-study-plan-generator-2026/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/cloud-cert-study-plan-generator-2026/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Free interactive 2026-2027 Cloud &amp;amp; AI Certification Path Finder and week-by-week domain-weighted Study Plan Generator for AWS (DVA-C03, SAA-C03, AIF-C01, MLA-C01, DEA-C01, CLF-C02, AIP-C01), Microsoft Azure AI-901, and Google Cloud GenAI Leader.</description>
+    </item>
+    <item>
+      <title>CompTIA AI &amp;amp; Security Certifications Roadmap 2026–2027 (SY0-801, CySA+ CS0-004, SecAI+, DataAI &amp;amp; AgentOps+) | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/comptia-ai-security-roadmap-2026-2027/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/comptia-ai-security-roadmap-2026-2027/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Complete 2026–2027 CompTIA Security &amp;amp; AI certification roadmap: Security+ SY0-801 (vs SY0-701), CySA+ CS0-004 (CS0-003 retires Dec 22, 2026), SecAI+ CY0-001, DataAI DY0-001, and AgentOps+ AG0-001. Exam costs, domain shifts &amp;amp; 30 free diagnostics.</description>
+    </item>
+    <item>
+      <title>CompTIA CySA+ CS0-003 vs CS0-004 (Dec 22, 2026 Retirement &amp;amp; V4 Guide) | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/comptia-cysa-cs0-003-vs-cs0-004/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/comptia-cysa-cs0-003-vs-cs0-004/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>CompTIA CySA+ CS0-003 (English) retires December 22, 2026. Compare CS0-003 vs CS0-004 (V4) domains (34% SecOps, 26% Vulnerability Mgmt, 24% IR, 16% Reporting), AI in the SOC, EPSS &amp;amp; SBOM.</description>
+    </item>
+    <item>
+      <title>CompTIA Security+ SY0-701 vs SY0-801 (2026–2027): Official Domain Shifts, AI Security &amp;amp; Retirement Dates | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/comptia-sy0-701-vs-sy0-801/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/comptia-sy0-701-vs-sy0-801/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare CompTIA Security+ SY0-701 vs SY0-801 (V8 launched Nov 17, 2026): official 5-domain weight changes, new AI security &amp;amp; prompt injection objectives, June 11, 2027 retirement deadline &amp;amp; free SY0-801 practice questions.</description>
+    </item>
+    <item>
+      <title>CompTIA Security+ (SY0-801) vs CompTIA SecAI+ (CY0-001) (2026–2027): Domains, Difficulty &amp;amp; Career Path | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/comptia-sy0-801-vs-secai-cy0-001/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/comptia-sy0-801-vs-secai-cy0-001/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare CompTIA Security+ (SY0-801 V8) vs CompTIA SecAI+ (CY0-001): exam format (90 vs 60 Qs), passing scores (750 vs 600), 40% Securing AI Systems domain, career order &amp;amp; free practice tests.</description>
+    </item>
+    <item>
+      <title>Free 2026–2027 Multi-Cloud &amp;amp; AI Exam Cheat Sheet (16 Certs · 48 Exam Hacks) | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/free-cloud-ai-exam-cheat-sheet-2026/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/free-cloud-ai-exam-cheat-sheet-2026/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Free 2026-2027 cheat sheet with 48 verified Exam Hacks and passing benchmarks across 16 certifications: CompTIA (SY0-801, SecAI+ CY0-001), Anthropic Claude (CCAR-F), AWS (AIP-C01 Pro, DVA-C03, AIF-C01, MLA-C01, DEA-C01, DVA-C02, SAA-C03, CLF-C02), Azure (AI-103, AI-901) &amp;amp; Google Cloud GenAI Leader.</description>
+    </item>
+    <item>
+      <title>Google Cloud Professional ML Engineer (PMLE) vs AWS MLA-C02 (2026–2027): Vertex AI vs SageMaker &amp;amp; Bedrock | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/gcp-pmle-vs-aws-mla-c02/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/gcp-pmle-vs-aws-mla-c02/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare Google Cloud Professional Machine Learning Engineer (PMLE) vs AWS Certified Machine Learning Engineer Associate (MLA-C02, GA Jan 14, 2027): Vertex AI vs SageMaker AI &amp;amp; Bedrock, difficulty, validity &amp;amp; free practice tests.</description>
+    </item>
+    <item>
+      <title>Microsoft Azure AI-103 vs AI-300 (2026–2027): AI Apps &amp;amp; Agents Developer vs MLOps/GenAIOps Engineer | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/azure-ai-103-vs-ai-300/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/azure-ai-103-vs-ai-300/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare Microsoft Azure AI-103 (Developing AI Apps &amp;amp; Agents, replacing AI-102) vs Azure AI-300 (Operationalizing ML &amp;amp; GenAI Solutions, MLOps/GenAIOps): official 5-domain weights, prerequisites, career paths &amp;amp; free practice exams.</description>
+    </item>
+    <item>
+      <title>AWS Solutions Architect Associate (SAA-C03) vs Professional (SAP-C03) (2026–2027): Cost, Difficulty &amp;amp; Roadmap | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/aws-saa-c03-vs-sap-c03/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/aws-saa-c03-vs-sap-c03/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare AWS Certified Solutions Architect Associate (SAA-C03, $150, 130 min) vs Professional (SAP-C03, $300, 180 min, 5 new domains incl. Bedrock GenAI, VPC Lattice &amp;amp; Fault Injection Service) with free mock exams.</description>
+    </item>
+    <item>
+      <title>Microsoft Azure AI-300 vs Exam AB-731 (2026–2027): MLOps Engineer vs AI Transformation Leader | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/azure-ai-300-vs-ab-731/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/azure-ai-300-vs-ab-731/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare Microsoft Exam AI-300 (Operationalizing ML &amp;amp; GenAIOps on Azure/Foundry, Python/Bicep) vs Exam AB-731 (AI Transformation Leader, $165, 45 min, 700 pass, zero coding) with free practice tests.</description>
+    </item>
+    <item>
+      <title>AWS 50% Certification Voucher Snowball &amp;amp; Cost Calculator (2026–2027) | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/aws-50-percent-voucher-snowball-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/aws-50-percent-voucher-snowball-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Calculate how much you save chaining AWS 50% discount vouchers across Foundational ($100), Associate ($150), and Professional ($300) exams—save $225+ (40%+) on your 2026–2027 AWS certification roadmap.</description>
+    </item>
+    <item>
+      <title>AWS DVA-C03 vs Azure AI-103 vs GCP GenAI Leader (2026–2027): Developer Demand &amp;amp; ROI | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c03-vs-azure-ai-103-vs-gcp-genai-leader/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c03-vs-azure-ai-103-vs-gcp-genai-leader/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare 2026–2027 developer &amp;amp; AI certifications: AWS Developer Associate (DVA-C03), Microsoft Azure AI Apps &amp;amp; Agents Developer (AI-103), and Google Cloud Generative AI Leader—with free practice tests.</description>
+    </item>
+    <item>
+      <title>AWS Certified Security Specialty SCS-C02 vs SCS-C03 (2026–2027): 20% IAM, Ordering Questions &amp;amp; GenAI Security | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/aws-scs-c02-vs-scs-c03/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/aws-scs-c02-vs-scs-c03/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare AWS Security Specialty SCS-C02 vs SCS-C03 ($300, 170 min, 750 pass): new Ordering &amp;amp; Matching formats, IAM raised to 20%, split Detection &amp;amp; Incident Response domains, OCSF &amp;amp; GenAI security.</description>
+    </item>
+    <item>
+      <title>Databricks GenAI Engineer Associate vs Snowflake SnowPro Gen AI vs AWS AIP-C01 (2026–2027) | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/databricks-genai-vs-snowflake-snowpro-genai/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/databricks-genai-vs-snowflake-snowpro-genai/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare the top 2026–2027 enterprise Data &amp;amp; AI certifications: Databricks Certified Generative AI Engineer Associate vs Snowflake SnowPro Specialty: Gen AI vs AWS AIP-C01 &amp;amp; Azure AI-103.</description>
+    </item>
+    <item>
+      <title>AWS Solutions Architect Pro (SAP-C03) vs DevOps Engineer Pro (DOP-C02) (2026–2027) | CloudCert Lab</title>
+      <link>https://gabrielnino.com/cloudcert-lab/exams/aws-sap-c03-vs-dop-c02/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/cloudcert-lab/exams/aws-sap-c03-vs-dop-c02/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare AWS Professional certifications: Solutions Architect Pro (SAP-C03: 5 domains, Bedrock GenAI, multi-account design) vs DevOps Engineer Pro (DOP-C02: 6 domains, CI/CD, IaC, SRE automation).</description>
+    </item>
+  </channel>
+</rss>

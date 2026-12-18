@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AWS Bedrock Batch Inference (50% Off) vs On-Demand Prompt Caching (90% Off) Break-Even Calculator (2026)</title>
+  <meta name="description" content="Amazon Bedrock Batch Inference (50% off) and Prompt Caching (90% off cached input) are mutually exclusive. Find which option yields the lowest monthly LLM bill for your workload." />
+  <link rel="canonical" href="https://gabrielnino.com/aws-cloud-tools/tools/aws-bedrock-batch-vs-prompt-caching-calculator/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="AWS Bedrock Batch Inference (50% Off) vs On-Demand Prompt Caching (90% Off) Break-Even Calculator (2026)" />
+  <meta property="og:description" content="Amazon Bedrock Batch Inference (50% off) and Prompt Caching (90% off cached input) are mutually exclusive. Find which option yields the lowest monthly LLM bill for your workload." />
+  <meta property="og:url" content="https://gabrielnino.com/aws-cloud-tools/tools/aws-bedrock-batch-vs-prompt-caching-calculator/" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Bedrock Batch Inference (50% Off) vs Prompt Caching (90% Off) Calculator", "url": "https://gabrielnino.com/aws-cloud-tools/tools/aws-bedrock-batch-vs-prompt-caching-calculator/", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any (Browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I use Prompt Caching with Amazon Bedrock Batch Inference?", "acceptedAnswer": {"@type": "Answer", "text": "No. Prompt Caching checkpoints are only supported on real-time On-Demand endpoints (Converse/InvokeModel) and are incompatible with Bedrock Batch Inference JSONL jobs."}}, {"@type": "Question", "name": "When does On-Demand Prompt Caching beat the 50% Batch Inference discount?", "acceptedAnswer": {"@type": "Answer", "text": "When your prompts share a large static prefix (system prompt, RAG docs, or MCP tool schemas) with >60% prefix share and >40% cache hit rate, 90% off cached input reads often beats the flat 50% batch discount\u2014while staying real-time."}}, {"@type": "Question", "name": "When is Bedrock Batch Inference (50% off) the clear winner?", "acceptedAnswer": {"@type": "Answer", "text": "For asynchronous pipelines (nightly summarization, bulk extraction, evals) where every prompt is unique or output tokens dominate the cost, Batch Inference cuts both input AND output tokens by 50%."}}]}]}</script>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8NYSKT483"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Y8NYSKT483');
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if(!a) return;
+    var h = a.getAttribute('href') || '';
+    if(h.includes('gumroad.com/subscribe') || h.includes('gumroad.com/follow')) gtag('event', 'click_email_subscribe', {link_url: h});
+    else if(h.includes('gumroad.com')) gtag('event', 'click_gumroad_checkout', {link_url: h});
+    else if(h.includes('turingagentes.com') || h.includes('mailto:gabriel@turingagentes.com')) gtag('event', 'click_b2b_team', {link_url: h});
+    else if(h.includes('cloudcert-lab')) gtag('event', 'click_cloudcert_lab', {link_url: h});
+    else if(h.includes('amazon.com')) gtag('event', 'click_kdp_book', {link_url: h});
+  });
+  document.addEventListener('submit', function(e){
+    var f = e.target;
+    if(f && f.dataset && f.dataset.gaSubscribe) gtag('event', 'click_email_subscribe', {link_url: f.action || 'gumroad_subscribe_form'});
+  });
+</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../">
+        <span class="brand-mark">AC</span>
+        <span>AWS Cloud &amp; AI DevTools</span>
+      </a>
+      <nav class="nav">
+        <a href="../../">All 66 Tools</a>
+        <a href="https://gabrielnino.com/cloudcert-lab/" target="_blank" rel="noopener">CloudCert Lab</a>
+        <a href="https://turingagentes.com/studio/" target="_blank" rel="noopener">AI Agent Studio</a>
+        <a href="https://turingagentes.com/?utm_source=aws-cloud-tools&amp;utm_medium=nav" target="_blank" rel="noopener">Live AI Agents</a>
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=aws-cloud-tools&amp;utm_medium=nav" target="_blank" rel="noopener">Pro Vault 4,220 Qs ($19.99)</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    
+        <div style="font-size:0.84rem; color:var(--muted); margin-top:0.5rem;"><a href="../../">All 66 Tools</a> / Bedrock Batch vs Prompt Caching</div>
+        <section class="hero" style="padding-top:0.8rem;">
+          <span class="badge">AWS BEDROCK LLM FINOPS</span>
+          <h1>Bedrock Batch Inference (50% Off) vs Prompt Caching (90% Off) Calculator</h1>
+          <p class="lead">You cannot stack Bedrock Batch Inference (50% off) with Prompt Caching (up to 90% off cached input). Model your exact static prefix ratio, cache hit rate, and output tokens to pick the cheaper API.</p>
+        </section>
+        
+        <div class="tool-grid">
+          <div class="card">
+            <label class="lbl" for="bpInM">Monthly Input Tokens (Millions)</label>
+            <input id="bpInM" type="number" class="input" value="200" min="1" oninput="calcBP()">
+            <label class="lbl" for="bpOutM">Monthly Output Tokens (Millions)</label>
+            <input id="bpOutM" type="number" class="input" value="20" min="1" oninput="calcBP()">
+            <label class="lbl" for="bpPrefixPct">Repeatable Static Prefix / Schema Share of Input (%)</label>
+            <input id="bpPrefixPct" type="number" class="input" value="75" min="0" max="95" oninput="calcBP()">
+            <label class="lbl" for="bpHitPct">Prompt Cache Read Hit Rate on Static Prefix (%)</label>
+            <input id="bpHitPct" type="number" class="input" value="85" min="0" max="98" oninput="calcBP()">
+            <label class="lbl" for="bpModel">Amazon Bedrock Model Tier (In / Out per 1M)</label>
+            <select id="bpModel" class="input" onchange="calcBP()">
+              <option value="3.0,15.0" selected>Claude Sonnet 4 ($3.00 in / $15.00 out)</option>
+              <option value="0.8,4.0">Claude Haiku 4 ($0.80 in / $4.00 out)</option>
+              <option value="0.8,3.2">Amazon Nova Pro ($0.80 in / $3.20 out)</option>
+            </select>
+          </div>
+          <div class="card">
+            <div class="lbl">Monthly Amazon Bedrock Cost Comparison</div>
+            <div id="bpOut" class="metrics"></div>
+          </div>
+        </div>
+        <script>
+        function calcBP(){
+          const inM = Math.max(1, Number(document.getElementById('bpInM').value)||1);
+          const outM = Math.max(1, Number(document.getElementById('bpOutM').value)||1);
+          const pref = Math.min(95, Math.max(0, Number(document.getElementById('bpPrefixPct').value)||0)) / 100;
+          const hit = Math.min(98, Math.max(0, Number(document.getElementById('bpHitPct').value)||0)) / 100;
+          const [inP, outP] = document.getElementById('bpModel').value.split(',').map(Number);
+
+          const stdCost = inM * inP + outM * outP;
+          const batchCost = stdCost * 0.50;
+          const prefixM = inM * pref;
+          const dynamicM = inM - prefixM;
+          const cacheReadM = prefixM * hit;
+          const cacheWriteM = prefixM * (1 - hit);
+          const cacheCost = (dynamicM * inP) + (cacheReadM * inP * 0.10) + (cacheWriteM * inP * 1.25) + (outM * outP);
+
+          const winner = cacheCost <= batchCost ? 'On-Demand Prompt Caching (Real-Time + Cheaper)' : 'Bedrock Batch Inference (50% Off Async)';
+          const save = Math.abs(batchCost - cacheCost);
+
+          document.getElementById('bpOut').innerHTML = `
+            <div class="m-row"><span>Standard On-Demand (No Cache / No Batch)</span><strong>$${stdCost.toFixed(2)} /mo</strong></div>
+            <div class="m-row ${batchCost < cacheCost ? 'good' : ''}"><span>Bedrock Batch Inference (Flat 50% Off In+Out, Async 24h)</span><strong>$${batchCost.toFixed(2)} /mo</strong></div>
+            <div class="m-row ${cacheCost <= batchCost ? 'good' : ''}"><span>On-Demand + Prompt Caching (0.1x Read / 1.25x Write, Real-Time)</span><strong>$${cacheCost.toFixed(2)} /mo</strong></div>
+            <div class="m-row good"><span>Lowest Cost Strategy</span><strong>${winner} (saves $${save.toFixed(2)}/mo)</strong></div>
+          `;
+        }
+        window.addEventListener('DOMContentLoaded', calcBP);
+        </script>
+        
+        <section class="cta-box">
+          <div>
+            <strong>Want the production FastAPI + Bedrock Prompt Caching + Terraform Starter Kit?</strong>
+            <div style="color:var(--muted); font-size:0.88rem; margin-top:0.2rem;">Built by TuringTec · Zero SaaS lock-in · Instant access.</div>
+          </div>
+          <a class="btn btn-primary" href="https://github.com/gabhack/aws-ai-saas-terraform-starter" target="_blank" rel="noopener">Get AWS AI SaaS Terraform Starter (MIT) →</a>
+        </section>
+        <section class="faq">
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-item"><h3>Can I use Prompt Caching with Amazon Bedrock Batch Inference?</h3><p>No. Prompt Caching checkpoints are only supported on real-time On-Demand endpoints (Converse/InvokeModel) and are incompatible with Bedrock Batch Inference JSONL jobs.</p></div><div class="faq-item"><h3>When does On-Demand Prompt Caching beat the 50% Batch Inference discount?</h3><p>When your prompts share a large static prefix (system prompt, RAG docs, or MCP tool schemas) with >60% prefix share and >40% cache hit rate, 90% off cached input reads often beats the flat 50% batch discount—while staying real-time.</p></div><div class="faq-item"><h3>When is Bedrock Batch Inference (50% off) the clear winner?</h3><p>For asynchronous pipelines (nightly summarization, bulk extraction, evals) where every prompt is unique or output tokens dominate the cost, Batch Inference cuts both input AND output tokens by 50%.</p></div>
+        </section>
+        <div style="margin-top:1.2rem; font-size:0.86rem; color:var(--muted);">More free AWS &amp; AI tools: <a href="../aws-iam-policy-auditor/">IAM Policy Auditor</a> · <a href="../aws-bedrock-llm-cost-calculator/">Bedrock & LLM Cost Calc</a> · <a href="../aws-eventbridge-cron-builder/">EventBridge Cron Builder</a> · <a href="../aws-fargate-ecs-cost-calculator/">ECS Fargate Cost Calc</a> · <a href="../aws-dynamodb-cost-calculator/">DynamoDB Cost Calc</a> · <a href="../terraform-aws-finops-linter/">Terraform FinOps Linter</a> · <a href="../aws-lambda-cost-calculator/">Lambda Cost Calc</a> · <a href="../aws-s3-storage-cost-calculator/">S3 Storage Calc</a> · <a href="../aws-api-gateway-vs-alb-calculator/">API GW vs ALB Calc</a> · <a href="../aws-cloudwatch-logs-cost-calculator/">CloudWatch Logs Calc</a> · <a href="../aws-aurora-serverless-vs-rds-calculator/">Aurora v2 vs RDS Calc</a> · <a href="../aws-vpc-cidr-subnet-calculator/">VPC CIDR Subnet Calc</a> · <a href="../aws-nat-gateway-vs-vpc-endpoint-calculator/">NAT GW vs Endpoint Calc</a> · <a href="../aws-sqs-sns-eventbridge-cost-calculator/">SQS vs SNS vs EB Calc</a> · <a href="../aws-ec2-savings-plan-spot-calculator/">EC2 Savings & Spot Calc</a> · <a href="../aws-ebs-gp2-vs-gp3-vs-io2-calculator/">EBS gp2 vs gp3 vs io2</a> · <a href="../aws-cloudfront-vs-s3-egress-calculator/">CloudFront vs S3 Egress</a> · <a href="../aws-step-functions-standard-vs-express-calculator/">Step Functions Standard vs Express</a> · <a href="../aws-eks-vs-ecs-fargate-cost-calculator/">EKS vs ECS Fargate</a> · <a href="../aws-secrets-manager-vs-ssm-parameter-store-calculator/">Secrets Manager vs SSM</a> · <a href="../aws-bedrock-rag-vector-store-cost-calculator/">Bedrock RAG Vector Store</a> · <a href="../aws-elasticache-valkey-vs-redis-calculator/">ElastiCache Valkey vs Redis</a> · <a href="../aws-transit-gateway-vs-vpc-peering-calculator/">Transit Gateway vs VPC Peering</a> · <a href="../aws-waf-vs-shield-advanced-cost-calculator/">AWS WAF vs Shield Advanced</a> · <a href="../aws-rds-extended-support-cost-calculator/">RDS Extended Support</a> · <a href="../aws-kinesis-vs-msk-serverless-cost-calculator/">Kinesis vs MSK Serverless</a> · <a href="../aws-redshift-serverless-vs-athena-calculator/">Redshift Serverless vs Athena</a> · <a href="../aws-ebs-snapshots-standard-vs-archive-calculator/">EBS Snapshots vs Archive</a> · <a href="../aws-aurora-dsql-vs-serverless-vs-dynamodb-calculator/">Aurora DSQL vs Serverless</a> · <a href="../aws-app-runner-vs-ecs-fargate-calculator/">App Runner vs ECS Fargate</a> · <a href="../aws-cognito-pricing-calculator/">Cognito Lite/Essentials/Plus</a> · <a href="../aws-glue-vs-emr-serverless-calculator/">AWS Glue vs EMR Serverless</a> · <a href="../aws-cloudtrail-and-guardduty-cost-calculator/">CloudTrail & GuardDuty</a> · <a href="../aws-s3-express-one-zone-vs-standard-calculator/">S3 Express One Zone vs Standard</a> · <a href="../aws-route53-pricing-calculator/">Route 53 DNS & Health Checks</a> · <a href="../aws-ses-vs-sendgrid-vs-resend-calculator/">Amazon SES vs SendGrid vs Resend</a> · <a href="../aws-efs-standard-vs-ia-elastic-calculator/">EFS Standard vs IA & Elastic</a> · <a href="../mcp-server-ai-agent-roi-cost-calculator/">MCP Server & AI Agent ROI</a> · <a href="../aws-serverless-vs-ec2-tco-calculator/">Serverless vs EC2 TCO</a> · <a href="../aws-ebs-adaptive-volumes-vs-gp3-calculator/">EBS Adaptive vs gp3 (re:Invent 2026)</a> · <a href="../aws-bedrock-gateway-routing-budget-calculator/">Bedrock Gateway Routing (2026)</a> · <a href="../aws-gpu-llm-inference-vs-bedrock-api-calculator/">Self-Hosted GPU vs LLM API</a> · <a href="../aws-security-hub-inspector-macie-cost-calculator/">Security Hub + Inspector + Macie</a> · <a href="../aws-data-transfer-cross-az-egress-calculator/">Data Transfer & Cross-AZ</a> · <a href="../aws-s3-glacier-retrieval-early-deletion-calculator/">S3 Glacier Hidden Fees</a> · <a href="../aws-bedrock-agentcore-vs-lambda-mcp-calculator/">Bedrock AgentCore vs Lambda MCP</a> · <a href="../aws-vpc-lattice-vs-transit-gateway-privatelink-calculator/">VPC Lattice vs TGW vs PrivateLink</a> · <a href="../aws-dynamodb-global-tables-vs-aurora-global-calculator/">DynamoDB Global vs Aurora Global</a> · <a href="../aws-eks-auto-mode-vs-karpenter-fargate-calculator/">EKS Auto Mode vs Karpenter vs Fargate</a> · <a href="../aws-kms-s3-bucket-keys-vs-cloudhsm-calculator/">KMS vs S3 Bucket Keys vs CloudHSM</a> · <a href="../ai-subscription-vs-api-prompt-caching-roi-calculator/">AI Subscription vs API + Cache</a> · <a href="../aws-s3-tables-iceberg-vs-standard-athena-calculator/">S3 Tables (Iceberg) vs Athena</a> · <a href="../aws-eventbridge-pipes-vs-lambda-sqs-cost-calculator/">EventBridge Pipes vs Lambda SQS</a> · <a href="../aws-cloudfront-functions-vs-lambda-edge-calculator/">CloudFront Functions vs Lambda@Edge</a> · <a href="../aws-rds-proxy-vs-pgbouncer-cost-calculator/">RDS Proxy vs PgBouncer</a> · <a href="../aws-bedrock-guardrails-cost-calculator/">Bedrock Guardrails Cost</a> · <a href="../aws-amp-prometheus-vs-cloudwatch-metrics-calculator/">AMP Prometheus vs CloudWatch</a> · <a href="../aws-dynamodb-streams-vs-kinesis-cdc-calculator/">DynamoDB Streams vs Kinesis CDC</a> · <a href="../aws-global-accelerator-vs-cloudfront-calculator/">Global Accelerator vs CloudFront</a> · <a href="../aws-step-functions-distributed-map-vs-batch-calculator/">Step Functions Map vs AWS Batch</a> · <a href="../aws-opensearch-serverless-vs-managed-ec2-calculator/">OpenSearch Serverless vs EC2</a> · <a href="../aws-network-firewall-vs-nat-gateway-calculator/">Network Firewall + NAT Waiver</a> · <a href="../aws-lambda-snapstart-python-dotnet-cost-calculator/">Lambda SnapStart Python/.NET</a> · <a href="../aws-s3-intelligent-tiering-128kb-breakeven-calculator/">S3 Intelligent-Tiering 128KB Calc</a> · <a href="../aws-datasync-vs-transfer-family-sftp-calculator/">DataSync vs Transfer Family SFTP</a></div>
+        
+    <section class="growth-strip" aria-label="Free AWS FinOps Checklist and B2B Team Options">
+      <div class="lead-card">
+        <div>
+          <span class="badge">FREE FINOPS CHECKLIST · NEW TOOLS ALERTS</span>
+          <h2>Get Free AWS FinOps 40% Savings Checklist &amp; New Tools Alerts</h2>
+          <p>Receive our 2026–2027 AWS cost-reduction playbook (EBS gp3, Graviton, NAT Gateway, Bedrock Prompt Caching) plus instant alerts when we release new free browser tools. $0 forever, unsubscribe anytime.</p>
+        </div>
+        <form class="lead-form" action="https://gabbler407.gumroad.com/subscribe" method="get" target="_blank" rel="noopener" data-ga-subscribe="1">
+          <input type="hidden" name="utm_source" value="aws-cloud-tools" />
+          <input type="hidden" name="utm_medium" value="lead-magnet" />
+          <input type="hidden" name="utm_campaign" value="finops-40-checklist" />
+          <input class="input" type="email" name="email" placeholder="architect@company.com" aria-label="Your work or personal email" />
+          <button class="btn btn-emerald" type="submit">Get Free Checklist →</button>
+        </form>
+      </div>
+      <div class="b2b-card">
+        <div>
+          <span class="badge">B2B TEAM &amp; FINOPS AUDIT</span>
+          <h2>AWS FinOps Audit, AI Agents &amp; Team Kits (5–10+ Seats)</h2>
+          <p>Cut 30–40% AWS waste, deploy self-hosted B2B AI agents for your company, or license our FinOps &amp; CloudCert Vault Kits for your engineering team.</p>
+        </div>
+        <div class="btn-row" style="margin-top:0;">
+          <a class="btn btn-primary" href="https://turingagentes.com/?utm_source=aws-cloud-tools&amp;utm_medium=b2b-card&amp;utm_campaign=finops-audit" target="_blank" rel="noopener">TuringAgentes.com →</a>
+          <a class="btn" href="https://gabbler407.gumroad.com/?utm_source=aws-cloud-tools&amp;utm_medium=b2b-card&amp;utm_campaign=gumroad-kits" target="_blank" rel="noopener">Gumroad Kits</a>
+          <a class="btn" href="mailto:gabriel@turingagentes.com?subject=AWS%20FinOps%20Audit%20%2F%20Team%20License">Email B2B</a>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div>© 2026 TuringTec · 100% Client-Side Browser Tools (Zero Cloud Credentials Uploaded) · Updated 2026-12-13</div>
+      <div>
+        <a href="https://github.com/gabhack/aws-finops-guard" target="_blank" rel="noopener">AWS FinOps Guard</a> ·
+        <a href="https://gabrielnino.com/cloudcert-lab/" target="_blank" rel="noopener">CloudCert Lab (16 Certs · 4,220 Qs)</a> ·
+        <a href="https://www.amazon.com/dp/B0HTKF39YF" target="_blank" rel="noopener">MCP &amp; AI Agents Handbook ($2.99)</a> ·
+        <a href="https://turingagentes.com/" target="_blank" rel="noopener">TuringAgentes.com</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

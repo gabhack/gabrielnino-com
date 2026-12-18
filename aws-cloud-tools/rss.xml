@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AWS Cloud & AI FinOps DevTools — 66 Free Cost Calculators</title>
+    <link>https://gabrielnino.com/aws-cloud-tools/</link>
+    <description>66 zero-signup interactive AWS & AI FinOps cost calculators comparing Bedrock, NAT Gateway, EKS, Lambda, S3, OpenSearch and RDS.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 18 Dec 2026 00:44:33 +0000</lastBuildDate>
+    <atom:link href="https://gabrielnino.com/aws-cloud-tools/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AWS Cloud, FinOps &amp; LLM Developer Tools (Free Browser Suite 2026) | TuringTec</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>66 free client-side AWS FinOps, AI/Bedrock, Networking, Database &amp; IAM developer calculators with zero signup.</description>
+    </item>
+    <item>
+      <title>AWS IAM Policy Least-Privilege Auditor &amp; Wildcard Fixer (Free Online Tool)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-iam-policy-auditor/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-iam-policy-auditor/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Paste any AWS IAM JSON policy to instantly detect Action:* wildcards, Resource:* over-permissions, privilege escalation vectors (iam:PassRole, sts:AssumeRole), and get a 0-100 least-privilege score in your browser.</description>
+    </item>
+    <item>
+      <title>AWS Bedrock &amp; LLM API Token Cost Calculator (Prompt Caching &amp; Batch 2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-bedrock-llm-cost-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-bedrock-llm-cost-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Calculate monthly and annual AWS Bedrock, Claude, Amazon Nova, OpenAI GPT-4o, and Gemini API token spend — plus instant Prompt Caching (up to 90% off) and Batch Inference (50% off) savings.</description>
+    </item>
+    <item>
+      <title>AWS EventBridge 6-Field Cron Expression Builder &amp; Terraform Generator</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-eventbridge-cron-builder/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-eventbridge-cron-builder/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Build and validate AWS EventBridge / CloudWatch 6-field cron expressions (minutes, hours, day-of-month, month, day-of-week, year) with instant Terraform aws_cloudwatch_event_rule code.</description>
+    </item>
+    <item>
+      <title>AWS ECS Fargate Pricing Calculator (ARM64 Graviton &amp; Spot Savings 2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-fargate-ecs-cost-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-fargate-ecs-cost-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Calculate monthly AWS ECS Fargate costs in us-east-1 across x86_64, ARM64 Graviton (~20% cheaper), and Fargate Spot (~70% off) with instant task sizing.</description>
+    </item>
+    <item>
+      <title>AWS DynamoDB On-Demand vs Provisioned Cost Calculator (RCU/WCU 2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-dynamodb-cost-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-dynamodb-cost-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare AWS DynamoDB On-Demand vs Provisioned Capacity monthly costs based on reads/sec, writes/sec, item size (KB), and storage (GB).</description>
+    </item>
+    <item>
+      <title>Terraform AWS FinOps &amp; Security Linter (Free Browser Waste Checker)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/terraform-aws-finops-linter/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/terraform-aws-finops-linter/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Paste Terraform (.tf) HCL code to instantly catch gp2 EBS waste, x86 vs Graviton overspend, expensive NAT Gateways, and unencrypted storage — 100% locally in your browser.</description>
+    </item>
+    <item>
+      <title>AWS Lambda Pricing Calculator (ARM64 Graviton vs x86_64 &amp; Free Tier 2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-lambda-cost-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-lambda-cost-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Calculate monthly AWS Lambda request and GB-second duration costs across x86_64 and ARM64 Graviton (20% cheaper) with the permanent 1M requests / 400k GB-s Free Tier.</description>
+    </item>
+    <item>
+      <title>AWS S3 Storage Class Cost Calculator (Standard vs Intelligent-Tiering vs Glacier IR 2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-s3-storage-cost-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-s3-storage-cost-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare monthly Amazon S3 costs across S3 Standard ($0.023/GB), S3 Intelligent-Tiering, and S3 Glacier Instant Retrieval ($0.004/GB + $0.03/GB retrieval) in us-east-1.</description>
+    </item>
+    <item>
+      <title>AWS API Gateway (HTTP vs REST) vs Application Load Balancer (ALB) Cost Calculator 2026</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-api-gateway-vs-alb-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-api-gateway-vs-alb-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare monthly costs of AWS API Gateway HTTP API ($1.00/M), REST API ($3.50/M), and Application Load Balancer ($16.43 base + LCUs) for any monthly API volume.</description>
+    </item>
+    <item>
+      <title>AWS CloudWatch Logs Cost Calculator (Standard vs Infrequent Access 2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-cloudwatch-logs-cost-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-cloudwatch-logs-cost-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Calculate monthly AWS CloudWatch Logs ingestion ($0.50/GB Standard vs $0.25/GB Infrequent Access) and compressed storage costs ($0.03 vs $0.018/GB) in us-east-1.</description>
+    </item>
+    <item>
+      <title>AWS Aurora Serverless v2 (ACU) vs RDS PostgreSQL Cost Calculator 2026</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-aurora-serverless-vs-rds-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-aurora-serverless-vs-rds-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare monthly AWS Aurora Serverless v2 ($0.12/ACU-hr + scale-to-zero) against provisioned Amazon RDS PostgreSQL (Single-AZ &amp; Multi-AZ) in us-east-1.</description>
+    </item>
+    <item>
+      <title>AWS VPC CIDR Subnet Calculator (5 Reserved IPs &amp; Terraform Multi-AZ)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-vpc-cidr-subnet-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-vpc-cidr-subnet-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Calculate exact usable IP addresses in any AWS VPC subnet CIDR (/16 to /28) accounting for AWS</description>
+    </item>
+    <item>
+      <title>AWS NAT Gateway vs Free VPC Gateway Endpoint Cost Calculator (us-east-1 2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-nat-gateway-vs-vpc-endpoint-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-nat-gateway-vs-vpc-endpoint-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Calculate monthly AWS NAT Gateway costs ($0.045/hr + $0.045/GB) and see instant savings from routing S3 &amp; DynamoDB traffic through $0.00 VPC Gateway Endpoints.</description>
+    </item>
+    <item>
+      <title>AWS SQS (Standard vs FIFO) vs SNS vs EventBridge Cost Calculator 2026</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-sqs-sns-eventbridge-cost-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-sqs-sns-eventbridge-cost-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare monthly AWS messaging costs across SQS Standard ($0.40/M), SQS FIFO ($0.50/M), SNS ($0.50/M + free SQS/Lambda fan-out), and EventBridge custom events ($1.00/M) including 64KB chunking.</description>
+    </item>
+    <item>
+      <title>AWS EC2 On-Demand vs Compute Savings Plans vs Spot Discount Calculator 2026</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-ec2-savings-plan-spot-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-ec2-savings-plan-spot-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Calculate monthly and annual AWS EC2 savings by splitting workloads across Compute Savings Plans (up to 66% off), Spot Instances (up to 90% off), and On-Demand.</description>
+    </item>
+    <item>
+      <title>AWS EBS gp2 vs gp3 vs io2 Cost &amp; IOPS Calculator (2026 Free FinOps Tool)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-ebs-gp2-vs-gp3-vs-io2-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-ebs-gp2-vs-gp3-vs-io2-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare monthly AWS EBS storage, provisioned IOPS, and throughput costs across gp2 ($0.10/GB), gp3 ($0.08/GB with 3,000 free IOPS &amp; 125 MB/s), and io2 ($0.125/GB + $0.065/IOPS) in us-east-1.</description>
+    </item>
+    <item>
+      <title>AWS CloudFront vs S3 Direct Data Transfer Egress Calculator (Free 2026 Tool)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-cloudfront-vs-s3-egress-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-cloudfront-vs-s3-egress-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare serving files directly from Amazon S3 ($0.09/GB egress) vs placing Amazon CloudFront in front (1 TB/mo + 10M requests Always-Free + $0 S3 origin fetch).</description>
+    </item>
+    <item>
+      <title>AWS Step Functions Standard vs Express Workflows Cost Calculator (2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-step-functions-standard-vs-express-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-step-functions-standard-vs-express-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare AWS Step Functions Standard Workflows ($25/M state transitions) vs Express Workflows ($1/M requests + $0.00001667/GB-s) to cut serverless orchestration bills by up to 99%.</description>
+    </item>
+    <item>
+      <title>AWS EKS vs ECS Fargate Cost Calculator — Control Plane &amp; Extended Support (2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-eks-vs-ecs-fargate-cost-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-eks-vs-ecs-fargate-cost-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare Amazon EKS ($0.10/hr Standard or $0.60/hr Extended Support control plane per cluster) vs Amazon ECS ($0.00/hr control plane) running identical Fargate vCPU &amp; RAM workloads.</description>
+    </item>
+    <item>
+      <title>AWS Secrets Manager vs SSM Parameter Store vs KMS Cost Calculator (2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-secrets-manager-vs-ssm-parameter-store-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-secrets-manager-vs-ssm-parameter-store-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare AWS Secrets Manager ($0.40/secret/mo + $0.05/10k API calls) vs SSM Parameter Store Standard ($0.00/mo up to 10k SecureString) &amp; Advanced ($0.05/param/mo) plus KMS CMK fees.</description>
+    </item>
+    <item>
+      <title>Amazon Bedrock Knowledge Bases Vector Store Cost Calculator (OpenSearch vs S3 Vectors vs Aurora pgvector)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-bedrock-rag-vector-store-cost-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-bedrock-rag-vector-store-cost-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare monthly AWS RAG vector database costs for Amazon Bedrock Knowledge Bases: OpenSearch Serverless OCUs vs Amazon S3 Vectors (up to 90% cheaper) vs Aurora PostgreSQL pgvector.</description>
+    </item>
+    <item>
+      <title>AWS ElastiCache Valkey vs Redis OSS Cost Calculator (Node &amp; Serverless 2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-elasticache-valkey-vs-redis-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-elasticache-valkey-vs-redis-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Calculate your 20% node savings and 33%+ serverless savings migrating Amazon ElastiCache from Redis OSS ($0.125/GB-hr, 1 GB min ~$91/mo) to Valkey ($0.084/GB-hr, 100 MB min ~$6/mo).</description>
+    </item>
+    <item>
+      <title>AWS Transit Gateway vs VPC Peering Cost &amp; Mesh Calculator (2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-transit-gateway-vs-vpc-peering-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-transit-gateway-vs-vpc-peering-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare AWS Transit Gateway ($0.05/hr attachment = $36.50/mo + $0.02/GB processing) vs VPC Peering ($0/hr, $0/GB same-AZ, $0.01/GB cross-AZ) and see full-mesh connection counts.</description>
+    </item>
+    <item>
+      <title>AWS WAF vs Shield Advanced Breakeven Cost Calculator (2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-waf-vs-shield-advanced-cost-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-waf-vs-shield-advanced-cost-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Calculate monthly AWS WAF bills ($5/WebACL + $1/rule + $0.60/M requests) and find the exact traffic breakeven point vs AWS Shield Advanced ($3,000/mo flat including 50B WAF requests).</description>
+    </item>
+    <item>
+      <title>AWS RDS Extended Support Cost Calculator — MySQL 5.7/8.0 &amp; PostgreSQL 11-13 (2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-rds-extended-support-cost-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-rds-extended-support-cost-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Calculate your hidden AWS RDS &amp; Aurora Extended Support surcharge ($0.10/vCPU-hr Years 1-2, $0.20/vCPU-hr Year 3 — doubled for Multi-AZ + Read Replicas) before automatic enrollment hits your bill.</description>
+    </item>
+    <item>
+      <title>AWS Kinesis Data Streams vs Amazon MSK Serverless Cost Calculator (2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-kinesis-vs-msk-serverless-cost-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-kinesis-vs-msk-serverless-cost-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare Amazon Kinesis Data Streams (Provisioned $0.015/shard-hr vs On-Demand $0.04/stream-hr + $0.08/GB) against Amazon MSK Serverless ($0.75/cluster-hr = ~$547.50/mo floor).</description>
+    </item>
+    <item>
+      <title>AWS Redshift Serverless (RPU) vs Amazon Athena ($5/TB) Cost Calculator (2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-redshift-serverless-vs-athena-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-redshift-serverless-vs-athena-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare Amazon Redshift Serverless ($0.375/RPU-hr active compute + $0.024/GB RMS) vs Amazon Athena ($5.00/TB scanned, $0 idle) and see Parquet 90% scan reduction impact.</description>
+    </item>
+    <item>
+      <title>AWS EBS Snapshots Standard vs Archive &amp; AWS Backup Cold Storage Calculator (2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-ebs-snapshots-standard-vs-archive-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-ebs-snapshots-standard-vs-archive-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Calculate 75% monthly backup savings moving long-term EBS snapshots from Standard ($0.05/GB-mo) to EBS Snapshots Archive / AWS Backup Cold Storage ($0.0125/GB-mo, 90-day min).</description>
+    </item>
+    <item>
+      <title>Amazon Aurora DSQL vs Aurora Serverless v2 vs DynamoDB Cost Calculator (2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-aurora-dsql-vs-serverless-vs-dynamodb-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-aurora-dsql-vs-serverless-vs-dynamodb-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare monthly Amazon Aurora DSQL ($8/M DPUs + $0.33/GB-mo + free tier) vs Aurora Serverless v2 ($0.12/ACU-hr) and DynamoDB On-Demand in us-east-1.</description>
+    </item>
+    <item>
+      <title>AWS App Runner vs ECS Fargate Cost Calculator — Active vs Warm Idle (2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-app-runner-vs-ecs-fargate-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-app-runner-vs-ecs-fargate-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare AWS App Runner ($0.064/active vCPU-hr + $0.007/GB-hr warm idle memory, $0 idle vCPU) against Amazon ECS Fargate ($0.04048/vCPU-hr always-on or Graviton ARM64 20% off).</description>
+    </item>
+    <item>
+      <title>Amazon Cognito Pricing Calculator — Lite vs Essentials vs Plus Tiers (2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-cognito-pricing-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-cognito-pricing-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Calculate monthly Amazon Cognito User Pool costs across Lite (10k free MAUs + $0.0055/MAU), Essentials (10k free + $0.015/MAU), Plus ($0.020/MAU, 0 free), and SAML/OIDC federation.</description>
+    </item>
+    <item>
+      <title>AWS Glue (DPU) vs Amazon EMR Serverless (vCPU/RAM) Cost Calculator (2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-glue-vs-emr-serverless-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-glue-vs-emr-serverless-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare AWS Glue Standard ($0.44/DPU-hr), Glue Flex ($0.29/DPU-hr), and Glue Graviton ($0.277/DPU-hr) against Amazon EMR Serverless ($0.052624/vCPU-hr + $0.0057785/GB-hr).</description>
+    </item>
+    <item>
+      <title>AWS CloudTrail &amp; Amazon GuardDuty Security Cost Calculator (2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-cloudtrail-and-guardduty-cost-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-cloudtrail-and-guardduty-cost-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Estimate monthly AWS CloudTrail (free 1st management copy, $2/100k extra, $0.10/100k data events) and Amazon GuardDuty ($4/M CloudTrail events + tiered VPC Flow/DNS logs per GB).</description>
+    </item>
+    <item>
+      <title>Amazon S3 Express One Zone vs S3 Standard Cost Calculator (2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-s3-express-one-zone-vs-standard-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-s3-express-one-zone-vs-standard-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare Amazon S3 Standard ($0.023/GB + $0.005/1k PUT, $0.0004/1k GET) vs S3 Express One Zone ($0.11/GB + 80% cheaper PUT/GET requests) for high-frequency ML &amp; analytics.</description>
+    </item>
+    <item>
+      <title>Amazon Route 53 Pricing Calculator — Hosted Zones, Queries &amp; Health Checks (2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-route53-pricing-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-route53-pricing-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Calculate monthly Amazon Route 53 DNS costs: Hosted Zones ($0.50 first 25, $0.10 after), Standard ($0.40/M) vs Latency ($0.60/M) vs Free AWS Alias queries, and Health Checks.</description>
+    </item>
+    <item>
+      <title>Amazon SES vs SendGrid vs Resend Transactional Email Cost Calculator (2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-ses-vs-sendgrid-vs-resend-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-ses-vs-sendgrid-vs-resend-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare transactional email costs per 1,000 emails across Amazon SES ($0.10/1k À la carte, $0.16/1k Essentials), Resend ($20/50k + $0.90/1k), and SendGrid ($19.95–$89.95+).</description>
+    </item>
+    <item>
+      <title>Amazon EFS Standard vs Infrequent Access &amp; Elastic Throughput Calculator (2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-efs-standard-vs-ia-elastic-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-efs-standard-vs-ia-elastic-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Calculate up to 92% Amazon EFS storage savings using Lifecycle Management to move cold files from Standard ($0.30/GB) to Infrequent Access ($0.016/GB + $0.01/GB read) with Elastic Throughput.</description>
+    </item>
+    <item>
+      <title>AI Agent &amp; MCP Server Cost &amp; ROI Calculator — Tool Schema Token Overhead &amp; Prompt Caching (2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/mcp-server-ai-agent-roi-cost-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/mcp-server-ai-agent-roi-cost-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Calculate monthly LLM token costs, MCP tool-definition schema overhead, 50-80% prompt caching savings, hosting spend, net monthly value, and payback period for production AI Agents.</description>
+    </item>
+    <item>
+      <title>AWS Serverless (Lambda + Fargate) vs EC2 TCO Cost Calculator (Free 2026 Migration Estimator)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-serverless-vs-ec2-tco-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-serverless-vs-ec2-tco-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare total cost of ownership (TCO) between AWS Lambda ARM64 serverless, ECS Fargate, and 24/7 EC2 instances including idle capacity waste, Compute Savings Plans, and patching ops overhead.</description>
+    </item>
+    <item>
+      <title>AWS EBS Adaptive Volumes vs gp3/io2 Cost Calculator (re:Invent 2026 Pay-for-Used Savings)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-ebs-adaptive-volumes-vs-gp3-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-ebs-adaptive-volumes-vs-gp3-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Estimate up to 50% block storage savings with AWS re:Invent 2026 EBS Adaptive Volumes (pay for actual stored data) compared to over-provisioned gp3 and io2 volumes.</description>
+    </item>
+    <item>
+      <title>Amazon Bedrock Gateway Smart Routing &amp; AI Budgets Savings Calculator (re:Invent 2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-bedrock-gateway-routing-budget-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-bedrock-gateway-routing-budget-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Calculate 40%–55% LLM inference savings using Amazon Bedrock Gateway prompt routing (sending simple queries to Nova Micro / Claude Haiku instead of frontier models) + hard AWS AI Budget caps.</description>
+    </item>
+    <item>
+      <title>Self-Hosted GPU (vLLM on EKS/EC2) vs Managed Bedrock/Claude API Break-Even Calculator (2026–2027)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-gpu-llm-inference-vs-bedrock-api-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-gpu-llm-inference-vs-bedrock-api-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Calculate the exact monthly token break-even point between managed LLM APIs (Amazon Bedrock, Claude, Nova) and self-hosted open-weight models (Llama/DeepSeek on AWS g6e/p5 GPU nodes with vLLM).</description>
+    </item>
+    <item>
+      <title>AWS Security Hub, Inspector v2 &amp; Amazon Macie Monthly Cost Calculator (2026–2027)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-security-hub-inspector-macie-cost-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-security-hub-inspector-macie-cost-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Estimate monthly AWS Cloud Security Posture Management (CSPM) &amp; vulnerability scanning spend across Security Hub (checks + findings), Amazon Inspector (EC2/ECR/Lambda), and Amazon Macie (S3 PII discovery).</description>
+    </item>
+    <item>
+      <title>AWS Data Transfer, Cross-AZ &amp; Internet Egress Cost Calculator (2026–2027)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-data-transfer-cross-az-egress-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-data-transfer-cross-az-egress-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Calculate hidden AWS Data Transfer charges across Internet Egress ($0.09/GB after 100 GB free), Cross-AZ traffic ($0.02/GB round-trip), Cross-Region replication ($0.02/GB), and CloudFront 1 TB Free savings.</description>
+    </item>
+    <item>
+      <title>AWS S3 Glacier Retrieval &amp; Early Deletion Penalty Calculator (Instant vs Flexible vs Deep Archive 2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-s3-glacier-retrieval-early-deletion-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-s3-glacier-retrieval-early-deletion-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Calculate hidden Amazon S3 Glacier costs: 90-day and 180-day early deletion penalties, Bulk vs Standard vs Expedited restore fees, and total storage cost across Instant, Flexible, and Deep Archive.</description>
+    </item>
+    <item>
+      <title>Amazon Bedrock AgentCore vs AWS Lambda MCP Server Cost Calculator (2026–2027 Serverless Agents)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-bedrock-agentcore-vs-lambda-mcp-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-bedrock-agentcore-vs-lambda-mcp-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare monthly infrastructure and LLM tool-schema token costs between Amazon Bedrock AgentCore (Runtime + Gateway semantic tool search) and DIY AWS Lambda MCP Servers.</description>
+    </item>
+    <item>
+      <title>AWS VPC Lattice vs Transit Gateway vs PrivateLink Cost Calculator (2026–2027)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-vpc-lattice-vs-transit-gateway-privatelink-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-vpc-lattice-vs-transit-gateway-privatelink-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare monthly AWS multi-VPC service networking costs across Amazon VPC Lattice ($0.025/service-hr + $0.025/GB + requests), AWS Transit Gateway ($0.05/attachment-hr + $0.02/GB), and AWS PrivateLink ($0.01/AZ-hr + $0.01/GB).</description>
+    </item>
+    <item>
+      <title>AWS DynamoDB Global Tables vs Aurora Global Database Cost Calculator (Multi-Region FinOps 2026)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-dynamodb-global-tables-vs-aurora-global-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-dynamodb-global-tables-vs-aurora-global-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare monthly multi-region database costs between Amazon DynamoDB Global Tables (active-active replicated writes + storage × regions) and Amazon Aurora Global Database (Serverless v2 ACUs + cross-region replication transfer).</description>
+    </item>
+    <item>
+      <title>AWS EKS Auto Mode (12% Fee) vs Self-Managed Karpenter EC2 vs EKS Fargate Cost Calculator (2026–2027)</title>
+      <link>https://gabrielnino.com/aws-cloud-tools/tools/aws-eks-auto-mode-vs-karpenter-fargate-calculator/</link>
+      <guid isPermaLink="true">https://gabrielnino.com/aws-cloud-tools/tools/aws-eks-auto-mode-vs-karpenter-fargate-calculator/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:44:33 +0000</pubDate>
+      <description>Compare monthly Amazon EKS compute costs across EKS Auto Mode (~12% On-Demand surcharge even on Spot/SP), Self-Managed Karpenter EC2, and AWS Fargate serverless pods.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-density="comfortable">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Microsoft Azure AI-103 Free Practice Exam — Developing AI Apps &amp; Agents (2026–2027) | CloudCert Lab</title>
+  <meta name="description" content="Practice Microsoft Azure AI-103 (successor to AI-102) scenarios free: Microsoft Foundry, Foundry Agent Service, MCP Servers, Hybrid RAG with Azure AI Search &amp; Content Safety." />
+  <link rel="canonical" href="https://gabrielnino.com/cloudcert-lab/exams/azure-ai-103/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Microsoft Azure AI-103 Free Practice Exam — Developing AI Apps &amp; Agents (2026–2027)" />
+  <meta property="og:description" content="Practice Microsoft Azure AI-103 (successor to AI-102) scenarios free: Microsoft Foundry, Foundry Agent Service, MCP Servers, Hybrid RAG with Azure AI Search &amp; Content Safety." />
+  <meta property="og:url" content="https://gabrielnino.com/cloudcert-lab/exams/azure-ai-103/" />
+  <meta property="og:image" content="https://gabrielnino.com/cloudcert-lab/assets/og/azure-ai-103.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Microsoft Azure AI-103 Free Practice Exam — Developing AI Apps &amp; Agents (2026–2027)" />
+  <meta name="twitter:description" content="Practice Microsoft Azure AI-103 (successor to AI-102) scenarios free: Microsoft Foundry, Foundry Agent Service, MCP Servers, Hybrid RAG with Azure AI Search &amp; Content Safety." />
+  <meta name="twitter:image" content="https://gabrielnino.com/cloudcert-lab/assets/og/azure-ai-103.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <script src="https://gumroad.com/js/gumroad.js" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CloudCert Lab", "item": "https://gabrielnino.com/cloudcert-lab/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Azure AI-103 Practice Exam", "item": "https://gabrielnino.com/cloudcert-lab/exams/azure-ai-103/"}]}, {"@type": "Course", "name": "Microsoft Azure AI-103 Practice Exams 2026: AI & Agents", "description": "Practice Microsoft Azure AI-103 (successor to AI-102) scenarios free: Microsoft Foundry, Foundry Agent Service, MCP Servers, Hybrid RAG with Azure AI Search & Content Safety.", "url": "https://gabrielnino.com/cloudcert-lab/exams/azure-ai-103/", "provider": {"@type": "Organization", "name": "CloudCert Lab", "sameAs": "https://gabrielnino.com/cloudcert-lab/"}, "offers": [{"@type": "Offer", "category": "Free", "price": "0", "priceCurrency": "USD", "url": "https://gabrielnino.com/cloudcert-lab/?exam=azure-ai-103&mode=study"}, {"@type": "Offer", "category": "Paid", "price": "19.99", "priceCurrency": "USD", "url": "https://gabbler407.gumroad.com/l/cloudcert-lab-pro"}]}, {"@type": ["LearningResource", "Quiz"], "@id": "https://gabrielnino.com/cloudcert-lab/exams/azure-ai-103/#quiz", "name": "Microsoft Azure AI-103 Free Practice Test & Diagnostic", "description": "Practice Microsoft Azure AI-103 (successor to AI-102) scenarios free: Microsoft Foundry, Foundry Agent Service, MCP Servers, Hybrid RAG with Azure AI Search & Content Safety.", "url": "https://gabrielnino.com/cloudcert-lab/exams/azure-ai-103/", "learningResourceType": "Practice Test", "educationalLevel": "Professional Certification", "isAccessibleForFree": true, "educationalAlignment": {"@type": "AlignmentObject", "alignmentType": "educationalSubject", "targetName": "Microsoft Azure AI-103 Official Exam Blueprint"}, "hasPart": [{"@type": "Question", "name": "A multinational bank is onboarding four AI engineering squads (Treasury, Fraud, Retail Banking, and Wealth) into Microsoft Foundry. All squads must share one centralized Managed Virtual Network, one Azure Key Vault, and corporate Private Endpoints, while keeping each squad's uploaded datasets, evaluation runs, agents, and developer RBAC strictly isolated. What Foundry topology should the cloud architect deploy?", "acceptedAnswer": {"@type": "Answer", "text": "Option B: One Microsoft Foundry Hub managing shared network and Key Vault infrastructure, with four separate Foundry Projects scoped by RBAC. — Option B is correct because a Microsoft Foundry Hub acts as the enterprise governance and infrastructure boundary (Managed VNet, Private Endpoints, Key Vault, shared Connections), while child Foundry Projects isolate each team's data, agents, evaluations, and RBAC cleanly. Option A fails because four subscriptions duplicate networking and Key Vault operations unnecessarily. Option C fails because folder naming conventions provide zero security isolation inside a single Project. Option D fails because standalone single-service accounts lack Foundry Project governance and Owner roles violate least privilege."}}, {"@type": "Question", "name": "A Python microservice hosted on Azure Container Apps calls a GPT-4o deployment in Microsoft Foundry using DefaultAzureCredential(). After disabling local key authentication (disableLocalAuth=true) on the Azure OpenAI resource, all inference requests begin returning HTTP 403 Forbidden. Which action resolves the error while adhering to Microsoft Zero Trust standards?", "acceptedAnswer": {"@type": "Answer", "text": "Option C: Assign the Container App's Managed Identity the Cognitive Services OpenAI User RBAC role on the Azure OpenAI resource. — Option C is correct because HTTP 403 Forbidden indicates Entra ID authentication succeeded, but the Managed Identity lacks data-plane RBAC authorization; Cognitive Services OpenAI User grants least-privilege inference access. Option A fails because re-enabling static API keys violates Zero Trust and keyless security mandates. Option B fails because Subscription Owner grants excessive administrative permissions. Option D fails because InteractiveBrowserCredential requires a human login popup and cannot run in a headless Container App."}}, {"@type": "Question", "name": "A global SaaS platform runs an enterprise support copilot backed by a Provisioned Throughput Unit (PTU) deployment in East US 2. During Monday morning peaks, traffic exceeds PTU capacity by 35%, triggering HTTP 429 errors for paying customers, while an internal QA team consumes 30% of the PTU quota running load tests. How should the AI engineer resolve both problems with minimal application code changes?", "acceptedAnswer": {"@type": "Answer", "text": "Option A: Place Azure API Management (APIM) AI Gateway in front of Foundry, enforce per-subscription llm-token-limit policies, and configure a priority backend pool spilling overflow traffic to a Global Standard Pay-As-You-Go deployment. — Option A is correct because APIM AI Gateway natively enforces per-tenant/team TPM quotas via llm-token-limit (blocking noisy QA neighbors) and automatically routes overflow HTTP 429 traffic from a priority-1 PTU backend to a priority-2 Pay-As-You-Go backend. Option B fails because tripling 24/7 PTU capacity wastes substantial budget for a short weekly spike. Option C fails because static 60-second frontend sleeps ruin user experience and do not throttle the QA team. Option D fails because Global Batch API is asynchronous with a 24-hour SLA and cannot serve real-time chat."}}, {"@type": "Question", "name": "A European insurance provider must process 400,000 archived claim narratives every Sunday night to classify fraud indicators and generate structured summaries. The pipeline has a 12-hour completion window, must keep data processing strictly inside the European Union, and must minimize token spend without consuming weekday interactive chat TPM quota. Which deployment option should the team select?", "acceptedAnswer": {"@type": "Answer", "text": "Option D: Data Zone Batch (EU) API processing JSONL files asynchronously. — Option D is correct because Data Zone Batch (EU) processes bulk JSONL files asynchronously within a 24-hour SLA at roughly 50% lower token cost, uses a separate batch quota pool, and pins data processing inside the European Union. Option A fails because reserving PTUs for a once-weekly batch job is prohibitively expensive. Option B fails because Global Standard can route requests outside the EU and charges full real-time token pricing. Option C fails because paying 24/7 GPU compute hours for a weekly batch job is inefficient."}}, {"@type": "Question", "name": "A defense contractor operates an air-gapped facility with zero outbound internet connectivity and must run Azure AI Language PII detection and sentiment analysis over classified maintenance logs locally. Which deployment model satisfies this strict constraint?", "acceptedAnswer": {"@type": "Answer", "text": "Option C: Azure AI Services Disconnected Docker Containers running with an approved commitment-tier license file. — Option C is correct because Disconnected Containers run entirely offline in air-gapped environments using a commitment-tier license file without sending billing telemetry over the internet. Option B fails because Connected Containers still require periodic outbound internet access to transmit billing meter counts to Azure. Option D fails because Private Endpoints still connect back to Azure cloud regions and cannot operate in a physically air-gapped facility. Option A fails because public HTTPS proxies violate the zero-internet mandate."}}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many free Azure AI-103 practice questions can I take right now?", "acceptedAnswer": {"@type": "Answer", "text": "You can read 5 full sample scenarios on this page and launch our interactive 15-question Azure AI-103 Free Diagnostic in the simulator with zero login required. The Pro Vault unlocks all 4 full-length 65-question timed mocks (260 scenarios for AI-103, plus 3,960 more across 15 other cloud certifications — 4,220 total)."}}, {"@type": "Question", "name": "How does Azure AI-103 differ from the retired Azure AI-102 exam?", "acceptedAnswer": {"@type": "Answer", "text": "Microsoft officially retired Azure AI-102 on June 30, 2026. Its successor Azure AI-103 (Developing AI Apps and Agents on Azure) shifts from standalone Cognitive Services SDKs to Microsoft Foundry Hubs & Projects, Foundry Agent Service with OpenAPI 3.0 and Model Context Protocol (MCP) tool orchestration, Hybrid Vector + Semantic Ranker RAG in Azure AI Search, Azure AI Content Understanding, and automated Foundry evaluations."}}, {"@type": "Question", "name": "What is the official time limit and passing score for Azure AI-103?", "acceptedAnswer": {"@type": "Answer", "text": "Our full-length timed mock exams mirror the official pacing of 100 minutes per 65-question exam and a 70% passing benchmark, complete with domain-level accuracy breakdowns."}}, {"@type": "Question", "name": "Is CloudCert Lab Pro a recurring subscription or a one-time payment?", "acceptedAnswer": {"@type": "Answer", "text": "It is a single one-time payment of $19.99 USD via Gumroad. It activates all 16 certifications (4,220 scenarios across 44 timed mock exams), includes an offline HTML bundle and Master Cheat Sheets PDF, and includes lifetime 2026–2027 updates."}}]}, {"@type": "EducationalOccupationalCredential", "name": "Microsoft Azure AI-103", "credentialCategory": "Professional Certification", "educationalLevel": "Associate", "identifier": "AI-103", "recognizedBy": {"@type": "Organization", "name": "Microsoft", "url": "https://learn.microsoft.com/en-us/credentials/"}, "url": "https://gabrielnino.com/cloudcert-lab/exams/azure-ai-103/"}]}</script>
+  <script>
+    (function () {
+      var t = localStorage.getItem("cloudcert_theme");
+      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8NYSKT483"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Y8NYSKT483');
+    document.addEventListener('click', function(e){
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if(!a) return;
+      var h = a.getAttribute('href') || '';
+      if(h.includes('gumroad.com')) gtag('event', 'click_gumroad_checkout', {link_url: h});
+      else if(h.includes('amazon.com')) gtag('event', 'click_kdp_book', {link_url: h});
+      else if(h.includes('udemy.com')) gtag('event', 'click_udemy_course', {link_url: h});
+    });
+  </script>
+</head>
+<body class="has-sticky-cro">
+  <div class="accent-bar" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-group" href="../../" style="text-decoration:none; color:inherit;">
+        <div class="brand-mark">CC</div>
+        <div>
+          <div class="brand-title">CloudCert Lab</div>
+          <div class="brand-sub">Microsoft Azure · AI-103 (2026–2027)</div>
+        </div>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../../?exam=azure-ai-103&amp;mode=study">Start Free 15 Qs</a>
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=azure-ai-103" rel="noopener">Unlock 4,220 Qs ($19.99)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="exam-breadcrumb" aria-label="Breadcrumb">
+      <a href="../../">All 16 Cloud, AI &amp; Security Certs</a>
+      <span>/</span>
+      <a href="../">Exam Guides</a>
+      <span>/</span>
+      <span>Microsoft Azure AI-103 Practice Exam</span>
+    </nav>
+
+    <section class="card hero">
+      <div>
+        <span class="badge badge-brand">MICROSOFT AZURE · AI-103 · UPDATED 2026–2027</span>
+        <h1>Microsoft Azure AI-103 Free Practice Exam — Developing AI Apps &amp; Agents (2026–2027)</h1>
+        <p>Replacing legacy Azure AI-102, Microsoft Azure AI-103 (Developing AI Apps and Agents on Azure) tests production engineering across Microsoft Foundry Hubs &amp; Projects, Foundry Agent Service, Model Context Protocol (MCP) tools, multi-agent orchestration, Hybrid RAG with Azure AI Search, and Prompt Shields.</p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:0.55rem; min-width:235px;">
+        <a class="btn btn-primary" href="../../?exam=azure-ai-103&amp;mode=study">Launch Free 15-Q Simulator →</a>
+        <a class="btn" href="../../?exam=azure-ai-103&amp;mode=exam">Take Free Timed Diagnostic</a>
+        <a class="btn" href="../../?tool=calculator&amp;cert=azure-ai-103">Pass Readiness Calculator</a>
+        <a class="btn btn-ghost" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=azure-ai-103" rel="noopener">Unlock All 260 Qs + 10 Certs ($19.99)</a>
+      </div>
+    </section>
+
+    <section class="stats-grid" aria-label="Exam specifications">
+      <div class="stat-card">
+        <div class="stat-label">Exam Pacing</div>
+        <div class="stat-value">100 min</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Passing Benchmark</div>
+        <div class="stat-value">70%</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Full Pro Question Bank</div>
+        <div class="stat-value">260 Qs (4 Mocks)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Retake Protection</div>
+        <div class="stat-value">$165 Fee vs $19.99 (88% Off)</div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:1.25rem;">
+      <h2 style="margin:0 0 0.35rem; font-size:1.15rem;">Official Microsoft Azure AI-103 Blueprint Domains &amp; 2026–2027 Weights</h2>
+      <p style="margin:0 0 0.65rem; font-size:var(--fs-sm); line-height:1.55;">
+        <strong>Quick Answer:</strong> Microsoft Azure AI-103 (<strong>Developing AI Apps and Agents on Azure</strong>, replacing retired AI-102) runs 100 minutes with a 700/1000 passing score ($165 USD). The largest domain is <strong>Implement Generative AI &amp; Agentic Solutions (30–35%)</strong> covering Foundry Agent Service, MCP tools, Hybrid RAG, and Content Safety, followed by <strong>Plan &amp; Manage Azure AI Solutions (20–25%)</strong> and three 10–15% Vision, NLP, and Document Intelligence domains.
+      </p>
+      <p style="margin:0 0 0.75rem; color:var(--muted); font-size:var(--fs-sm);">4 Full-Length 65-Question Mock Tests (260 Scenarios) · Microsoft Foundry, Agentic AI, MCP, Hybrid RAG &amp; Safety</p>
+      <table class="domain-table">
+        <thead><tr><th>Domain</th><th>Scored Exam Objective Area (2026 Official Weight)</th></tr></thead>
+        <tbody><tr><td><strong>Domain 1 (20–25%)</strong></td><td>Plan and Manage an Azure AI Solution (Microsoft Foundry, Entra ID RBAC, Quotas &amp; Telemetry)</td></tr><tr><td><strong>Domain 2 (30–35%)</strong></td><td>Implement Generative AI &amp; Agentic Solutions (Foundry Agent Service, MCP Servers, RAG &amp; Content Safety)</td></tr><tr><td><strong>Domain 3 (10–15%)</strong></td><td>Implement Computer Vision Solutions (Azure AI Vision, Multimodal Models &amp; Content Understanding)</td></tr><tr><td><strong>Domain 4 (10–15%)</strong></td><td>Implement Text Analysis &amp; Natural Language Solutions (Azure AI Language, NER &amp; Summarization)</td></tr><tr><td><strong>Domain 5 (10–15%)</strong></td><td>Implement Information Extraction Solutions (Document Intelligence &amp; Structured JSON Pipelines)</td></tr></tbody>
+      </table>
+    </section>
+
+    <section style="margin-top:1.5rem;">
+      <h2 style="margin:0 0 0.35rem; font-size:1.2rem;">5 Free AI-103 Scenario-Based Sample Questions (With Explanations &amp; Exam Hacks)</h2>
+      <p style="margin:0 0 0.75rem; color:var(--muted); font-size:var(--fs-sm);">
+        Test yourself on real production-grade scenarios below, or <a href="../../?exam=azure-ai-103&amp;mode=study">launch the interactive 15-question simulator</a> for live timing and domain analytics.
+      </p>
+      <article class="seo-sample-q">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.55rem;">
+            <span class="badge badge-info">Sample Q1 · Domain 1: Plan and Manage Azure AI Solutions</span>
+            <span class="badge badge-neutral">SINGLE-SELECT</span>
+          </div>
+          <p style="margin:0 0 0.5rem; font-weight:600;">A multinational bank is onboarding four AI engineering squads (Treasury, Fraud, Retail Banking, and Wealth) into Microsoft Foundry. All squads must share one centralized Managed Virtual Network, one Azure Key Vault, and corporate Private Endpoints, while keeping each squad&#x27;s uploaded datasets, evaluation runs, agents, and developer RBAC strictly isolated. What Foundry topology should the cloud architect deploy?</p>
+          <ol type="A"><li><strong>A.</strong> Four separate Azure subscriptions with peered virtual networks and duplicated Key Vaults.</li><li><strong>B.</strong> One Microsoft Foundry Hub managing shared network and Key Vault infrastructure, with four separate Foundry Projects scoped by RBAC.</li><li><strong>C.</strong> One Microsoft Foundry Project shared by all squads using folder naming conventions to separate datasets.</li><li><strong>D.</strong> Four standalone Azure AI Services single-service accounts with shared subscription-level Owner roles.</li></ol>
+          <details>
+            <summary>Reveal Verified Answer (B), Technical Explanation &amp; Exam Hack</summary>
+            <div style="margin-top:0.65rem; font-size:var(--fs-sm);">
+              <p style="margin:0 0 0.5rem;"><strong style="color:var(--success);">Correct Answer: Option B</strong></p>
+              <p style="margin:0;">Option B is correct because a Microsoft Foundry Hub acts as the enterprise governance and infrastructure boundary (Managed VNet, Private Endpoints, Key Vault, shared Connections), while child Foundry Projects isolate each team&#x27;s data, agents, evaluations, and RBAC cleanly. Option A fails because four subscriptions duplicate networking and Key Vault operations unnecessarily. Option C fails because folder naming conventions provide zero security isolation inside a single Project. Option D fails because standalone single-service accounts lack Foundry Project governance and Owner roles violate least privilege.</p>
+              <div class="usecase-callout"><strong>Production Use Case:</strong> Enterprise AI Centers of Excellence deploy one Hub per environment (Dev, Stage, Prod) and provision isolated Foundry Projects per business unit.</div>
+              <div class="hack-callout"><strong>Exam Hack:</strong> Shared VNet and Key Vault + isolated team data/RBAC = 1 Foundry Hub + N Foundry Projects.</div>
+            </div>
+          </details>
+        </article><article class="seo-sample-q">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.55rem;">
+            <span class="badge badge-info">Sample Q2 · Domain 1: Plan and Manage Azure AI Solutions</span>
+            <span class="badge badge-neutral">SINGLE-SELECT</span>
+          </div>
+          <p style="margin:0 0 0.5rem; font-weight:600;">A Python microservice hosted on Azure Container Apps calls a GPT-4o deployment in Microsoft Foundry using DefaultAzureCredential(). After disabling local key authentication (disableLocalAuth=true) on the Azure OpenAI resource, all inference requests begin returning HTTP 403 Forbidden. Which action resolves the error while adhering to Microsoft Zero Trust standards?</p>
+          <ol type="A"><li><strong>A.</strong> Re-enable local key authentication and inject the primary API key via an environment variable.</li><li><strong>B.</strong> Assign the Container App&#x27;s Managed Identity the Subscription Owner role.</li><li><strong>C.</strong> Assign the Container App&#x27;s Managed Identity the Cognitive Services OpenAI User RBAC role on the Azure OpenAI resource.</li><li><strong>D.</strong> Switch the Python client from DefaultAzureCredential() to InteractiveBrowserCredential().</li></ol>
+          <details>
+            <summary>Reveal Verified Answer (C), Technical Explanation &amp; Exam Hack</summary>
+            <div style="margin-top:0.65rem; font-size:var(--fs-sm);">
+              <p style="margin:0 0 0.5rem;"><strong style="color:var(--success);">Correct Answer: Option C</strong></p>
+              <p style="margin:0;">Option C is correct because HTTP 403 Forbidden indicates Entra ID authentication succeeded, but the Managed Identity lacks data-plane RBAC authorization; Cognitive Services OpenAI User grants least-privilege inference access. Option A fails because re-enabling static API keys violates Zero Trust and keyless security mandates. Option B fails because Subscription Owner grants excessive administrative permissions. Option D fails because InteractiveBrowserCredential requires a human login popup and cannot run in a headless Container App.</p>
+              <div class="usecase-callout"><strong>Production Use Case:</strong> Production microservices on AKS, Container Apps, and App Service authenticate to Foundry exclusively via Managed Identity and Cognitive Services OpenAI User.</div>
+              <div class="hack-callout"><strong>Exam Hack:</strong> HTTP 403 with DefaultAzureCredential -&gt; Grant Cognitive Services OpenAI User RBAC.</div>
+            </div>
+          </details>
+        </article><article class="seo-sample-q">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.55rem;">
+            <span class="badge badge-info">Sample Q3 · Domain 1: Plan and Manage Azure AI Solutions</span>
+            <span class="badge badge-neutral">SINGLE-SELECT</span>
+          </div>
+          <p style="margin:0 0 0.5rem; font-weight:600;">A global SaaS platform runs an enterprise support copilot backed by a Provisioned Throughput Unit (PTU) deployment in East US 2. During Monday morning peaks, traffic exceeds PTU capacity by 35%, triggering HTTP 429 errors for paying customers, while an internal QA team consumes 30% of the PTU quota running load tests. How should the AI engineer resolve both problems with minimal application code changes?</p>
+          <ol type="A"><li><strong>A.</strong> Place Azure API Management (APIM) AI Gateway in front of Foundry, enforce per-subscription llm-token-limit policies, and configure a priority backend pool spilling overflow traffic to a Global Standard Pay-As-You-Go deployment.</li><li><strong>B.</strong> Triple the reserved PTU allocation 24/7 across all days of the week to absorb the Monday morning spike.</li><li><strong>C.</strong> Ask client frontend developers to implement a 60-second static sleep timer whenever an HTTP 429 occurs.</li><li><strong>D.</strong> Migrate the real-time customer support copilot to the Azure OpenAI Global Batch API.</li></ol>
+          <details>
+            <summary>Reveal Verified Answer (A), Technical Explanation &amp; Exam Hack</summary>
+            <div style="margin-top:0.65rem; font-size:var(--fs-sm);">
+              <p style="margin:0 0 0.5rem;"><strong style="color:var(--success);">Correct Answer: Option A</strong></p>
+              <p style="margin:0;">Option A is correct because APIM AI Gateway natively enforces per-tenant/team TPM quotas via llm-token-limit (blocking noisy QA neighbors) and automatically routes overflow HTTP 429 traffic from a priority-1 PTU backend to a priority-2 Pay-As-You-Go backend. Option B fails because tripling 24/7 PTU capacity wastes substantial budget for a short weekly spike. Option C fails because static 60-second frontend sleeps ruin user experience and do not throttle the QA team. Option D fails because Global Batch API is asynchronous with a 24-hour SLA and cannot serve real-time chat.</p>
+              <div class="usecase-callout"><strong>Production Use Case:</strong> SaaS vendors front Foundry with APIM AI Gateway to combine predictable PTU baseline latency with elastic Pay-As-You-Go spillover and tenant chargeback.</div>
+              <div class="hack-callout"><strong>Exam Hack:</strong> Noisy neighbor quotas + PTU overflow -&gt; APIM AI Gateway (llm-token-limit + backend pool).</div>
+            </div>
+          </details>
+        </article><article class="seo-sample-q">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.55rem;">
+            <span class="badge badge-info">Sample Q4 · Domain 1: Plan and Manage Azure AI Solutions</span>
+            <span class="badge badge-neutral">SINGLE-SELECT</span>
+          </div>
+          <p style="margin:0 0 0.5rem; font-weight:600;">A European insurance provider must process 400,000 archived claim narratives every Sunday night to classify fraud indicators and generate structured summaries. The pipeline has a 12-hour completion window, must keep data processing strictly inside the European Union, and must minimize token spend without consuming weekday interactive chat TPM quota. Which deployment option should the team select?</p>
+          <ol type="A"><li><strong>A.</strong> Regional Provisioned Throughput Units (PTU) dedicated solely to Sunday night runs.</li><li><strong>B.</strong> Global Standard Pay-As-You-Go with temperature set to 0.0.</li><li><strong>C.</strong> Serverless Managed Compute running a custom GPU cluster billed 24/7.</li><li><strong>D.</strong> Data Zone Batch (EU) API processing JSONL files asynchronously.</li></ol>
+          <details>
+            <summary>Reveal Verified Answer (D), Technical Explanation &amp; Exam Hack</summary>
+            <div style="margin-top:0.65rem; font-size:var(--fs-sm);">
+              <p style="margin:0 0 0.5rem;"><strong style="color:var(--success);">Correct Answer: Option D</strong></p>
+              <p style="margin:0;">Option D is correct because Data Zone Batch (EU) processes bulk JSONL files asynchronously within a 24-hour SLA at roughly 50% lower token cost, uses a separate batch quota pool, and pins data processing inside the European Union. Option A fails because reserving PTUs for a once-weekly batch job is prohibitively expensive. Option B fails because Global Standard can route requests outside the EU and charges full real-time token pricing. Option C fails because paying 24/7 GPU compute hours for a weekly batch job is inefficient.</p>
+              <div class="usecase-callout"><strong>Production Use Case:</strong> Regulated EU enterprises use Data Zone Batch to run overnight compliance audits and document summarization at half price while honoring GDPR residency.</div>
+              <div class="hack-callout"><strong>Exam Hack:</strong> EU residency + offline bulk JSONL + 50% savings = Data Zone Batch (EU).</div>
+            </div>
+          </details>
+        </article><article class="seo-sample-q">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.55rem;">
+            <span class="badge badge-info">Sample Q5 · Domain 1: Plan and Manage Azure AI Solutions</span>
+            <span class="badge badge-neutral">SINGLE-SELECT</span>
+          </div>
+          <p style="margin:0 0 0.5rem; font-weight:600;">A defense contractor operates an air-gapped facility with zero outbound internet connectivity and must run Azure AI Language PII detection and sentiment analysis over classified maintenance logs locally. Which deployment model satisfies this strict constraint?</p>
+          <ol type="A"><li><strong>A.</strong> Azure OpenAI Global Standard accessed via a public HTTPS proxy.</li><li><strong>B.</strong> Azure AI Services Connected Docker Containers deployed on local Kubernetes.</li><li><strong>C.</strong> Azure AI Services Disconnected Docker Containers running with an approved commitment-tier license file.</li><li><strong>D.</strong> Microsoft Foundry Serverless API endpoints accessed through an Azure Private Endpoint.</li></ol>
+          <details>
+            <summary>Reveal Verified Answer (C), Technical Explanation &amp; Exam Hack</summary>
+            <div style="margin-top:0.65rem; font-size:var(--fs-sm);">
+              <p style="margin:0 0 0.5rem;"><strong style="color:var(--success);">Correct Answer: Option C</strong></p>
+              <p style="margin:0;">Option C is correct because Disconnected Containers run entirely offline in air-gapped environments using a commitment-tier license file without sending billing telemetry over the internet. Option B fails because Connected Containers still require periodic outbound internet access to transmit billing meter counts to Azure. Option D fails because Private Endpoints still connect back to Azure cloud regions and cannot operate in a physically air-gapped facility. Option A fails because public HTTPS proxies violate the zero-internet mandate.</p>
+              <div class="usecase-callout"><strong>Production Use Case:</strong> Defense, maritime, and critical-infrastructure operators deploy Disconnected Containers on local clusters when cloud connectivity is impossible.</div>
+              <div class="hack-callout"><strong>Exam Hack:</strong> Air-gapped zero-internet facility = Disconnected Azure AI Services Containers.</div>
+            </div>
+          </details>
+        </article>
+    </section>
+
+    <section class="card" style="margin-top:1.5rem;">
+      <span class="badge badge-info">2026–2027 CHEAT SHEET PREVIEW (5 EXAM HACKS)</span>
+      <h2 style="margin:0.45rem 0 0.35rem; font-size:1.15rem;">Top AI-103 Exam Traps &amp; Rapid-Fire Memory Hacks</h2>
+      <p style="margin:0 0 0.65rem; color:var(--muted); font-size:var(--fs-sm);">
+        Preview 5 high-yield AI-103 elimination rules. Full Master Exam Hacks Cheat Sheets PDF included free inside the Pro Vault.
+      </p>
+      <div class="hack-callout" style="margin-top:0.6rem;">
+          <strong>Hack #1 (Domain 1: Plan and Manage Azure AI Solutions):</strong> Shared VNet and Key Vault + isolated team data/RBAC = 1 Foundry Hub + N Foundry Projects.
+        </div><div class="hack-callout" style="margin-top:0.6rem;">
+          <strong>Hack #2 (Domain 1: Plan and Manage Azure AI Solutions):</strong> HTTP 403 with DefaultAzureCredential -&gt; Grant Cognitive Services OpenAI User RBAC.
+        </div><div class="hack-callout" style="margin-top:0.6rem;">
+          <strong>Hack #3 (Domain 1: Plan and Manage Azure AI Solutions):</strong> Noisy neighbor quotas + PTU overflow -&gt; APIM AI Gateway (llm-token-limit + backend pool).
+        </div><div class="hack-callout" style="margin-top:0.6rem;">
+          <strong>Hack #4 (Domain 1: Plan and Manage Azure AI Solutions):</strong> EU residency + offline bulk JSONL + 50% savings = Data Zone Batch (EU).
+        </div><div class="hack-callout" style="margin-top:0.6rem;">
+          <strong>Hack #5 (Domain 1: Plan and Manage Azure AI Solutions):</strong> Air-gapped zero-internet facility = Disconnected Azure AI Services Containers.
+        </div>
+    </section>
+
+    <section class="cro-paywall">
+      <span class="badge badge-brand">ALL 16 CERTIFICATIONS · $549 VALUE → $19.99 (SAVE 97%)</span>
+      <h3>Protect Your $165 Exam Fee — Unlock All 260 AI-103 Scenarios</h3>
+      <p style="margin:0; color:var(--muted); font-size:var(--fs-sm);">
+        Instead of paying <strong>$49.99 per course ($799+ total)</strong> or risking a <strong>$165 USD</strong> Pearson VUE retake, get instant browser activation for all 4 timed 65-question AI-103 exams <strong>plus all 15 other AWS, Azure &amp; Google Cloud banks (4,220 scenarios · 64 mocks total)</strong>, the downloadable offline HTML pack, and the Master Cheat Sheets PDF for a single one-time payment of <strong>$19.99 USD</strong>.
+      </p>
+      <div style="display:flex; gap:0.65rem; flex-wrap:wrap; margin-top:0.9rem;">
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=azure-ai-103" rel="noopener">Unlock Pro Vault on Gumroad ($19.99 One-Time) →</a>
+        <a class="btn" href="../../?exam=azure-ai-103&amp;mode=study">Try 15 Questions Free First</a>
+        <a class="btn btn-ghost" href="../../?tool=calculator&amp;cert=azure-ai-103">Pass Readiness Calculator →</a>
+      </div>
+      <div class="cro-trust-row">
+        <span>✓ One-Time Payment ($0/month)</span>
+        <span>✓ Instant AES-256 Pro Key + Offline ZIP + Cheat Sheets PDF</span>
+        <span>✓ Lifetime 2026–2027 Updates</span>
+      </div>
+    </section>
+
+    <section class="kdp-cross-sell">
+      <div>
+        <span class="badge badge-info">NEW LIVE ON AMAZON · Kindle Unlimited $0.00 · eBook $2.99</span>
+        <div style="font-weight:700; margin-top:0.3rem;">Companion Book on Amazon: Microsoft Azure AI-103 Practice Tests (260 Scenarios + 150 Q&amp;As)</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);">Study Microsoft Foundry, Agentic AI, MCP tool orchestration, and Hybrid RAG offline on Kindle Unlimited ($0.00) or grab the MCP &amp; AI Agents Handbook.</div>
+      </div>
+      <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+        <a class="btn btn-primary" href="https://www.amazon.com/dp/B0HV81FR33" target="_blank" rel="noopener">Get Azure AI-103 Kindle ($2.99 / KU $0) →</a>
+        <a class="btn" href="https://www.amazon.com/dp/B0HTKF39YF" target="_blank" rel="noopener">MCP Handbook ($2.99 / KU $0) →</a>
+      </div>
+    </section>
+
+    <section style="margin-top:1.75rem;">
+      <h2 style="margin:0 0 0.5rem; font-size:1.15rem;">Frequently Asked Questions — Microsoft Azure AI-103</h2>
+      <div class="faq-item">
+          <h3>How many free Azure AI-103 practice questions can I take right now?</h3>
+          <p>You can read 5 full sample scenarios on this page and launch our interactive 15-question Azure AI-103 Free Diagnostic in the simulator with zero login required. The Pro Vault unlocks all 4 full-length 65-question timed mocks (260 scenarios for AI-103, plus 3,960 more across 15 other cloud certifications — 4,220 total).</p>
+        </div><div class="faq-item">
+          <h3>How does Azure AI-103 differ from the retired Azure AI-102 exam?</h3>
+          <p>Microsoft officially retired Azure AI-102 on June 30, 2026. Its successor Azure AI-103 (Developing AI Apps and Agents on Azure) moves beyond standalone Cognitive Services SDKs into Microsoft Foundry Hubs &amp; Projects, Foundry Agent Service with OpenAPI 3.0 and Model Context Protocol (MCP) tool orchestration, Hybrid Vector + Semantic Ranker RAG in Azure AI Search, Azure AI Content Understanding, and automated Foundry evaluations.</p>
+        </div><div class="faq-item">
+          <h3>What is the official time limit and passing score for Azure AI-103?</h3>
+          <p>Our full-length timed mock exams mirror the official pacing of 100 minutes per 65-question exam and a 70% passing benchmark, complete with domain-level accuracy breakdowns.</p>
+        </div><div class="faq-item">
+          <h3>Is CloudCert Lab Pro a recurring subscription or a one-time payment?</h3>
+          <p>It is a single one-time payment of $19.99 USD via Gumroad. It activates all 16 certifications (4,220 scenarios across 44 timed mock exams), includes an offline HTML bundle and Master Cheat Sheets PDF, and includes lifetime 2026–2027 updates.</p>
+        </div>
+    </section>
+
+    <footer class="seo-footer">
+      <div class="seo-footer-grid">
+        <div>
+          <h4>Explore Other Free 2026–2027 Practice Exams</h4>
+          <ul><li><a href="../azure-ai-901/">Microsoft Azure AI-901 Practice Exam (260 Qs)</a></li><li><a href="../gcp-genai-leader/">Google Cloud GenAI Leader Practice Exam (260 Qs)</a></li><li><a href="../aws-aif-c01/">AWS AIF-C01 Practice Exam (260 Qs)</a></li><li><a href="../aws-mla-c01/">AWS MLA-C01 Practice Exam (260 Qs)</a></li><li><a href="../aws-dea-c01/">AWS DEA-C01 Practice Exam (260 Qs)</a></li><li><a href="../aws-dva-c03/">AWS DVA-C03 Practice Exam (260 Qs)</a></li><li><a href="../aws-dva-c02/">AWS DVA-C02 Practice Exam (260 Qs)</a></li><li><a href="../aws-saa-c03/">AWS SAA-C03 Practice Exam (260 Qs)</a></li><li><a href="../aws-clf-c02/">AWS CLF-C02 Practice Exam (260 Qs)</a></li><li><a href="../aws-aip-c01/">AWS GenAI Developer Pro AIP-C01 Exam (260 Qs)</a></li></ul>
+        </div>
+        <div>
+          <h4>2026–2027 Exam Comparisons &amp; Quick Links</h4>
+          <ul>
+            <li><a href="../azure-ai-102-vs-ai-103/">Azure AI-102 vs AI-103 (Microsoft Foundry &amp; Agents)</a></li>
+            <li><a href="../aws-aip-c01-guide/">AWS GenAI Developer Pro (AIP-C01) Blueprint Guide</a></li>
+            <li><a href="../aws-dva-c02-vs-dva-c03/">AWS DVA-C02 vs DVA-C03 (New Dec 2026)</a></li>
+            <li><a href="../aws-mla-c01-vs-mla-c02/">AWS MLA-C01 vs MLA-C02 (Bedrock &amp; Agentic MLOps)</a></li>
+            <li><a href="../cloud-cert-study-plan-generator-2026/">Interactive 2026–2027 Study Plan Generator</a></li>
+            <li><a href="../cloud-ai-exam-costs-passing-scores-2026/">Exam Costs, Passing Scores &amp; Retake Fees ($99–$300)</a></li>
+            <li><a href="../free-cloud-ai-exam-cheat-sheet-2026/">Free 48-Hack Multi-Cloud Exam Cheat Sheet</a></li>
+            <li><a href="../../">CloudCert Lab Home (All 16 Simulators)</a></li>
+            <li><a href="../../?unlock=1">Activate Pro License Key</a></li>
+            <li><a href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=azure-ai-103" rel="noopener">Pro Vault — All 4,220 Questions ($19.99)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div>Updated 2026-12-04 · CloudCert Lab Independent Practice Exam Simulator.</div>
+    </footer>
+  </main>
+  <aside class="sticky-cro-bar" aria-label="Quick exam actions">
+    <div class="sticky-cro-inner">
+      <div style="font-size:var(--fs-sm);">
+        <strong>Microsoft Azure AI-103:</strong> 15 Free Qs online · 260 Pro Qs + 15 more certs for <strong>$19.99 once</strong>
+      </div>
+      <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+        <a class="btn" href="../../?exam=azure-ai-103&amp;mode=study">Start Free 15 Qs</a>
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=azure-ai-103" rel="noopener">Unlock 4,220 Qs ($19.99) →</a>
+      </div>
+    </div>
+  </aside>
+</body>
+</html>

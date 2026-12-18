@@ -1,0 +1,330 @@
+{
+  "generated_at": "2026-12-13",
+  "total_questions": 4220,
+  "certs": [
+    {
+      "priority": "01",
+      "slug": "azure-ai-901",
+      "vendor": "Microsoft Azure",
+      "code": "AI-901",
+      "title": "Microsoft Azure AI Fundamentals (AI-901) Practice Exams 2026",
+      "subtitle": "4 Full-Length 65-Question Mock Tests (260 Scenarios) · Microsoft Foundry, AI Agents, RAG & Responsible AI",
+      "badge_color": "#0078D4",
+      "duration_min": 90,
+      "pass_pct": 70,
+      "total_questions": 260,
+      "free_questions": 15,
+      "exams": 4,
+      "domains": {
+        "1": "Domain 1: Identify AI Concepts and Capabilities",
+        "2": "Domain 2: Implement AI Solutions by Using Microsoft Foundry"
+      }
+    },
+    {
+      "priority": "02",
+      "slug": "gcp-genai-leader",
+      "vendor": "Google Cloud",
+      "code": "GenAI Leader",
+      "title": "Google Cloud Generative AI Leader Practice Exams (2026-2027)",
+      "subtitle": "4 Full-Length Mock Tests (260 Scenarios) · Gemini, Vertex AI, Grounding, Agentspace & AI Governance",
+      "badge_color": "#1A73E8",
+      "duration_min": 90,
+      "pass_pct": 70,
+      "total_questions": 260,
+      "free_questions": 15,
+      "exams": 4,
+      "domains": {
+        "1": "Domain 1: Fundamentals of Generative AI",
+        "2": "Domain 2: Google Cloud's Generative AI Offerings",
+        "3": "Domain 3: Techniques to Improve Generative AI Model Output",
+        "4": "Domain 4: Business Strategies for Successful GenAI Solutions"
+      }
+    },
+    {
+      "priority": "03",
+      "slug": "aws-aif-c01",
+      "vendor": "AWS",
+      "code": "AIF-C01",
+      "title": "AWS Certified AI Practitioner (AIF-C01) Practice Exams 2026",
+      "subtitle": "4 Full-Length 65-Question Mock Tests (260 Scenarios) · Bedrock, SageMaker, RAG & Responsible AI",
+      "badge_color": "#FF9900",
+      "duration_min": 90,
+      "pass_pct": 70,
+      "total_questions": 260,
+      "free_questions": 15,
+      "exams": 4,
+      "domains": {
+        "1": "Domain 1: Fundamentals of AI and ML",
+        "2": "Domain 2: Fundamentals of Generative AI",
+        "3": "Domain 3: Applications of Foundation Models",
+        "4": "Domain 4: Guidelines for Responsible AI",
+        "5": "Domain 5: Security, Compliance, and Governance for AI Solutions"
+      }
+    },
+    {
+      "priority": "04",
+      "slug": "aws-mla-c01",
+      "vendor": "AWS",
+      "code": "MLA-C01",
+      "title": "AWS Machine Learning Engineer Associate (MLA-C01) Mock Tests",
+      "subtitle": "4 Full-Length 65-Question Practice Exams (260 Scenarios) · SageMaker Pipelines, Feature Store & MLOps",
+      "badge_color": "#D97706",
+      "duration_min": 130,
+      "pass_pct": 72,
+      "total_questions": 260,
+      "free_questions": 15,
+      "exams": 4,
+      "domains": {
+        "1": "Domain 1: Data Preparation for Machine Learning",
+        "2": "Domain 2: ML Model Development",
+        "3": "Domain 3: Deployment and Orchestration of ML Workflows",
+        "4": "Domain 4: ML Solution Monitoring, Maintenance, and Security"
+      }
+    },
+    {
+      "priority": "05",
+      "slug": "aws-dea-c01",
+      "vendor": "AWS",
+      "code": "DEA-C01",
+      "title": "AWS Certified Data Engineer Associate (DEA-C01) Mock Exams",
+      "subtitle": "4 Full-Length 65-Question Practice Tests (260 Scenarios) · Glue, Redshift, Kinesis, Iceberg & Lake Formation",
+      "badge_color": "#0284C7",
+      "duration_min": 130,
+      "pass_pct": 72,
+      "total_questions": 260,
+      "free_questions": 15,
+      "exams": 4,
+      "domains": {
+        "1": "Domain 1: Data Ingestion and Transformation",
+        "2": "Domain 2: Data Store Management",
+        "3": "Domain 3: Data Operations and Support",
+        "4": "Domain 4: Data Security and Governance"
+      }
+    },
+    {
+      "priority": "06",
+      "slug": "aws-dva-c02",
+      "vendor": "AWS",
+      "code": "DVA-C02",
+      "title": "AWS Certified Developer Associate (DVA-C02) Practice Exams",
+      "subtitle": "4 Full-Length 65-Question Mock Tests (260 Scenarios) · Lambda, DynamoDB, API Gateway, SAM & X-Ray",
+      "badge_color": "#7C3AED",
+      "duration_min": 130,
+      "pass_pct": 72,
+      "total_questions": 260,
+      "free_questions": 15,
+      "exams": 4,
+      "domains": {
+        "1": "Domain 1: Development with AWS Services",
+        "2": "Domain 2: Security",
+        "3": "Domain 3: Deployment",
+        "4": "Domain 4: Troubleshooting and Optimization"
+      }
+    },
+    {
+      "priority": "07",
+      "slug": "aws-saa-c03",
+      "vendor": "AWS",
+      "code": "SAA-C03",
+      "title": "AWS Solutions Architect Associate (SAA-C03) Practice Exams",
+      "subtitle": "4 Full-Length 65-Question Mock Tests (260 Scenarios) · High Availability, Security, Performance & Cost",
+      "badge_color": "#059669",
+      "duration_min": 130,
+      "pass_pct": 72,
+      "total_questions": 260,
+      "free_questions": 15,
+      "exams": 4,
+      "domains": {
+        "1": "Domain 1: Design Secure Architectures",
+        "2": "Domain 2: Design Resilient Architectures",
+        "3": "Domain 3: Design High-Performing Architectures",
+        "4": "Domain 4: Design Cost-Optimized Architectures"
+      }
+    },
+    {
+      "priority": "08",
+      "slug": "aws-clf-c02",
+      "vendor": "AWS",
+      "code": "CLF-C02",
+      "title": "AWS Certified Cloud Practitioner (CLF-C02) Practice Exams",
+      "subtitle": "4 Full-Length 65-Question Mock Tests (260 Scenarios) · Cloud Concepts, IAM Security, Core Services & Billing",
+      "badge_color": "#4F46E5",
+      "duration_min": 90,
+      "pass_pct": 70,
+      "total_questions": 260,
+      "free_questions": 15,
+      "exams": 4,
+      "domains": {
+        "1": "Domain 1: Cloud Concepts",
+        "2": "Domain 2: Security and Compliance",
+        "3": "Domain 3: Cloud Technology and Services",
+        "4": "Domain 4: Billing, Pricing, and Support"
+      }
+    },
+    {
+      "priority": "09",
+      "slug": "aws-dva-c03",
+      "vendor": "AWS",
+      "code": "DVA-C03",
+      "title": "AWS Certified Developer Associate (DVA-C03) Practice Exams",
+      "subtitle": "4 Full-Length 65-Question Mocks (260 Scenarios) · Serverless, Q Developer, Bedrock Guardrails & Testing",
+      "badge_color": "#8B5CF6",
+      "duration_min": 130,
+      "pass_pct": 72,
+      "total_questions": 260,
+      "free_questions": 15,
+      "exams": 4,
+      "domains": {
+        "1": "Domain 1: Development with AWS Services",
+        "2": "Domain 2: Security",
+        "3": "Domain 3: Testing and Deployment",
+        "4": "Domain 4: Troubleshooting and Optimization"
+      }
+    },
+    {
+      "priority": "10",
+      "slug": "azure-ai-103",
+      "vendor": "Microsoft Azure",
+      "code": "AI-103",
+      "title": "Microsoft Azure AI-103 Practice Exams 2026: AI & Agents",
+      "subtitle": "4 Full-Length 65-Question Mock Tests (260 Scenarios) · Microsoft Foundry, Agentic AI, MCP, Hybrid RAG & Safety",
+      "badge_color": "#0078D4",
+      "duration_min": 100,
+      "pass_pct": 70,
+      "total_questions": 260,
+      "free_questions": 15,
+      "exams": 4,
+      "domains": {
+        "1": "Domain 1: Plan and Manage Azure AI Solutions",
+        "2": "Domain 2: Implement Generative AI & Microsoft Foundry Solutions",
+        "3": "Domain 3: Implement Agentic AI & Tool Orchestration",
+        "4": "Domain 4: Implement RAG with Azure AI Search, Vision/NLP & Responsible AI"
+      }
+    },
+    {
+      "priority": "11",
+      "slug": "aws-aip-c01",
+      "vendor": "AWS",
+      "code": "AIP-C01",
+      "title": "AWS Generative AI Developer Pro (AIP-C01) Practice Exams",
+      "subtitle": "4 Full-Length 65-Question Mock Tests (260 Pro Scenarios) · Bedrock Converse, RAG, Agents, Guardrails, FinOps & Eval",
+      "badge_color": "#EA580C",
+      "duration_min": 180,
+      "pass_pct": 75,
+      "total_questions": 260,
+      "free_questions": 15,
+      "exams": 4,
+      "domains": {
+        "1": "Domain 1: Foundation Model Integration, Data Management & Compliance (31%)",
+        "2": "Domain 2: Implementation & Integration (26%)",
+        "3": "Domain 3: AI Safety, Security & Governance (20%)",
+        "4": "Domain 4: Operational Efficiency & Optimization (12%)",
+        "5": "Domain 5: Testing, Validation & Troubleshooting (11%)"
+      }
+    },
+    {
+      "priority": "12",
+      "slug": "comptia-sy0-801",
+      "vendor": "CompTIA",
+      "code": "SY0-801",
+      "title": "CompTIA Security+ (SY0-801) Practice Exams 2026–2027",
+      "subtitle": "4 Full-Length 90-Question Mock Tests (360 Scenarios + PBQ Cases) · Zero Trust, Threats, Security Architecture & SOC Ops",
+      "badge_color": "#C8102E",
+      "duration_min": 90,
+      "pass_pct": 83,
+      "total_questions": 360,
+      "free_questions": 15,
+      "exams": 4,
+      "domains": {
+        "1": "Domain 1: General Security Concepts (16%)",
+        "2": "Domain 2: Threats, Vulnerabilities, and Attacks (24%)",
+        "3": "Domain 3: Security Architecture (19%)",
+        "4": "Domain 4: Security Operations (27%)",
+        "5": "Domain 5: Security Program Management and Oversight (14%)"
+      }
+    },
+    {
+      "priority": "13",
+      "slug": "claude-ccar-f",
+      "vendor": "Anthropic",
+      "code": "CCAR-F",
+      "title": "Claude Certified Architect – Foundations (CCAR-F) Practice Exams",
+      "subtitle": "4 Full-Length 60-Question Mock Tests (240 Scenarios) · Agentic Loops, Claude Code, Prompting, MCP Tools & Context Reliability",
+      "badge_color": "#D97757",
+      "duration_min": 90,
+      "pass_pct": 72,
+      "total_questions": 240,
+      "free_questions": 15,
+      "exams": 4,
+      "domains": {
+        "1": "Domain 1: Agentic Architecture & Orchestration (27%)",
+        "2": "Domain 2: Claude Code Configuration & Workflows (20%)",
+        "3": "Domain 3: Prompt Engineering & Structured Output (20%)",
+        "4": "Domain 4: Tool Design & MCP Integration (18%)",
+        "5": "Domain 5: Context Management & Reliability (15%)"
+      }
+    },
+    {
+      "priority": "14",
+      "slug": "comptia-secai-cy0-001",
+      "vendor": "CompTIA",
+      "code": "SecAI+ CY0-001",
+      "title": "CompTIA SecAI+ (CY0-001) AI Cybersecurity Practice Exams",
+      "subtitle": "4 Full-Length 60-Question Mock Tests (240 Scenarios + PBQ Cases) · Securing AI Systems, Prompt Injection, AI-Assisted SOC & GRC",
+      "badge_color": "#0F766E",
+      "duration_min": 90,
+      "pass_pct": 75,
+      "total_questions": 240,
+      "free_questions": 15,
+      "exams": 4,
+      "domains": {
+        "1": "Domain 1: Basic AI Concepts Related to Cybersecurity (17%)",
+        "2": "Domain 2: Securing AI Systems (40%)",
+        "3": "Domain 3: AI-Assisted Security (24%)",
+        "4": "Domain 4: AI Governance, Risk, and Compliance (19%)"
+      }
+    },
+    {
+      "priority": "15",
+      "slug": "aws-sap-c03",
+      "vendor": "AWS",
+      "code": "SAP-C03",
+      "title": "AWS Certified Solutions Architect – Professional (SAP-C03) Practice Exams",
+      "subtitle": "4 Full-Length 65-Question Mock Tests (260 Scenarios) · Multi-Account Control Tower, VPC Lattice, Bedrock RAG & Resilience",
+      "badge_color": "#B45309",
+      "duration_min": 180,
+      "pass_pct": 75,
+      "total_questions": 260,
+      "free_questions": 15,
+      "exams": 4,
+      "domains": {
+        "1": "Domain 1: Architecture Design and Implementation Built for the Cloud (25%)",
+        "2": "Domain 2: Security, Compliance, and Governance (25%)",
+        "3": "Domain 3: Cost-Optimized Architecture Design (15%)",
+        "4": "Domain 4: Resilience, Migration, and Business Continuity (15%)",
+        "5": "Domain 5: Performance Optimization and Operational Excellence (20%)"
+      }
+    },
+    {
+      "priority": "16",
+      "slug": "azure-ai-300",
+      "vendor": "Microsoft Azure",
+      "code": "AI-300",
+      "title": "Microsoft Azure AI-300 Practice Exams 2026: MLOps & GenAIOps",
+      "subtitle": "4 Full-Length 65-Question Mock Tests (260 Scenarios) · Azure ML Registries, Microsoft Foundry, Eval & AI Optimization",
+      "badge_color": "#0369A1",
+      "duration_min": 120,
+      "pass_pct": 70,
+      "total_questions": 260,
+      "free_questions": 15,
+      "exams": 4,
+      "domains": {
+        "1": "Domain 1: Implement ML Model Lifecycle and Operations (25-30%)",
+        "2": "Domain 2: Design and Implement GenAIOps Infrastructure (20-25%)",
+        "3": "Domain 3: Design and Implement MLOps Infrastructure (15-20%)",
+        "4": "Domain 4: Implement GenAI Quality Assurance and Observability (10-15%)",
+        "5": "Domain 5: Optimize Generative AI Systems (10-15%)"
+      }
+    }
+  ]
+}

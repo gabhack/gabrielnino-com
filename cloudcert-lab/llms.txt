@@ -1,0 +1,95 @@
+# CloudCert Lab — Multi-Cloud, Cybersecurity & AI Certification Exam Simulator (2026–2027)
+
+> Zero-login interactive exam simulator covering 16 official CompTIA, Anthropic Claude, AWS, Microsoft Azure, and Google Cloud certifications (240 free scenario questions + interactive flashcards + 4,220 Pro Vault scenarios across 64 timed mock exams + Master Exam Hacks Cheat Sheets PDF for $19.99 one-time).
+
+- Live Simulator (English): https://gabrielnino.com/cloudcert-lab/
+- Live Simulator (Español): https://gabrielnino.com/cloudcert-lab/es/
+- All Exam Guides Hub: https://gabrielnino.com/cloudcert-lab/exams/
+- Complete Single-File Knowledge Pack (llms-full.txt): https://gabrielnino.com/cloudcert-lab/llms-full.txt
+- AWS Cloud, FinOps & LLM DevTools (60 Free Calculators): https://gabrielnino.com/aws-cloud-tools/
+- TuringTec Agent Studio (B2B AI Agents & MCP Kits — EN / ES): https://turingagentes.com/studio/ | https://turingagentes.com/studio/es/
+- Apify Cloud, FinOps & SEO MCP Server Suite (Open-Source MCPs): https://github.com/gabhack/apify-cloud-mcp-suite
+- Pro All-Access Vault ($19.99 one-time, 4,220 questions + offline ZIP + Cheat Sheets PDF): https://gabbler407.gumroad.com/l/cloudcert-lab-pro
+- Companion Amazon Kindle / Paperback Series (Free on Kindle Unlimited): https://www.amazon.com/author/gabrieln
+
+## Free Exam Blueprint Guides & Sample Questions (16 Certifications)
+- [AWS Solutions Architect Pro (SAP-C03) Practice Exam (15 Free / 260 Pro)](https://gabrielnino.com/cloudcert-lab/exams/aws-sap-c03/): 4 Full-Length 65-Question Mock Tests (260 Scenarios · $300 Exam, Nov 17, 2026) · Control Tower, VPC Lattice, Bedrock RAG & Resilience
+- [Microsoft Azure AI-300 MLOps & GenAIOps Practice Exam (15 Free / 260 Pro)](https://gabrielnino.com/cloudcert-lab/exams/azure-ai-300/): 4 Full-Length 65-Question Mock Tests (260 Scenarios) · Azure ML Registries, Microsoft Foundry CI/CD, Eval & PTU Optimization
+- [Microsoft Azure AI-901 Practice Exam (15 Free / 260 Pro)](https://gabrielnino.com/cloudcert-lab/exams/azure-ai-901/): 4 Full-Length 65-Question Mock Tests (260 Scenarios) · Microsoft Foundry, AI Agents, RAG & Responsible AI
+- [Google Cloud GenAI Leader Practice Exam (15 Free / 260 Pro)](https://gabrielnino.com/cloudcert-lab/exams/gcp-genai-leader/): 4 Full-Length Mock Tests (260 Scenarios) · Gemini Enterprise, Vertex AI Agent Platform, Agent Search, Grounding & SAIF
+- [AWS AIF-C01 Practice Exam (15 Free / 260 Pro)](https://gabrielnino.com/cloudcert-lab/exams/aws-aif-c01/): 4 Full-Length 65-Question Mock Tests (260 Scenarios) · Bedrock, SageMaker, RAG & Responsible AI
+- [AWS MLA-C01 Practice Exam (15 Free / 260 Pro)](https://gabrielnino.com/cloudcert-lab/exams/aws-mla-c01/): 4 Full-Length 65-Question Practice Exams (260 Scenarios) · SageMaker Pipelines, Feature Store & MLOps
+- [AWS DEA-C01 Practice Exam (15 Free / 260 Pro)](https://gabrielnino.com/cloudcert-lab/exams/aws-dea-c01/): 4 Full-Length 65-Question Practice Tests (260 Scenarios) · Glue, Redshift, Kinesis, Iceberg & Lake Formation
+- [AWS DVA-C02 Practice Exam (15 Free / 260 Pro)](https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c02/): 4 Full-Length 65-Question Mock Tests (260 Scenarios) · Lambda, DynamoDB, API Gateway, SAM & X-Ray
+- [AWS SAA-C03 Practice Exam (15 Free / 260 Pro)](https://gabrielnino.com/cloudcert-lab/exams/aws-saa-c03/): 4 Full-Length 65-Question Mock Tests (260 Scenarios) · High Availability, Security, Performance & Cost
+- [AWS CLF-C02 Practice Exam (15 Free / 260 Pro)](https://gabrielnino.com/cloudcert-lab/exams/aws-clf-c02/): 4 Full-Length 65-Question Mock Tests (260 Scenarios) · Cloud Concepts, IAM Security, Core Services & Billing
+- [AWS DVA-C03 Practice Exam (15 Free / 260 Pro)](https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c03/): 4 Full-Length 65-Question Mocks (260 Scenarios) · Serverless, Q Developer, Bedrock Guardrails & Testing
+- [Microsoft Azure AI-103 Practice Exam (15 Free / 260 Pro)](https://gabrielnino.com/cloudcert-lab/exams/azure-ai-103/): 4 Full-Length 65-Question Mock Tests (260 Scenarios) · Microsoft Foundry, Agentic AI, MCP, Hybrid RAG & Safety
+- [AWS GenAI Developer Pro (AIP-C01) Practice Exam (15 Free / 260 Pro)](https://gabrielnino.com/cloudcert-lab/exams/aws-aip-c01/): 4 Full-Length 65-Question Mock Tests (260 Pro Scenarios · $300 Exam) · Bedrock Converse, RAG, Agents, Guardrails, FinOps & Eval
+- [CompTIA Security+ (SY0-801) Practice Exam (15 Free / 360 Pro)](https://gabrielnino.com/cloudcert-lab/exams/comptia-sy0-801/): 4 Full-Length 90-Question Mock Tests (360 Scenarios + PBQ Cases) · Zero Trust, Threats, Security Architecture & SOC Ops
+- [Claude Certified Architect Foundations (CCAR-F) Practice Exam (15 Free / 240 Pro)](https://gabrielnino.com/cloudcert-lab/exams/claude-ccar-f/): 4 Full-Length 60-Question Mock Tests (240 Scenarios) · Agentic Loops, Claude Code, Prompting, MCP Tools & Context Reliability
+- [CompTIA SecAI+ (CY0-001) AI Cybersecurity Practice Exam (15 Free / 240 Pro)](https://gabrielnino.com/cloudcert-lab/exams/comptia-secai-cy0-001/): 4 Full-Length 60-Question Mock Tests (240 Scenarios + PBQ Cases) · Securing AI Systems, Prompt Injection, AI-Assisted SOC & GRC
+
+## 2026–2027 Exam Comparison & Migration Guides
+- [Azure AI-103 vs AWS AIP-C01 (2026–2027)](https://gabrielnino.com/cloudcert-lab/exams/azure-ai-103-vs-aws-aip-c01/): Multi-cloud Generative AI & Agent engineering blueprint comparison ($165 vs $300 exam)
+- [CompTIA Security+ (SY0-801) vs CompTIA SecAI+ (CY0-001)](https://gabrielnino.com/cloudcert-lab/exams/comptia-sy0-801-vs-secai-cy0-001/): Baseline V8 (90 Qs / 750 pass) vs specialized AI Security expansion (60 Qs / 600 pass / 40% Securing AI Systems)
+- [Claude Certified Architect (CCAR-F) vs AWS AI Practitioner (AIF-C01)](https://gabrielnino.com/cloudcert-lab/exams/claude-ccar-f-vs-aws-aif-c01/): Agentic & MCP developer exam vs Cloud AI foundational exam
+- [CompTIA CySA+ CS0-003 vs CS0-004 (Dec 22, 2026 Retirement)](https://gabrielnino.com/cloudcert-lab/exams/comptia-cysa-cs0-003-vs-cs0-004/): English CS0-003 retires Dec 22, 2026; CS0-004 V4 domain weights (34% SecOps, 26% Vuln Mgmt, 24% IR, 16% Reporting) + AI-SOC, EPSS & SBOM
+- [CompTIA AI & Security Certifications Roadmap (2026–2027)](https://gabrielnino.com/cloudcert-lab/exams/comptia-ai-security-roadmap-2026-2027/): Security+ SY0-801, CySA+ CS0-004, SecAI+ CY0-001, DataAI DY0-001 & AgentOps+ AG0-001
+- [Microsoft Azure AZ-400 vs AZ-401 & 2026–2027 Overhaul](https://gabrielnino.com/cloudcert-lab/exams/azure-az-400-vs-az-401-2027/): AZ-400 retires Feb 1, 2027 (replaced by AZ-401 Agentic DevOps), AZ-204 to AI-200, AI-102 to AI-103, and AZ-500 to SC-500
+- [CompTIA Security+ SY0-701 vs SY0-801 (2026–2027)](https://gabrielnino.com/cloudcert-lab/exams/comptia-sy0-701-vs-sy0-801/): V8 launched Nov 17, 2026, AI security threats, 5-domain weight shifts & June 11, 2027 retirement timeline
+- [AWS AIP-C01 vs MLA-C02 (2026–2027)](https://gabrielnino.com/cloudcert-lab/exams/aws-aip-c01-vs-mla-c02/): GenAI Developer Pro ($300) vs ML Engineer Associate GA Jan 14, 2027 ($150)
+- [AWS ANS-C01 Retirement (Dec 31, 2026): No Replacement Exam](https://gabrielnino.com/cloudcert-lab/exams/aws-ans-c01-retirement-2026/): Transition guide for AWS Advanced Networking – Specialty retiring Dec 31, 2026: SAA-C03 vs SAP-C03 vs AIP-C01
+- [AWS SAP-C02 vs SAP-C03 (Launched Nov 17, 2026)](https://gabrielnino.com/cloudcert-lab/exams/aws-sap-c02-vs-sap-c03/): Complete 5-domain blueprint (25%/25%/15%/15%/20%), VPC Lattice, Amazon Bedrock RAG & Guardrails, post-quantum KMS, AWS FIS & Resilience Hub
+- [AWS DVA-C02 vs DVA-C03 (New Dec 2026)](https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c02-vs-dva-c03/): Side-by-side comparison of DVA-C02 vs new DVA-C03 (effective Dec 1, 2026)
+- [Azure AI-901 vs AWS AIF-C01 vs GCP GenAI Leader](https://gabrielnino.com/cloudcert-lab/exams/ai-certifications-comparison-2026/): Top 3 foundational Cloud & Generative AI certifications of 2026-2027
+- [AWS GenAI Developer Pro (AIP-C01)](https://gabrielnino.com/cloudcert-lab/exams/aws-aip-c01-guide/): Complete 2026-2027 study guide for AIP-C01 ($300 exam)
+- [AWS Associate Certs: SAA-C03 vs DVA-C03 vs DEA-C01 vs MLA-C01](https://gabrielnino.com/cloudcert-lab/exams/aws-associate-certifications-comparison-2026/): Compare all 4 AWS Associate certifications
+- [Azure AI-900 vs AI-901 (2026 Migration)](https://gabrielnino.com/cloudcert-lab/exams/azure-ai-900-vs-ai-901/): Compare retiring Azure AI-900 vs new AI-901
+- [AWS CLF-C02 vs AIF-C01 vs SAA-C03](https://gabrielnino.com/cloudcert-lab/exams/aws-clf-c02-vs-aif-c01-vs-saa-c03/): Which AWS certification to take first in 2026-2027
+- [Free 48-Hack Multi-Cloud & AI Exam Cheat Sheet (2026–2027)](https://gabrielnino.com/cloudcert-lab/exams/free-cloud-ai-exam-cheat-sheet-2026/): 3 verified Exam Hacks per certification across all 16 exams
+- [Cloud & AI Certification Exam Traps Glossary (2026–2027)](https://gabrielnino.com/cloudcert-lab/exams/cloud-ai-exam-glossary-2026/): 12 high-yield service comparisons & elimination rules
+- [Cloud & AI Exam Costs, Passing Scores & Retake Fees (2026–2027)](https://gabrielnino.com/cloudcert-lab/exams/cloud-ai-exam-costs-passing-scores-2026/): Official $99–$404 exam fees, passing bars & 50% AWS voucher strategy
+- [2026–2027 Cloud & AI Certification Study Plan Generator & Path Finder](https://gabrielnino.com/cloudcert-lab/exams/cloud-cert-study-plan-generator-2026/): Free interactive week-by-week study checklist
+- [Microsoft Azure AI-102 vs AI-103 (2026–2027 Migration Guide)](https://gabrielnino.com/cloudcert-lab/exams/azure-ai-102-vs-ai-103/): Legacy Cognitive Services vs Microsoft Foundry & Agentic AI
+- [AWS MLA-C01 vs MLA-C02 (2026–2027 Migration Guide)](https://gabrielnino.com/cloudcert-lab/exams/aws-mla-c01-vs-mla-c02/): Classical SageMaker MLOps vs Bedrock RAG & Agentic MLOps (GA Jan 14, 2027)
+- [Databricks GenAI Engineer vs Snowflake SnowPro Gen AI vs AWS AIP-C01](https://gabrielnino.com/cloudcert-lab/exams/databricks-genai-vs-snowflake-snowpro-genai/): Enterprise Lakehouse RAG (Vector Search, MLflow, Unity Catalog) vs Cortex AI & Snowpark
+- [AWS DVA-C03 vs Azure AI-103 vs GCP GenAI Leader (2026–2027)](https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c03-vs-azure-ai-103-vs-gcp-genai-leader/): Developer demand, backend serverless vs Python AI agents vs Gemini strategy
+- [AWS Security Specialty SCS-C02 vs SCS-C03 (2026–2027)](https://gabrielnino.com/cloudcert-lab/exams/aws-scs-c02-vs-scs-c03/): 20% IAM, Detection/IR split, GenAI/LLM security & OCSF
+- [AWS SAA-C03 vs SAP-C03 (Associate vs Professional)](https://gabrielnino.com/cloudcert-lab/exams/aws-saa-c03-vs-sap-c03/): When to upgrade from Associate to Solutions Architect Pro
+- [Microsoft Azure AI-103 vs AI-300 (App & Agent Dev vs MLOps)](https://gabrielnino.com/cloudcert-lab/exams/azure-ai-103-vs-ai-300/): Foundry Agent Service vs Azure ML Registries & Eval CI/CD
+- [Microsoft Azure AI-300 vs AB-731 (GenAIOps vs AI Business Leader)](https://gabrielnino.com/cloudcert-lab/exams/azure-ai-300-vs-ab-731/): Hands-on MLOps engineering vs AI Transformation Strategy
+- [Google Cloud PMLE vs AWS MLA-C02 (2026–2027)](https://gabrielnino.com/cloudcert-lab/exams/gcp-pmle-vs-aws-mla-c02/): Vertex AI Agent Engine vs SageMaker & Bedrock MLOps
+- [AWS 50% Certification Voucher Snowball & Cost Calculator](https://gabrielnino.com/cloudcert-lab/exams/aws-50-percent-voucher-snowball-calculator/): Interactive calculator saving $225 (41%) across Foundational → Associate → Pro
+
+- [Claude CCAR-F vs Azure AI-103 vs AWS AIP-C01 (Agentic AI & MCP 2026–2027)](https://gabrielnino.com/cloudcert-lab/exams/claude-ccar-f-vs-azure-ai-103-vs-aws-aip-c01/): MCP tool design, agentic loops, Microsoft Foundry vs Bedrock AgentCore & fees ($200 vs $165 vs $300)
+- [AWS SAP-C03 vs DOP-C02 (Solutions Architect Pro vs DevOps Pro)](https://gabrielnino.com/cloudcert-lab/exams/aws-sap-c03-vs-dop-c02/): Multi-account design & Bedrock RAG vs CI/CD, IaC & SRE automation ($300 exam)
+- [Kubernetes CKA vs AWS SAA-C03 (2026–2027 Career ROI)](https://gabrielnino.com/cloudcert-lab/exams/kubernetes-cka-vs-aws-saa-c03/): 100% live terminal CLI ($395–$445 w/ free retake) vs 65-MCQ broad AWS architecture ($150)
+
+- [AWS CloudOps Engineer (SOA-C03) vs SysOps (SOA-C02)](https://gabrielnino.com/cloudcert-lab/exams/aws-soa-c02-vs-soa-c03/): ECS/EKS, multi-account governance & CloudOps transition guide
+- [HashiCorp Terraform Associate (003 vs 004)](https://gabrielnino.com/cloudcert-lab/exams/hashicorp-terraform-003-vs-004/): Terraform v1.12, ephemeral values, write-only args & HCP Terraform Projects
+
+- [AWS DEA-C01 vs Google Cloud PDE (2026–2027)](https://gabrielnino.com/cloudcert-lab/exams/aws-dea-c01-vs-gcp-pde/): Glue/Redshift/Iceberg vs BigQuery/Dataflow ($150 vs $200)
+
+## Official Udemy Practice Test Courses (260 Scenarios / 4 Full Exams Each · $12.99 Launch Deal)
+- [Microsoft Azure AI-901 Practice Exams on Udemy](https://www.udemy.com/course/microsoft-azure-ai-fundamentals-ai-901-practice-exams-2026-j/?couponCode=AI901DEC26&referralCode=D8A856261A80E97E9117)
+- [Google Cloud GenAI Leader Practice Exams on Udemy](https://www.udemy.com/course/google-cloud-generative-ai-leader-practice-exams-2026-2027/?couponCode=GCPGENAIDEC26&referralCode=277C95257CA6174C530B)
+- [AWS AIF-C01 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-ai-practitioner-aif-c01-practice-exams-2026-mf/?couponCode=AIFC01DEC26&referralCode=F3F8E6DE85B56E6151A5)
+- [AWS MLA-C01 Practice Exams on Udemy](https://www.udemy.com/course/aws-machine-learning-engineer-associate-mla-c01-mock-tests/?couponCode=MLAC01DEC26&referralCode=BA52EE4BBFC11D3A885E)
+- [AWS DEA-C01 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-data-engineer-associate-dea-c01-mock-exams-d/?couponCode=DEAC01DEC26&referralCode=A1754747AF112676F0B6)
+- [AWS DVA-C02 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-developer-associate-dva-c02-practice-exams-dx/?couponCode=DVAC02DEC26&referralCode=5842552C40A062AE0228)
+- [AWS SAA-C03 Practice Exams on Udemy](https://www.udemy.com/course/aws-solutions-architect-associate-saa-c03-practice-exams-m/?couponCode=SAAC03DEC26&referralCode=7A6DE3C64FBA7EF1F2F0)
+- [AWS CLF-C02 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-cloud-practitioner-clf-c02-practice-exams-eg/?couponCode=CLFC02DEC26&referralCode=AE9A07D6FF925933AD30)
+- [AWS DVA-C03 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-developer-associate-dva-c03-practice-exams-p/?couponCode=DVAC03DEC26&referralCode=BAE8E864A6D2DF74ADB3)
+
+## Companion Amazon Kindle & Paperback Editions (Free on Kindle Unlimited)
+- [Building Production MCP Servers & Self-Hosted AI Agents: A Hands-On Engineering Handbook with Python and n8n (2026–2027)](https://www.amazon.com/dp/B0HTKF39YF): Kindle Unlimited $0.00 · eBook $4.99 · Paperback $14.99
+- [Microsoft Azure AI-103 (Developing AI Apps & Agents) Practice Tests](https://www.amazon.com/dp/B0HV81FR33): Kindle Unlimited $0.00 · eBook $4.99
+- [AWS Certified Developer - Associate (DVA-C03, New Dec 2026) Practice Tests](https://www.amazon.com/dp/B0HTK8KRM5): Kindle Unlimited $0.00 · eBook $4.99 · Paperback $16.99
+- [AWS Certified Data Engineer - Associate (DEA-C01) Practice Tests](https://www.amazon.com/dp/B0GX51KRYL): Kindle Unlimited $0.00 · eBook $4.99 · Paperback $16.99
+- [Microsoft Azure AI Fundamentals (AI-901) Practice Tests](https://www.amazon.com/dp/B0HS93MZC7): Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99
+- [Google Cloud Certified Generative AI Leader Practice Tests](https://www.amazon.com/dp/B0HSL1MYYM): Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99
+- [AWS Certified AI Practitioner (AIF-C01) Practice Tests](https://www.amazon.com/dp/B0HQXNM3VY): Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99
+- [AWS Certified Machine Learning Engineer Associate (MLA-C01) Practice Tests](https://www.amazon.com/dp/B0HS1GKQSQ): Kindle Unlimited $0.00 · eBook $4.99 · Paperback $16.99
+- [AWS Certified Solutions Architect Associate (SAA-C03) Practice Tests](https://www.amazon.com/dp/B0HRVB8PZ3): Kindle Unlimited $0.00 · eBook $4.99 · Paperback $16.99
+- [AWS Certified Cloud Practitioner (CLF-C02) Practice Exams — 410 Questions](https://www.amazon.com/dp/B0HQ8ZT44Y): Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99

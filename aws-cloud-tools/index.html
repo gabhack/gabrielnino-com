@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AWS Cloud, FinOps & LLM Developer Tools (Free Browser Suite 2026) | TuringTec</title>
+  <meta name="description" content="66 free client-side AWS FinOps, AI/Bedrock, Networking, Database & IAM developer calculators with zero signup." />
+  <link rel="canonical" href="https://gabrielnino.com/aws-cloud-tools/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="AWS Cloud, FinOps & LLM Developer Tools (Free Browser Suite 2026) | TuringTec" />
+  <meta property="og:description" content="66 free client-side AWS FinOps, AI/Bedrock, Networking, Database & IAM developer calculators with zero signup." />
+  <meta property="og:url" content="https://gabrielnino.com/aws-cloud-tools/" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AWS Cloud & AI DevTools by TuringTec", "url": "https://gabrielnino.com/aws-cloud-tools/", "description": "66 free client-side AWS FinOps, AI/Bedrock, Networking, Database & IAM developer calculators with zero signup.", "potentialAction": {"@type": "SearchAction", "target": "https://gabrielnino.com/aws-cloud-tools/?q={search_term_string}", "query-input": "required name=search_term_string"}}</script>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8NYSKT483"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Y8NYSKT483');
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if(!a) return;
+    var h = a.getAttribute('href') || '';
+    if(h.includes('gumroad.com/subscribe') || h.includes('gumroad.com/follow')) gtag('event', 'click_email_subscribe', {link_url: h});
+    else if(h.includes('gumroad.com')) gtag('event', 'click_gumroad_checkout', {link_url: h});
+    else if(h.includes('turingagentes.com') || h.includes('mailto:gabriel@turingagentes.com')) gtag('event', 'click_b2b_team', {link_url: h});
+    else if(h.includes('cloudcert-lab')) gtag('event', 'click_cloudcert_lab', {link_url: h});
+    else if(h.includes('amazon.com')) gtag('event', 'click_kdp_book', {link_url: h});
+  });
+  document.addEventListener('submit', function(e){
+    var f = e.target;
+    if(f && f.dataset && f.dataset.gaSubscribe) gtag('event', 'click_email_subscribe', {link_url: f.action || 'gumroad_subscribe_form'});
+  });
+</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="">
+        <span class="brand-mark">AC</span>
+        <span>AWS Cloud &amp; AI DevTools</span>
+      </a>
+      <nav class="nav">
+        <a href="">All 66 Tools</a>
+        <a href="https://gabrielnino.com/cloudcert-lab/" target="_blank" rel="noopener">CloudCert Lab</a>
+        <a href="https://turingagentes.com/studio/" target="_blank" rel="noopener">AI Agent Studio</a>
+        <a href="https://turingagentes.com/?utm_source=aws-cloud-tools&amp;utm_medium=nav" target="_blank" rel="noopener">Live AI Agents</a>
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=aws-cloud-tools&amp;utm_medium=nav" target="_blank" rel="noopener">Pro Vault 4,220 Qs ($19.99)</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    
+    <section class="hero">
+      <span class="badge">66 FREE BROWSER-ONLY AWS &amp; AI ARCHITECTURE UTILITIES · ZERO SIGNUP</span>
+      <h1>AWS Cloud, FinOps &amp; LLM Developer Tools</h1>
+      <p class="lead">Fast, privacy-first browser tools built by an AWS Cloud Architect: audit IAM least-privilege policies, estimate Amazon Bedrock &amp; RAG vector spend, compare EKS/Fargate/App Runner, RDS Extended Support, Valkey, Aurora DSQL, and lint Terraform for AWS waste.</p>
+    </section>
+    <section class="filter-bar" aria-label="Search and filter AWS developer tools">
+      <div class="search-row">
+        <input id="toolSearch" type="search" class="input" placeholder="Search 66 AWS &amp; AI tools (e.g. Bedrock, EKS, RDS, Valkey, VPC, NAT, Cognito, Terraform)..." oninput="filterTools()" />
+        <span id="toolCount" class="filter-meta">Showing 66 of 66 free tools</span>
+      </div>
+      <div class="pill-row" role="group" aria-label="Tool categories">
+        <button class="pill active" data-cat="all" onclick="setCat('all')">All (66)</button>
+        <button class="pill" data-cat="compute" onclick="setCat('compute')">Compute &amp; Containers (9)</button>
+        <button class="pill" data-cat="data" onclick="setCat('data')">Databases &amp; Storage (18)</button>
+        <button class="pill" data-cat="network" onclick="setCat('network')">Networking &amp; Edge (10)</button>
+        <button class="pill" data-cat="ai" onclick="setCat('ai')">AI / Bedrock &amp; Serverless (21)</button>
+        <button class="pill" data-cat="security" onclick="setCat('security')">Security, Auth &amp; IaC (8)</button>
+      </div>
+    </section>
+    <section id="toolsGrid" class="cards-grid">
+        <article class="card tool-card" data-cat="security" data-search="aws iam policy least-privilege auditor iam policy auditor paste any aws iam json policy to instantly detect action:* wildcards, resource:* over-permissions, privilege escalation vectors (iam:passrole, sts:assumerole), and get a 0-100 least-privilege score in your browser. aws security · zero credentials aws-iam-policy-auditor">
+          <span class="badge">AWS SECURITY · ZERO CREDENTIALS</span>
+          <h2><a href="tools/aws-iam-policy-auditor/" style="text-decoration:none; color:inherit;">AWS IAM Policy Least-Privilege Auditor</a></h2>
+          <p>Paste any AWS IAM JSON policy to instantly detect Action:* wildcards, Resource:* over-permissions, privilege escalation vectors (iam:PassRole, sts:AssumeRole), and get a 0-100 least-privilege score in your browser.</p>
+          <a class="btn btn-primary" href="tools/aws-iam-policy-auditor/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="ai" data-search="aws bedrock & llm token cost calculator bedrock & llm cost calc calculate monthly and annual aws bedrock, claude, amazon nova, openai gpt-4o, and gemini api token spend — plus instant prompt caching (up to 90% off) and batch inference (50% off) savings. ai finops · 2026 pricing aws-bedrock-llm-cost-calculator">
+          <span class="badge">AI FINOPS · 2026 PRICING</span>
+          <h2><a href="tools/aws-bedrock-llm-cost-calculator/" style="text-decoration:none; color:inherit;">AWS Bedrock & LLM Token Cost Calculator</a></h2>
+          <p>Calculate monthly and annual AWS Bedrock, Claude, Amazon Nova, OpenAI GPT-4o, and Gemini API token spend — plus instant Prompt Caching (up to 90% off) and Batch Inference (50% off) savings.</p>
+          <a class="btn btn-primary" href="tools/aws-bedrock-llm-cost-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="security" data-search="aws eventbridge 6-field cron builder eventbridge cron builder build and validate aws eventbridge / cloudwatch 6-field cron expressions (minutes, hours, day-of-month, month, day-of-week, year) with instant terraform aws_cloudwatch_event_rule code. aws serverless · terraform aws-eventbridge-cron-builder">
+          <span class="badge">AWS SERVERLESS · TERRAFORM</span>
+          <h2><a href="tools/aws-eventbridge-cron-builder/" style="text-decoration:none; color:inherit;">AWS EventBridge 6-Field Cron Builder</a></h2>
+          <p>Build and validate AWS EventBridge / CloudWatch 6-field cron expressions (minutes, hours, day-of-month, month, day-of-week, year) with instant Terraform aws_cloudwatch_event_rule code.</p>
+          <a class="btn btn-primary" href="tools/aws-eventbridge-cron-builder/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="compute" data-search="aws ecs fargate cost & graviton savings calculator ecs fargate cost calc calculate monthly aws ecs fargate costs in us-east-1 across x86_64, arm64 graviton (~20% cheaper), and fargate spot (~70% off) with instant task sizing. aws containers · finops aws-fargate-ecs-cost-calculator">
+          <span class="badge">AWS CONTAINERS · FINOPS</span>
+          <h2><a href="tools/aws-fargate-ecs-cost-calculator/" style="text-decoration:none; color:inherit;">AWS ECS Fargate Cost & Graviton Savings Calculator</a></h2>
+          <p>Calculate monthly AWS ECS Fargate costs in us-east-1 across x86_64, ARM64 Graviton (~20% cheaper), and Fargate Spot (~70% off) with instant task sizing.</p>
+          <a class="btn btn-primary" href="tools/aws-fargate-ecs-cost-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="data" data-search="aws dynamodb on-demand vs provisioned calculator dynamodb cost calc compare aws dynamodb on-demand vs provisioned capacity monthly costs based on reads/sec, writes/sec, item size (kb), and storage (gb). aws database · finops aws-dynamodb-cost-calculator">
+          <span class="badge">AWS DATABASE · FINOPS</span>
+          <h2><a href="tools/aws-dynamodb-cost-calculator/" style="text-decoration:none; color:inherit;">AWS DynamoDB On-Demand vs Provisioned Calculator</a></h2>
+          <p>Compare AWS DynamoDB On-Demand vs Provisioned Capacity monthly costs based on reads/sec, writes/sec, item size (KB), and storage (GB).</p>
+          <a class="btn btn-primary" href="tools/aws-dynamodb-cost-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="security" data-search="terraform aws finops & waste linter terraform finops linter paste terraform (.tf) hcl code to instantly catch gp2 ebs waste, x86 vs graviton overspend, expensive nat gateways, and unencrypted storage — 100% locally in your browser. terraform · finops as code terraform-aws-finops-linter">
+          <span class="badge">TERRAFORM · FINOPS AS CODE</span>
+          <h2><a href="tools/terraform-aws-finops-linter/" style="text-decoration:none; color:inherit;">Terraform AWS FinOps & Waste Linter</a></h2>
+          <p>Paste Terraform (.tf) HCL code to instantly catch gp2 EBS waste, x86 vs Graviton overspend, expensive NAT Gateways, and unencrypted storage — 100% locally in your browser.</p>
+          <a class="btn btn-primary" href="tools/terraform-aws-finops-linter/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="compute" data-search="aws lambda pricing & arm64 graviton calculator lambda cost calc calculate monthly aws lambda request and gb-second duration costs across x86_64 and arm64 graviton (20% cheaper) with the permanent 1m requests / 400k gb-s free tier. aws serverless · graviton aws-lambda-cost-calculator">
+          <span class="badge">AWS SERVERLESS · GRAVITON</span>
+          <h2><a href="tools/aws-lambda-cost-calculator/" style="text-decoration:none; color:inherit;">AWS Lambda Pricing & ARM64 Graviton Calculator</a></h2>
+          <p>Calculate monthly AWS Lambda request and GB-second duration costs across x86_64 and ARM64 Graviton (20% cheaper) with the permanent 1M requests / 400k GB-s Free Tier.</p>
+          <a class="btn btn-primary" href="tools/aws-lambda-cost-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="ai" data-search="aws s3 storage class cost calculator s3 storage calc compare monthly amazon s3 costs across s3 standard ($0.023/gb), s3 intelligent-tiering, and s3 glacier instant retrieval ($0.004/gb + $0.03/gb retrieval) in us-east-1. aws storage · finops aws-s3-storage-cost-calculator">
+          <span class="badge">AWS STORAGE · FINOPS</span>
+          <h2><a href="tools/aws-s3-storage-cost-calculator/" style="text-decoration:none; color:inherit;">AWS S3 Storage Class Cost Calculator</a></h2>
+          <p>Compare monthly Amazon S3 costs across S3 Standard ($0.023/GB), S3 Intelligent-Tiering, and S3 Glacier Instant Retrieval ($0.004/GB + $0.03/GB retrieval) in us-east-1.</p>
+          <a class="btn btn-primary" href="tools/aws-s3-storage-cost-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="network" data-search="aws api gateway (http vs rest) vs alb cost calculator api gw vs alb calc compare monthly costs of aws api gateway http api ($1.00/m), rest api ($3.50/m), and application load balancer ($16.43 base + lcus) for any monthly api volume. aws networking · finops aws-api-gateway-vs-alb-calculator">
+          <span class="badge">AWS NETWORKING · FINOPS</span>
+          <h2><a href="tools/aws-api-gateway-vs-alb-calculator/" style="text-decoration:none; color:inherit;">AWS API Gateway (HTTP vs REST) vs ALB Cost Calculator</a></h2>
+          <p>Compare monthly costs of AWS API Gateway HTTP API ($1.00/M), REST API ($3.50/M), and Application Load Balancer ($16.43 base + LCUs) for any monthly API volume.</p>
+          <a class="btn btn-primary" href="tools/aws-api-gateway-vs-alb-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="ai" data-search="aws cloudwatch logs cost calculator cloudwatch logs calc calculate monthly aws cloudwatch logs ingestion ($0.50/gb standard vs $0.25/gb infrequent access) and compressed storage costs ($0.03 vs $0.018/gb) in us-east-1. aws observability · finops aws-cloudwatch-logs-cost-calculator">
+          <span class="badge">AWS OBSERVABILITY · FINOPS</span>
+          <h2><a href="tools/aws-cloudwatch-logs-cost-calculator/" style="text-decoration:none; color:inherit;">AWS CloudWatch Logs Cost Calculator</a></h2>
+          <p>Calculate monthly AWS CloudWatch Logs ingestion ($0.50/GB Standard vs $0.25/GB Infrequent Access) and compressed storage costs ($0.03 vs $0.018/GB) in us-east-1.</p>
+          <a class="btn btn-primary" href="tools/aws-cloudwatch-logs-cost-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="data" data-search="aws aurora serverless v2 vs rds postgresql calculator aurora v2 vs rds calc compare monthly aws aurora serverless v2 ($0.12/acu-hr + scale-to-zero) against provisioned amazon rds postgresql (single-az & multi-az) in us-east-1. aws databases · finops aws-aurora-serverless-vs-rds-calculator">
+          <span class="badge">AWS DATABASES · FINOPS</span>
+          <h2><a href="tools/aws-aurora-serverless-vs-rds-calculator/" style="text-decoration:none; color:inherit;">AWS Aurora Serverless v2 vs RDS PostgreSQL Calculator</a></h2>
+          <p>Compare monthly AWS Aurora Serverless v2 ($0.12/ACU-hr + scale-to-zero) against provisioned Amazon RDS PostgreSQL (Single-AZ & Multi-AZ) in us-east-1.</p>
+          <a class="btn btn-primary" href="tools/aws-aurora-serverless-vs-rds-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="security" data-search="aws vpc cidr & 5-reserved-ip subnet calculator vpc cidr subnet calc calculate exact usable ip addresses in any aws vpc subnet cidr (/16 to /28) accounting for aws's 5 reserved ips (.0, .1, .2, .3, broadcast) and generate terraform cidrsubnet() code. aws networking · terraform aws-vpc-cidr-subnet-calculator">
+          <span class="badge">AWS NETWORKING · TERRAFORM</span>
+          <h2><a href="tools/aws-vpc-cidr-subnet-calculator/" style="text-decoration:none; color:inherit;">AWS VPC CIDR & 5-Reserved-IP Subnet Calculator</a></h2>
+          <p>Calculate exact usable IP addresses in any AWS VPC subnet CIDR (/16 to /28) accounting for AWS's 5 reserved IPs (.0, .1, .2, .3, broadcast) and generate Terraform cidrsubnet() code.</p>
+          <a class="btn btn-primary" href="tools/aws-vpc-cidr-subnet-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="network" data-search="aws nat gateway vs vpc gateway endpoint calculator nat gw vs endpoint calc calculate monthly aws nat gateway costs ($0.045/hr + $0.045/gb) and see instant savings from routing s3 & dynamodb traffic through $0.00 vpc gateway endpoints. aws networking · finops aws-nat-gateway-vs-vpc-endpoint-calculator">
+          <span class="badge">AWS NETWORKING · FINOPS</span>
+          <h2><a href="tools/aws-nat-gateway-vs-vpc-endpoint-calculator/" style="text-decoration:none; color:inherit;">AWS NAT Gateway vs VPC Gateway Endpoint Calculator</a></h2>
+          <p>Calculate monthly AWS NAT Gateway costs ($0.045/hr + $0.045/GB) and see instant savings from routing S3 & DynamoDB traffic through $0.00 VPC Gateway Endpoints.</p>
+          <a class="btn btn-primary" href="tools/aws-nat-gateway-vs-vpc-endpoint-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="ai" data-search="aws sqs vs sns vs eventbridge cost calculator sqs vs sns vs eb calc compare monthly aws messaging costs across sqs standard ($0.40/m), sqs fifo ($0.50/m), sns ($0.50/m + free sqs/lambda fan-out), and eventbridge custom events ($1.00/m) including 64kb chunking. aws messaging · serverless aws-sqs-sns-eventbridge-cost-calculator">
+          <span class="badge">AWS MESSAGING · SERVERLESS</span>
+          <h2><a href="tools/aws-sqs-sns-eventbridge-cost-calculator/" style="text-decoration:none; color:inherit;">AWS SQS vs SNS vs EventBridge Cost Calculator</a></h2>
+          <p>Compare monthly AWS messaging costs across SQS Standard ($0.40/M), SQS FIFO ($0.50/M), SNS ($0.50/M + free SQS/Lambda fan-out), and EventBridge custom events ($1.00/M) including 64KB chunking.</p>
+          <a class="btn btn-primary" href="tools/aws-sqs-sns-eventbridge-cost-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="compute" data-search="aws ec2 savings plans vs spot hybrid calculator ec2 savings & spot calc calculate monthly and annual aws ec2 savings by splitting workloads across compute savings plans (up to 66% off), spot instances (up to 90% off), and on-demand. aws compute · finops aws-ec2-savings-plan-spot-calculator">
+          <span class="badge">AWS COMPUTE · FINOPS</span>
+          <h2><a href="tools/aws-ec2-savings-plan-spot-calculator/" style="text-decoration:none; color:inherit;">AWS EC2 Savings Plans vs Spot Hybrid Calculator</a></h2>
+          <p>Calculate monthly and annual AWS EC2 savings by splitting workloads across Compute Savings Plans (up to 66% off), Spot Instances (up to 90% off), and On-Demand.</p>
+          <a class="btn btn-primary" href="tools/aws-ec2-savings-plan-spot-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="ai" data-search="aws ebs gp2 vs gp3 vs io2 cost calculator ebs gp2 vs gp3 vs io2 compare monthly aws ebs storage, provisioned iops, and throughput costs across gp2 ($0.10/gb), gp3 ($0.08/gb with 3,000 free iops & 125 mb/s), and io2 ($0.125/gb + $0.065/iops) in us-east-1. aws storage finops · zero signup aws-ebs-gp2-vs-gp3-vs-io2-calculator">
+          <span class="badge">AWS STORAGE FINOPS · ZERO SIGNUP</span>
+          <h2><a href="tools/aws-ebs-gp2-vs-gp3-vs-io2-calculator/" style="text-decoration:none; color:inherit;">AWS EBS gp2 vs gp3 vs io2 Cost Calculator</a></h2>
+          <p>Compare monthly AWS EBS storage, provisioned IOPS, and throughput costs across gp2 ($0.10/GB), gp3 ($0.08/GB with 3,000 free IOPS & 125 MB/s), and io2 ($0.125/GB + $0.065/IOPS) in us-east-1.</p>
+          <a class="btn btn-primary" href="tools/aws-ebs-gp2-vs-gp3-vs-io2-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="network" data-search="aws cloudfront vs s3 direct egress calculator cloudfront vs s3 egress compare serving files directly from amazon s3 ($0.09/gb egress) vs placing amazon cloudfront in front (1 tb/mo + 10m requests always-free + $0 s3 origin fetch). aws cdn & egress finops aws-cloudfront-vs-s3-egress-calculator">
+          <span class="badge">AWS CDN & EGRESS FINOPS</span>
+          <h2><a href="tools/aws-cloudfront-vs-s3-egress-calculator/" style="text-decoration:none; color:inherit;">AWS CloudFront vs S3 Direct Egress Calculator</a></h2>
+          <p>Compare serving files directly from Amazon S3 ($0.09/GB egress) vs placing Amazon CloudFront in front (1 TB/mo + 10M requests Always-Free + $0 S3 origin fetch).</p>
+          <a class="btn btn-primary" href="tools/aws-cloudfront-vs-s3-egress-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="ai" data-search="aws step functions standard vs express calculator step functions standard vs express compare aws step functions standard workflows ($25/m state transitions) vs express workflows ($1/m requests + $0.00001667/gb-s) to cut serverless orchestration bills by up to 99%. aws serverless finops aws-step-functions-standard-vs-express-calculator">
+          <span class="badge">AWS SERVERLESS FINOPS</span>
+          <h2><a href="tools/aws-step-functions-standard-vs-express-calculator/" style="text-decoration:none; color:inherit;">AWS Step Functions Standard vs Express Calculator</a></h2>
+          <p>Compare AWS Step Functions Standard Workflows ($25/M state transitions) vs Express Workflows ($1/M requests + $0.00001667/GB-s) to cut serverless orchestration bills by up to 99%.</p>
+          <a class="btn btn-primary" href="tools/aws-step-functions-standard-vs-express-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="compute" data-search="aws eks vs ecs fargate cost calculator eks vs ecs fargate compare amazon eks ($0.10/hr standard or $0.60/hr extended support control plane per cluster) vs amazon ecs ($0.00/hr control plane) running identical fargate vcpu & ram workloads. aws containers finops · 2026 aws-eks-vs-ecs-fargate-cost-calculator">
+          <span class="badge">AWS CONTAINERS FINOPS · 2026</span>
+          <h2><a href="tools/aws-eks-vs-ecs-fargate-cost-calculator/" style="text-decoration:none; color:inherit;">AWS EKS vs ECS Fargate Cost Calculator</a></h2>
+          <p>Compare Amazon EKS ($0.10/hr Standard or $0.60/hr Extended Support control plane per cluster) vs Amazon ECS ($0.00/hr control plane) running identical Fargate vCPU & RAM workloads.</p>
+          <a class="btn btn-primary" href="tools/aws-eks-vs-ecs-fargate-cost-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="security" data-search="aws secrets manager vs ssm parameter store calculator secrets manager vs ssm compare aws secrets manager ($0.40/secret/mo + $0.05/10k api calls) vs ssm parameter store standard ($0.00/mo up to 10k securestring) & advanced ($0.05/param/mo) plus kms cmk fees. aws security & finops aws-secrets-manager-vs-ssm-parameter-store-calculator">
+          <span class="badge">AWS SECURITY & FINOPS</span>
+          <h2><a href="tools/aws-secrets-manager-vs-ssm-parameter-store-calculator/" style="text-decoration:none; color:inherit;">AWS Secrets Manager vs SSM Parameter Store Calculator</a></h2>
+          <p>Compare AWS Secrets Manager ($0.40/secret/mo + $0.05/10k API calls) vs SSM Parameter Store Standard ($0.00/mo up to 10k SecureString) & Advanced ($0.05/param/mo) plus KMS CMK fees.</p>
+          <a class="btn btn-primary" href="tools/aws-secrets-manager-vs-ssm-parameter-store-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="ai" data-search="amazon bedrock rag vector store cost calculator bedrock rag vector store compare monthly aws rag vector database costs for amazon bedrock knowledge bases: opensearch serverless ocus vs amazon s3 vectors (up to 90% cheaper) vs aurora postgresql pgvector. ai / rag finops · 2026 aws-bedrock-rag-vector-store-cost-calculator">
+          <span class="badge">AI / RAG FINOPS · 2026</span>
+          <h2><a href="tools/aws-bedrock-rag-vector-store-cost-calculator/" style="text-decoration:none; color:inherit;">Amazon Bedrock RAG Vector Store Cost Calculator</a></h2>
+          <p>Compare monthly AWS RAG vector database costs for Amazon Bedrock Knowledge Bases: OpenSearch Serverless OCUs vs Amazon S3 Vectors (up to 90% cheaper) vs Aurora PostgreSQL pgvector.</p>
+          <a class="btn btn-primary" href="tools/aws-bedrock-rag-vector-store-cost-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="data" data-search="aws elasticache valkey vs redis oss calculator elasticache valkey vs redis calculate your 20% node savings and 33%+ serverless savings migrating amazon elasticache from redis oss ($0.125/gb-hr, 1 gb min ~$91/mo) to valkey ($0.084/gb-hr, 100 mb min ~$6/mo). aws caching finops · 2026 aws-elasticache-valkey-vs-redis-calculator">
+          <span class="badge">AWS CACHING FINOPS · 2026</span>
+          <h2><a href="tools/aws-elasticache-valkey-vs-redis-calculator/" style="text-decoration:none; color:inherit;">AWS ElastiCache Valkey vs Redis OSS Calculator</a></h2>
+          <p>Calculate your 20% node savings and 33%+ serverless savings migrating Amazon ElastiCache from Redis OSS ($0.125/GB-hr, 1 GB min ~$91/mo) to Valkey ($0.084/GB-hr, 100 MB min ~$6/mo).</p>
+          <a class="btn btn-primary" href="tools/aws-elasticache-valkey-vs-redis-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="network" data-search="aws transit gateway vs vpc peering calculator transit gateway vs vpc peering compare aws transit gateway ($0.05/hr attachment = $36.50/mo + $0.02/gb processing) vs vpc peering ($0/hr, $0/gb same-az, $0.01/gb cross-az) and see full-mesh connection counts. aws networking finops aws-transit-gateway-vs-vpc-peering-calculator">
+          <span class="badge">AWS NETWORKING FINOPS</span>
+          <h2><a href="tools/aws-transit-gateway-vs-vpc-peering-calculator/" style="text-decoration:none; color:inherit;">AWS Transit Gateway vs VPC Peering Calculator</a></h2>
+          <p>Compare AWS Transit Gateway ($0.05/hr attachment = $36.50/mo + $0.02/GB processing) vs VPC Peering ($0/hr, $0/GB same-AZ, $0.01/GB cross-AZ) and see full-mesh connection counts.</p>
+          <a class="btn btn-primary" href="tools/aws-transit-gateway-vs-vpc-peering-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="network" data-search="aws waf vs shield advanced cost calculator aws waf vs shield advanced calculate monthly aws waf bills ($5/webacl + $1/rule + $0.60/m requests) and find the exact traffic breakeven point vs aws shield advanced ($3,000/mo flat including 50b waf requests). aws edge security finops aws-waf-vs-shield-advanced-cost-calculator">
+          <span class="badge">AWS EDGE SECURITY FINOPS</span>
+          <h2><a href="tools/aws-waf-vs-shield-advanced-cost-calculator/" style="text-decoration:none; color:inherit;">AWS WAF vs Shield Advanced Cost Calculator</a></h2>
+          <p>Calculate monthly AWS WAF bills ($5/WebACL + $1/rule + $0.60/M requests) and find the exact traffic breakeven point vs AWS Shield Advanced ($3,000/mo flat including 50B WAF requests).</p>
+          <a class="btn btn-primary" href="tools/aws-waf-vs-shield-advanced-cost-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="data" data-search="aws rds extended support cost calculator rds extended support calculate your hidden aws rds & aurora extended support surcharge ($0.10/vcpu-hr years 1-2, $0.20/vcpu-hr year 3 — doubled for multi-az + read replicas) before automatic enrollment hits your bill. aws database finops · 2026 aws-rds-extended-support-cost-calculator">
+          <span class="badge">AWS DATABASE FINOPS · 2026</span>
+          <h2><a href="tools/aws-rds-extended-support-cost-calculator/" style="text-decoration:none; color:inherit;">AWS RDS Extended Support Cost Calculator</a></h2>
+          <p>Calculate your hidden AWS RDS & Aurora Extended Support surcharge ($0.10/vCPU-hr Years 1-2, $0.20/vCPU-hr Year 3 — doubled for Multi-AZ + Read Replicas) before automatic enrollment hits your bill.</p>
+          <a class="btn btn-primary" href="tools/aws-rds-extended-support-cost-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="data" data-search="aws kinesis data streams vs msk serverless calculator kinesis vs msk serverless compare amazon kinesis data streams (provisioned $0.015/shard-hr vs on-demand $0.04/stream-hr + $0.08/gb) against amazon msk serverless ($0.75/cluster-hr = ~$547.50/mo floor). aws streaming finops aws-kinesis-vs-msk-serverless-cost-calculator">
+          <span class="badge">AWS STREAMING FINOPS</span>
+          <h2><a href="tools/aws-kinesis-vs-msk-serverless-cost-calculator/" style="text-decoration:none; color:inherit;">AWS Kinesis Data Streams vs MSK Serverless Calculator</a></h2>
+          <p>Compare Amazon Kinesis Data Streams (Provisioned $0.015/shard-hr vs On-Demand $0.04/stream-hr + $0.08/GB) against Amazon MSK Serverless ($0.75/cluster-hr = ~$547.50/mo floor).</p>
+          <a class="btn btn-primary" href="tools/aws-kinesis-vs-msk-serverless-cost-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="data" data-search="aws redshift serverless vs amazon athena calculator redshift serverless vs athena compare amazon redshift serverless ($0.375/rpu-hr active compute + $0.024/gb rms) vs amazon athena ($5.00/tb scanned, $0 idle) and see parquet 90% scan reduction impact. aws analytics finops · 2026 aws-redshift-serverless-vs-athena-calculator">
+          <span class="badge">AWS ANALYTICS FINOPS · 2026</span>
+          <h2><a href="tools/aws-redshift-serverless-vs-athena-calculator/" style="text-decoration:none; color:inherit;">AWS Redshift Serverless vs Amazon Athena Calculator</a></h2>
+          <p>Compare Amazon Redshift Serverless ($0.375/RPU-hr active compute + $0.024/GB RMS) vs Amazon Athena ($5.00/TB scanned, $0 idle) and see Parquet 90% scan reduction impact.</p>
+          <a class="btn btn-primary" href="tools/aws-redshift-serverless-vs-athena-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="data" data-search="aws ebs snapshots standard vs archive calculator ebs snapshots vs archive calculate 75% monthly backup savings moving long-term ebs snapshots from standard ($0.05/gb-mo) to ebs snapshots archive / aws backup cold storage ($0.0125/gb-mo, 90-day min). aws backup finops aws-ebs-snapshots-standard-vs-archive-calculator">
+          <span class="badge">AWS BACKUP FINOPS</span>
+          <h2><a href="tools/aws-ebs-snapshots-standard-vs-archive-calculator/" style="text-decoration:none; color:inherit;">AWS EBS Snapshots Standard vs Archive Calculator</a></h2>
+          <p>Calculate 75% monthly backup savings moving long-term EBS snapshots from Standard ($0.05/GB-mo) to EBS Snapshots Archive / AWS Backup Cold Storage ($0.0125/GB-mo, 90-day min).</p>
+          <a class="btn btn-primary" href="tools/aws-ebs-snapshots-standard-vs-archive-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="data" data-search="amazon aurora dsql vs aurora serverless v2 vs dynamodb calculator aurora dsql vs serverless compare monthly amazon aurora dsql ($8/m dpus + $0.33/gb-mo + free tier) vs aurora serverless v2 ($0.12/acu-hr) and dynamodb on-demand in us-east-1. aws database finops · 2026 aws-aurora-dsql-vs-serverless-vs-dynamodb-calculator">
+          <span class="badge">AWS DATABASE FINOPS · 2026</span>
+          <h2><a href="tools/aws-aurora-dsql-vs-serverless-vs-dynamodb-calculator/" style="text-decoration:none; color:inherit;">Amazon Aurora DSQL vs Aurora Serverless v2 vs DynamoDB Calculator</a></h2>
+          <p>Compare monthly Amazon Aurora DSQL ($8/M DPUs + $0.33/GB-mo + free tier) vs Aurora Serverless v2 ($0.12/ACU-hr) and DynamoDB On-Demand in us-east-1.</p>
+          <a class="btn btn-primary" href="tools/aws-aurora-dsql-vs-serverless-vs-dynamodb-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="compute" data-search="aws app runner vs ecs fargate cost calculator app runner vs ecs fargate compare aws app runner ($0.064/active vcpu-hr + $0.007/gb-hr warm idle memory, $0 idle vcpu) against amazon ecs fargate ($0.04048/vcpu-hr always-on or graviton arm64 20% off). aws containers finops · 2026 aws-app-runner-vs-ecs-fargate-calculator">
+          <span class="badge">AWS CONTAINERS FINOPS · 2026</span>
+          <h2><a href="tools/aws-app-runner-vs-ecs-fargate-calculator/" style="text-decoration:none; color:inherit;">AWS App Runner vs ECS Fargate Cost Calculator</a></h2>
+          <p>Compare AWS App Runner ($0.064/active vCPU-hr + $0.007/GB-hr warm idle memory, $0 idle vCPU) against Amazon ECS Fargate ($0.04048/vCPU-hr always-on or Graviton ARM64 20% off).</p>
+          <a class="btn btn-primary" href="tools/aws-app-runner-vs-ecs-fargate-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="security" data-search="amazon cognito pricing calculator (lite · essentials · plus) cognito lite/essentials/plus calculate monthly amazon cognito user pool costs across lite (10k free maus + $0.0055/mau), essentials (10k free + $0.015/mau), plus ($0.020/mau, 0 free), and saml/oidc federation. aws auth & saas finops · 2026 aws-cognito-pricing-calculator">
+          <span class="badge">AWS AUTH & SAAS FINOPS · 2026</span>
+          <h2><a href="tools/aws-cognito-pricing-calculator/" style="text-decoration:none; color:inherit;">Amazon Cognito Pricing Calculator (Lite · Essentials · Plus)</a></h2>
+          <p>Calculate monthly Amazon Cognito User Pool costs across Lite (10k free MAUs + $0.0055/MAU), Essentials (10k free + $0.015/MAU), Plus ($0.020/MAU, 0 free), and SAML/OIDC federation.</p>
+          <a class="btn btn-primary" href="tools/aws-cognito-pricing-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="data" data-search="aws glue vs amazon emr serverless cost calculator aws glue vs emr serverless compare aws glue standard ($0.44/dpu-hr), glue flex ($0.29/dpu-hr), and glue graviton ($0.277/dpu-hr) against amazon emr serverless ($0.052624/vcpu-hr + $0.0057785/gb-hr). aws data & etl finops · 2026 aws-glue-vs-emr-serverless-calculator">
+          <span class="badge">AWS DATA & ETL FINOPS · 2026</span>
+          <h2><a href="tools/aws-glue-vs-emr-serverless-calculator/" style="text-decoration:none; color:inherit;">AWS Glue vs Amazon EMR Serverless Cost Calculator</a></h2>
+          <p>Compare AWS Glue Standard ($0.44/DPU-hr), Glue Flex ($0.29/DPU-hr), and Glue Graviton ($0.277/DPU-hr) against Amazon EMR Serverless ($0.052624/vCPU-hr + $0.0057785/GB-hr).</p>
+          <a class="btn btn-primary" href="tools/aws-glue-vs-emr-serverless-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="security" data-search="aws cloudtrail & guardduty cost calculator cloudtrail & guardduty estimate monthly aws cloudtrail (free 1st management copy, $2/100k extra, $0.10/100k data events) and amazon guardduty ($4/m cloudtrail events + tiered vpc flow/dns logs per gb). aws security finops · 2026 aws-cloudtrail-and-guardduty-cost-calculator">
+          <span class="badge">AWS SECURITY FINOPS · 2026</span>
+          <h2><a href="tools/aws-cloudtrail-and-guardduty-cost-calculator/" style="text-decoration:none; color:inherit;">AWS CloudTrail & GuardDuty Cost Calculator</a></h2>
+          <p>Estimate monthly AWS CloudTrail (free 1st management copy, $2/100k extra, $0.10/100k data events) and Amazon GuardDuty ($4/M CloudTrail events + tiered VPC Flow/DNS logs per GB).</p>
+          <a class="btn btn-primary" href="tools/aws-cloudtrail-and-guardduty-cost-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="ai" data-search="amazon s3 express one zone vs s3 standard calculator s3 express one zone vs standard compare amazon s3 standard ($0.023/gb + $0.005/1k put, $0.0004/1k get) vs s3 express one zone ($0.11/gb + 80% cheaper put/get requests) for high-frequency ml & analytics. aws high-perf storage finops aws-s3-express-one-zone-vs-standard-calculator">
+          <span class="badge">AWS HIGH-PERF STORAGE FINOPS</span>
+          <h2><a href="tools/aws-s3-express-one-zone-vs-standard-calculator/" style="text-decoration:none; color:inherit;">Amazon S3 Express One Zone vs S3 Standard Calculator</a></h2>
+          <p>Compare Amazon S3 Standard ($0.023/GB + $0.005/1k PUT, $0.0004/1k GET) vs S3 Express One Zone ($0.11/GB + 80% cheaper PUT/GET requests) for high-frequency ML & analytics.</p>
+          <a class="btn btn-primary" href="tools/aws-s3-express-one-zone-vs-standard-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="network" data-search="amazon route 53 pricing calculator route 53 dns & health checks calculate monthly amazon route 53 dns costs: hosted zones ($0.50 first 25, $0.10 after), standard ($0.40/m) vs latency ($0.60/m) vs free aws alias queries, and health checks. aws networking & dns finops aws-route53-pricing-calculator">
+          <span class="badge">AWS NETWORKING & DNS FINOPS</span>
+          <h2><a href="tools/aws-route53-pricing-calculator/" style="text-decoration:none; color:inherit;">Amazon Route 53 Pricing Calculator</a></h2>
+          <p>Calculate monthly Amazon Route 53 DNS costs: Hosted Zones ($0.50 first 25, $0.10 after), Standard ($0.40/M) vs Latency ($0.60/M) vs Free AWS Alias queries, and Health Checks.</p>
+          <a class="btn btn-primary" href="tools/aws-route53-pricing-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="data" data-search="amazon ses vs sendgrid vs resend cost calculator amazon ses vs sendgrid vs resend compare transactional email costs per 1,000 emails across amazon ses ($0.10/1k à la carte, $0.16/1k essentials), resend ($20/50k + $0.90/1k), and sendgrid ($19.95–$89.95+). aws saas email finops · 2026 aws-ses-vs-sendgrid-vs-resend-calculator">
+          <span class="badge">AWS SAAS EMAIL FINOPS · 2026</span>
+          <h2><a href="tools/aws-ses-vs-sendgrid-vs-resend-calculator/" style="text-decoration:none; color:inherit;">Amazon SES vs SendGrid vs Resend Cost Calculator</a></h2>
+          <p>Compare transactional email costs per 1,000 emails across Amazon SES ($0.10/1k À la carte, $0.16/1k Essentials), Resend ($20/50k + $0.90/1k), and SendGrid ($19.95–$89.95+).</p>
+          <a class="btn btn-primary" href="tools/aws-ses-vs-sendgrid-vs-resend-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="ai" data-search="amazon efs standard vs ia & elastic throughput calculator efs standard vs ia & elastic calculate up to 92% amazon efs storage savings using lifecycle management to move cold files from standard ($0.30/gb) to infrequent access ($0.016/gb + $0.01/gb read) with elastic throughput. aws shared storage finops aws-efs-standard-vs-ia-elastic-calculator">
+          <span class="badge">AWS SHARED STORAGE FINOPS</span>
+          <h2><a href="tools/aws-efs-standard-vs-ia-elastic-calculator/" style="text-decoration:none; color:inherit;">Amazon EFS Standard vs IA & Elastic Throughput Calculator</a></h2>
+          <p>Calculate up to 92% Amazon EFS storage savings using Lifecycle Management to move cold files from Standard ($0.30/GB) to Infrequent Access ($0.016/GB + $0.01/GB read) with Elastic Throughput.</p>
+          <a class="btn btn-primary" href="tools/aws-efs-standard-vs-ia-elastic-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="ai" data-search="ai agent & mcp server cost & roi calculator mcp server & ai agent roi calculate monthly llm token costs, mcp tool-definition schema overhead, 50-80% prompt caching savings, hosting spend, net monthly value, and payback period for production ai agents. ai agent & mcp finops mcp-server-ai-agent-roi-cost-calculator">
+          <span class="badge">AI AGENT & MCP FINOPS</span>
+          <h2><a href="tools/mcp-server-ai-agent-roi-cost-calculator/" style="text-decoration:none; color:inherit;">AI Agent & MCP Server Cost & ROI Calculator</a></h2>
+          <p>Calculate monthly LLM token costs, MCP tool-definition schema overhead, 50-80% prompt caching savings, hosting spend, net monthly value, and payback period for production AI Agents.</p>
+          <a class="btn btn-primary" href="tools/mcp-server-ai-agent-roi-cost-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="compute" data-search="aws serverless vs ec2 tco cost calculator serverless vs ec2 tco compare total cost of ownership (tco) between aws lambda arm64 serverless, ecs fargate, and 24/7 ec2 instances including idle capacity waste, compute savings plans, and patching ops overhead. aws migration & tco aws-serverless-vs-ec2-tco-calculator">
+          <span class="badge">AWS MIGRATION & TCO</span>
+          <h2><a href="tools/aws-serverless-vs-ec2-tco-calculator/" style="text-decoration:none; color:inherit;">AWS Serverless vs EC2 TCO Cost Calculator</a></h2>
+          <p>Compare total cost of ownership (TCO) between AWS Lambda ARM64 serverless, ECS Fargate, and 24/7 EC2 instances including idle capacity waste, Compute Savings Plans, and patching ops overhead.</p>
+          <a class="btn btn-primary" href="tools/aws-serverless-vs-ec2-tco-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="data" data-search="aws ebs adaptive volumes vs gp3/io2 cost calculator ebs adaptive vs gp3 (re:invent 2026) estimate up to 50% block storage savings with aws re:invent 2026 ebs adaptive volumes (pay for actual stored data) compared to over-provisioned gp3 and io2 volumes. aws re:invent 2026 finops aws-ebs-adaptive-volumes-vs-gp3-calculator">
+          <span class="badge">AWS re:INVENT 2026 FINOPS</span>
+          <h2><a href="tools/aws-ebs-adaptive-volumes-vs-gp3-calculator/" style="text-decoration:none; color:inherit;">AWS EBS Adaptive Volumes vs gp3/io2 Cost Calculator</a></h2>
+          <p>Estimate up to 50% block storage savings with AWS re:Invent 2026 EBS Adaptive Volumes (pay for actual stored data) compared to over-provisioned gp3 and io2 volumes.</p>
+          <a class="btn btn-primary" href="tools/aws-ebs-adaptive-volumes-vs-gp3-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="ai" data-search="amazon bedrock gateway routing & ai budgets calculator bedrock gateway routing (2026) calculate 40%–55% llm inference savings using amazon bedrock gateway prompt routing (sending simple queries to nova micro / claude haiku instead of frontier models) + hard aws ai budget caps. aws re:invent 2026 genai finops aws-bedrock-gateway-routing-budget-calculator">
+          <span class="badge">AWS re:INVENT 2026 GENAI FINOPS</span>
+          <h2><a href="tools/aws-bedrock-gateway-routing-budget-calculator/" style="text-decoration:none; color:inherit;">Amazon Bedrock Gateway Routing & AI Budgets Calculator</a></h2>
+          <p>Calculate 40%–55% LLM inference savings using Amazon Bedrock Gateway prompt routing (sending simple queries to Nova Micro / Claude Haiku instead of frontier models) + hard AWS AI Budget caps.</p>
+          <a class="btn btn-primary" href="tools/aws-bedrock-gateway-routing-budget-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="ai" data-search="self-hosted gpu (vllm) vs managed llm api break-even calculator self-hosted gpu vs llm api calculate the exact monthly token break-even point between managed llm apis (amazon bedrock, claude, nova) and self-hosted open-weight models (llama/deepseek on aws g6e/p5 gpu nodes with vllm). ai gpu & llm finops aws-gpu-llm-inference-vs-bedrock-api-calculator">
+          <span class="badge">AI GPU & LLM FINOPS</span>
+          <h2><a href="tools/aws-gpu-llm-inference-vs-bedrock-api-calculator/" style="text-decoration:none; color:inherit;">Self-Hosted GPU (vLLM) vs Managed LLM API Break-Even Calculator</a></h2>
+          <p>Calculate the exact monthly token break-even point between managed LLM APIs (Amazon Bedrock, Claude, Nova) and self-hosted open-weight models (Llama/DeepSeek on AWS g6e/p5 GPU nodes with vLLM).</p>
+          <a class="btn btn-primary" href="tools/aws-gpu-llm-inference-vs-bedrock-api-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="security" data-search="aws security hub, inspector v2 & macie cost calculator security hub + inspector + macie estimate monthly aws cloud security posture management (cspm) & vulnerability scanning spend across security hub (checks + findings), amazon inspector (ec2/ecr/lambda), and amazon macie (s3 pii discovery). aws security finops · cspm aws-security-hub-inspector-macie-cost-calculator">
+          <span class="badge">AWS SECURITY FINOPS · CSPM</span>
+          <h2><a href="tools/aws-security-hub-inspector-macie-cost-calculator/" style="text-decoration:none; color:inherit;">AWS Security Hub, Inspector v2 & Macie Cost Calculator</a></h2>
+          <p>Estimate monthly AWS Cloud Security Posture Management (CSPM) & vulnerability scanning spend across Security Hub (checks + findings), Amazon Inspector (EC2/ECR/Lambda), and Amazon Macie (S3 PII discovery).</p>
+          <a class="btn btn-primary" href="tools/aws-security-hub-inspector-macie-cost-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="data" data-search="aws data transfer & cross-az egress cost calculator data transfer & cross-az calculate hidden aws data transfer charges across internet egress ($0.09/gb after 100 gb free), cross-az traffic ($0.02/gb round-trip), cross-region replication ($0.02/gb), and cloudfront 1 tb free savings. aws network finops · hidden fees aws-data-transfer-cross-az-egress-calculator">
+          <span class="badge">AWS NETWORK FINOPS · HIDDEN FEES</span>
+          <h2><a href="tools/aws-data-transfer-cross-az-egress-calculator/" style="text-decoration:none; color:inherit;">AWS Data Transfer & Cross-AZ Egress Cost Calculator</a></h2>
+          <p>Calculate hidden AWS Data Transfer charges across Internet Egress ($0.09/GB after 100 GB free), Cross-AZ traffic ($0.02/GB round-trip), Cross-Region replication ($0.02/GB), and CloudFront 1 TB Free savings.</p>
+          <a class="btn btn-primary" href="tools/aws-data-transfer-cross-az-egress-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="ai" data-search="aws s3 glacier retrieval & early deletion penalty calculator s3 glacier hidden fees calculate hidden amazon s3 glacier costs: 90-day and 180-day early deletion penalties, bulk vs standard vs expedited restore fees, and total storage cost across instant, flexible, and deep archive. aws storage finops aws-s3-glacier-retrieval-early-deletion-calculator">
+          <span class="badge">AWS STORAGE FINOPS</span>
+          <h2><a href="tools/aws-s3-glacier-retrieval-early-deletion-calculator/" style="text-decoration:none; color:inherit;">AWS S3 Glacier Retrieval & Early Deletion Penalty Calculator</a></h2>
+          <p>Calculate hidden Amazon S3 Glacier costs: 90-day and 180-day early deletion penalties, Bulk vs Standard vs Expedited restore fees, and total storage cost across Instant, Flexible, and Deep Archive.</p>
+          <a class="btn btn-primary" href="tools/aws-s3-glacier-retrieval-early-deletion-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="ai" data-search="amazon bedrock agentcore vs aws lambda mcp server cost calculator bedrock agentcore vs lambda mcp compare monthly infrastructure and llm tool-schema token costs between amazon bedrock agentcore (runtime + gateway semantic tool search) and diy aws lambda mcp servers. ai agent & mcp finops aws-bedrock-agentcore-vs-lambda-mcp-calculator">
+          <span class="badge">AI AGENT & MCP FINOPS</span>
+          <h2><a href="tools/aws-bedrock-agentcore-vs-lambda-mcp-calculator/" style="text-decoration:none; color:inherit;">Amazon Bedrock AgentCore vs AWS Lambda MCP Server Cost Calculator</a></h2>
+          <p>Compare monthly infrastructure and LLM tool-schema token costs between Amazon Bedrock AgentCore (Runtime + Gateway semantic tool search) and DIY AWS Lambda MCP Servers.</p>
+          <a class="btn btn-primary" href="tools/aws-bedrock-agentcore-vs-lambda-mcp-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="network" data-search="aws vpc lattice vs transit gateway vs privatelink cost calculator vpc lattice vs tgw vs privatelink compare monthly aws multi-vpc service networking costs across amazon vpc lattice ($0.025/service-hr + $0.025/gb + requests), aws transit gateway ($0.05/attachment-hr + $0.02/gb), and aws privatelink ($0.01/az-hr + $0.01/gb). aws networking · sap-c03 aws-vpc-lattice-vs-transit-gateway-privatelink-calculator">
+          <span class="badge">AWS NETWORKING · SAP-C03</span>
+          <h2><a href="tools/aws-vpc-lattice-vs-transit-gateway-privatelink-calculator/" style="text-decoration:none; color:inherit;">AWS VPC Lattice vs Transit Gateway vs PrivateLink Cost Calculator</a></h2>
+          <p>Compare monthly AWS multi-VPC service networking costs across Amazon VPC Lattice ($0.025/service-hr + $0.025/GB + requests), AWS Transit Gateway ($0.05/attachment-hr + $0.02/GB), and AWS PrivateLink ($0.01/AZ-hr + $0.01/GB).</p>
+          <a class="btn btn-primary" href="tools/aws-vpc-lattice-vs-transit-gateway-privatelink-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="data" data-search="aws dynamodb global tables vs aurora global database cost calculator dynamodb global vs aurora global compare monthly multi-region database costs between amazon dynamodb global tables (active-active replicated writes + storage × regions) and amazon aurora global database (serverless v2 acus + cross-region replication transfer). multi-region database finops aws-dynamodb-global-tables-vs-aurora-global-calculator">
+          <span class="badge">MULTI-REGION DATABASE FINOPS</span>
+          <h2><a href="tools/aws-dynamodb-global-tables-vs-aurora-global-calculator/" style="text-decoration:none; color:inherit;">AWS DynamoDB Global Tables vs Aurora Global Database Cost Calculator</a></h2>
+          <p>Compare monthly multi-region database costs between Amazon DynamoDB Global Tables (active-active replicated writes + storage × regions) and Amazon Aurora Global Database (Serverless v2 ACUs + cross-region replication transfer).</p>
+          <a class="btn btn-primary" href="tools/aws-dynamodb-global-tables-vs-aurora-global-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="compute" data-search="aws eks auto mode vs karpenter vs fargate cost calculator eks auto mode vs karpenter vs fargate compare monthly amazon eks compute costs across eks auto mode (~12% on-demand surcharge even on spot/sp), self-managed karpenter ec2, and aws fargate serverless pods. aws kubernetes finops aws-eks-auto-mode-vs-karpenter-fargate-calculator">
+          <span class="badge">AWS KUBERNETES FINOPS</span>
+          <h2><a href="tools/aws-eks-auto-mode-vs-karpenter-fargate-calculator/" style="text-decoration:none; color:inherit;">AWS EKS Auto Mode vs Karpenter vs Fargate Cost Calculator</a></h2>
+          <p>Compare monthly Amazon EKS compute costs across EKS Auto Mode (~12% On-Demand surcharge even on Spot/SP), Self-Managed Karpenter EC2, and AWS Fargate serverless pods.</p>
+          <a class="btn btn-primary" href="tools/aws-eks-auto-mode-vs-karpenter-fargate-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="data" data-search="aws kms vs s3 bucket keys vs cloudhsm cost calculator kms vs s3 bucket keys vs cloudhsm calculate how s3 bucket keys slash aws kms sse-kms api request charges ($0.03/10k) by up to 99% at $0 feature cost, and compare against dedicated aws cloudhsm clusters ($2,000+/mo ha). aws encryption finops aws-kms-s3-bucket-keys-vs-cloudhsm-calculator">
+          <span class="badge">AWS ENCRYPTION FINOPS</span>
+          <h2><a href="tools/aws-kms-s3-bucket-keys-vs-cloudhsm-calculator/" style="text-decoration:none; color:inherit;">AWS KMS vs S3 Bucket Keys vs CloudHSM Cost Calculator</a></h2>
+          <p>Calculate how S3 Bucket Keys slash AWS KMS SSE-KMS API request charges ($0.03/10k) by up to 99% at $0 feature cost, and compare against dedicated AWS CloudHSM clusters ($2,000+/mo HA).</p>
+          <a class="btn btn-primary" href="tools/aws-kms-s3-bucket-keys-vs-cloudhsm-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="ai" data-search="ai subscription vs llm api & prompt caching roi calculator ai subscription vs api + cache compare flat-rate ai subscriptions ($20 pro, $100 max, $200 ultra/pro) against pay-as-you-go llm apis (amazon bedrock, claude, openai, gemini) with 90% prompt caching read discounts and 1.25x cache write fees. ai agent & llm finops ai-subscription-vs-api-prompt-caching-roi-calculator">
+          <span class="badge">AI AGENT & LLM FINOPS</span>
+          <h2><a href="tools/ai-subscription-vs-api-prompt-caching-roi-calculator/" style="text-decoration:none; color:inherit;">AI Subscription vs LLM API & Prompt Caching ROI Calculator</a></h2>
+          <p>Compare flat-rate AI subscriptions ($20 Pro, $100 Max, $200 Ultra/Pro) against pay-as-you-go LLM APIs (Amazon Bedrock, Claude, OpenAI, Gemini) with 90% prompt caching read discounts and 1.25x cache write fees.</p>
+          <a class="btn btn-primary" href="tools/ai-subscription-vs-api-prompt-caching-roi-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="data" data-search="amazon s3 tables (iceberg) vs s3 standard + athena calculator s3 tables (iceberg) vs athena compare monthly apache iceberg tco between amazon s3 tables managed compaction/monitoring and diy s3 standard + athena optimize/glue, including 50%–80% downstream athena query savings. aws iceberg lakehouse finops aws-s3-tables-iceberg-vs-standard-athena-calculator">
+          <span class="badge">AWS ICEBERG LAKEHOUSE FINOPS</span>
+          <h2><a href="tools/aws-s3-tables-iceberg-vs-standard-athena-calculator/" style="text-decoration:none; color:inherit;">Amazon S3 Tables (Iceberg) vs S3 Standard + Athena Calculator</a></h2>
+          <p>Compare monthly Apache Iceberg TCO between Amazon S3 Tables managed compaction/monitoring and DIY S3 Standard + Athena OPTIMIZE/Glue, including 50%–80% downstream Athena query savings.</p>
+          <a class="btn btn-primary" href="tools/aws-s3-tables-iceberg-vs-standard-athena-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="ai" data-search="aws eventbridge pipes vs lambda sqs poller cost calculator eventbridge pipes vs lambda sqs compare monthly event-driven costs between amazon eventbridge pipes ($0.40/m post-filter, zero lambda glue code) and aws lambda sqs event source mapping (invocations, compute & 64kb chunks). aws serverless finops aws-eventbridge-pipes-vs-lambda-sqs-cost-calculator">
+          <span class="badge">AWS SERVERLESS FINOPS</span>
+          <h2><a href="tools/aws-eventbridge-pipes-vs-lambda-sqs-cost-calculator/" style="text-decoration:none; color:inherit;">AWS EventBridge Pipes vs Lambda SQS Poller Cost Calculator</a></h2>
+          <p>Compare monthly event-driven costs between Amazon EventBridge Pipes ($0.40/M post-filter, zero Lambda glue code) and AWS Lambda SQS Event Source Mapping (invocations, compute & 64KB chunks).</p>
+          <a class="btn btn-primary" href="tools/aws-eventbridge-pipes-vs-lambda-sqs-cost-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="network" data-search="aws cloudfront functions vs lambda@edge cost calculator cloudfront functions vs lambda@edge calculate up to 90%+ edge compute savings by moving lightweight header manipulation, redirects, and url rewrites from aws lambda@edge to cloudfront functions. aws edge compute finops aws-cloudfront-functions-vs-lambda-edge-calculator">
+          <span class="badge">AWS EDGE COMPUTE FINOPS</span>
+          <h2><a href="tools/aws-cloudfront-functions-vs-lambda-edge-calculator/" style="text-decoration:none; color:inherit;">AWS CloudFront Functions vs Lambda@Edge Cost Calculator</a></h2>
+          <p>Calculate up to 90%+ edge compute savings by moving lightweight header manipulation, redirects, and URL rewrites from AWS Lambda@Edge to CloudFront Functions.</p>
+          <a class="btn btn-primary" href="tools/aws-cloudfront-functions-vs-lambda-edge-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="ai" data-search="bedrock batch inference (50% off) vs prompt caching (90% off) calculator bedrock batch vs prompt caching amazon bedrock batch inference (50% off) and prompt caching (90% off cached input) are mutually exclusive. find which option yields the lowest monthly llm bill for your workload. aws bedrock llm finops aws-bedrock-batch-vs-prompt-caching-calculator">
+          <span class="badge">AWS BEDROCK LLM FINOPS</span>
+          <h2><a href="tools/aws-bedrock-batch-vs-prompt-caching-calculator/" style="text-decoration:none; color:inherit;">Bedrock Batch Inference (50% Off) vs Prompt Caching (90% Off) Calculator</a></h2>
+          <p>Amazon Bedrock Batch Inference (50% off) and Prompt Caching (90% off cached input) are mutually exclusive. Find which option yields the lowest monthly LLM bill for your workload.</p>
+          <a class="btn btn-primary" href="tools/aws-bedrock-batch-vs-prompt-caching-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="data" data-search="aws rds proxy vs pgbouncer (ec2/fargate) cost calculator rds proxy vs pgbouncer compare monthly database connection pooling costs between aws rds proxy (billed per underlying db vcpu, min 2 vcpus) and self-hosted pgbouncer on ec2 graviton or ecs fargate. aws database finops aws-rds-proxy-vs-pgbouncer-cost-calculator">
+          <span class="badge">AWS DATABASE FINOPS</span>
+          <h2><a href="tools/aws-rds-proxy-vs-pgbouncer-cost-calculator/" style="text-decoration:none; color:inherit;">AWS RDS Proxy vs PgBouncer (EC2/Fargate) Cost Calculator</a></h2>
+          <p>Compare monthly database connection pooling costs between AWS RDS Proxy (billed per underlying DB vCPU, min 2 vCPUs) and self-hosted PgBouncer on EC2 Graviton or ECS Fargate.</p>
+          <a class="btn btn-primary" href="tools/aws-rds-proxy-vs-pgbouncer-cost-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="ai" data-search="amazon bedrock guardrails cost calculator bedrock guardrails cost calculate monthly amazon bedrock guardrails spend per 1,000 text units (1,000 chars each) across content filters ($0.15), denied topics ($0.15), pii ($0.10), contextual grounding ($0.10) & automated reasoning ($0.17). aws bedrock ai safety finops aws-bedrock-guardrails-cost-calculator">
+          <span class="badge">AWS BEDROCK AI SAFETY FINOPS</span>
+          <h2><a href="tools/aws-bedrock-guardrails-cost-calculator/" style="text-decoration:none; color:inherit;">Amazon Bedrock Guardrails Cost Calculator</a></h2>
+          <p>Calculate monthly Amazon Bedrock Guardrails spend per 1,000 text units (1,000 chars each) across Content Filters ($0.15), Denied Topics ($0.15), PII ($0.10), Contextual Grounding ($0.10) & Automated Reasoning ($0.17).</p>
+          <a class="btn btn-primary" href="tools/aws-bedrock-guardrails-cost-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="ai" data-search="amazon managed prometheus (amp) vs cloudwatch custom metrics calculator amp prometheus vs cloudwatch calculate up to 95%+ observability savings moving high-cardinality kubernetes/opentelemetry metrics from cloudwatch ($0.30/metric) to amazon managed service for prometheus (amp per-sample billing). aws observability finops aws-amp-prometheus-vs-cloudwatch-metrics-calculator">
+          <span class="badge">AWS OBSERVABILITY FINOPS</span>
+          <h2><a href="tools/aws-amp-prometheus-vs-cloudwatch-metrics-calculator/" style="text-decoration:none; color:inherit;">Amazon Managed Prometheus (AMP) vs CloudWatch Custom Metrics Calculator</a></h2>
+          <p>Calculate up to 95%+ observability savings moving high-cardinality Kubernetes/OpenTelemetry metrics from CloudWatch ($0.30/metric) to Amazon Managed Service for Prometheus (AMP per-sample billing).</p>
+          <a class="btn btn-primary" href="tools/aws-amp-prometheus-vs-cloudwatch-metrics-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="data" data-search="dynamodb streams vs kinesis data streams cdc calculator dynamodb streams vs kinesis cdc compare monthly dynamodb change data capture (cdc) costs between native dynamodb streams ($0 with lambda triggers, 24h retention) and kinesis data streams (shards, cdc units & 365-day replay). aws streaming finops aws-dynamodb-streams-vs-kinesis-cdc-calculator">
+          <span class="badge">AWS STREAMING FINOPS</span>
+          <h2><a href="tools/aws-dynamodb-streams-vs-kinesis-cdc-calculator/" style="text-decoration:none; color:inherit;">DynamoDB Streams vs Kinesis Data Streams CDC Calculator</a></h2>
+          <p>Compare monthly DynamoDB Change Data Capture (CDC) costs between native DynamoDB Streams ($0 with Lambda triggers, 24h retention) and Kinesis Data Streams (shards, CDC units & 365-day replay).</p>
+          <a class="btn btn-primary" href="tools/aws-dynamodb-streams-vs-kinesis-cdc-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="network" data-search="aws global accelerator vs amazon cloudfront cost calculator global accelerator vs cloudfront compare monthly edge delivery costs between amazon cloudfront (l7 http caching, $0 base fee) and aws global accelerator (l4 tcp/udp anycast, $18/mo base + dt-premium). aws global networking aws-global-accelerator-vs-cloudfront-calculator">
+          <span class="badge">AWS GLOBAL NETWORKING</span>
+          <h2><a href="tools/aws-global-accelerator-vs-cloudfront-calculator/" style="text-decoration:none; color:inherit;">AWS Global Accelerator vs Amazon CloudFront Cost Calculator</a></h2>
+          <p>Compare monthly edge delivery costs between Amazon CloudFront (L7 HTTP caching, $0 base fee) and AWS Global Accelerator (L4 TCP/UDP Anycast, $18/mo base + DT-Premium).</p>
+          <a class="btn btn-primary" href="tools/aws-global-accelerator-vs-cloudfront-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="ai" data-search="step functions distributed map vs aws batch cost calculator step functions map vs aws batch compare large-scale parallel processing costs between aws step functions distributed map + lambda and aws batch on ec2 spot instances (zero orchestration fee, up to 80% spot savings). aws parallel compute finops aws-step-functions-distributed-map-vs-batch-calculator">
+          <span class="badge">AWS PARALLEL COMPUTE FINOPS</span>
+          <h2><a href="tools/aws-step-functions-distributed-map-vs-batch-calculator/" style="text-decoration:none; color:inherit;">Step Functions Distributed Map vs AWS Batch Cost Calculator</a></h2>
+          <p>Compare large-scale parallel processing costs between AWS Step Functions Distributed Map + Lambda and AWS Batch on EC2 Spot Instances (zero orchestration fee, up to 80% Spot savings).</p>
+          <a class="btn btn-primary" href="tools/aws-step-functions-distributed-map-vs-batch-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="compute" data-search="aws opensearch serverless vs managed ec2 cost calculator opensearch serverless vs ec2 compare aws opensearch serverless mandatory ocu floors (2–4 ocus @ $0.24/hr = $350–$700/mo even idle) against managed opensearch ec2 clusters starting at ~$28/mo. aws search & vector finops aws-opensearch-serverless-vs-managed-ec2-calculator">
+          <span class="badge">AWS SEARCH & VECTOR FINOPS</span>
+          <h2><a href="tools/aws-opensearch-serverless-vs-managed-ec2-calculator/" style="text-decoration:none; color:inherit;">AWS OpenSearch Serverless vs Managed EC2 Cost Calculator</a></h2>
+          <p>Compare AWS OpenSearch Serverless mandatory OCU floors (2–4 OCUs @ $0.24/hr = $350–$700/mo even idle) against Managed OpenSearch EC2 clusters starting at ~$28/mo.</p>
+          <a class="btn btn-primary" href="tools/aws-opensearch-serverless-vs-managed-ec2-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="network" data-search="aws network firewall + nat gateway waiver cost calculator network firewall + nat waiver calculate monthly aws network firewall spend ($0.395/hr per az + $0.065/gb) including the official automatic aws nat gateway hourly & per-gb fee waiver when service-chained. aws network security finops aws-network-firewall-vs-nat-gateway-calculator">
+          <span class="badge">AWS NETWORK SECURITY FINOPS</span>
+          <h2><a href="tools/aws-network-firewall-vs-nat-gateway-calculator/" style="text-decoration:none; color:inherit;">AWS Network Firewall + NAT Gateway Waiver Cost Calculator</a></h2>
+          <p>Calculate monthly AWS Network Firewall spend ($0.395/hr per AZ + $0.065/GB) including the official automatic AWS NAT Gateway hourly & per-GB fee waiver when service-chained.</p>
+          <a class="btn btn-primary" href="tools/aws-network-firewall-vs-nat-gateway-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="compute" data-search="aws lambda snapstart cost calculator (java vs python/.net) lambda snapstart python/.net calculate hidden aws lambda snapstart snapshot caching ($0.0000015046/gb-sec per active version) and restore ($0.0001398/gb) fees for python 3.12+ and .net 8+ vs java ($0). aws serverless bill-shock aws-lambda-snapstart-python-dotnet-cost-calculator">
+          <span class="badge">AWS SERVERLESS BILL-SHOCK</span>
+          <h2><a href="tools/aws-lambda-snapstart-python-dotnet-cost-calculator/" style="text-decoration:none; color:inherit;">AWS Lambda SnapStart Cost Calculator (Java vs Python/.NET)</a></h2>
+          <p>Calculate hidden AWS Lambda SnapStart snapshot caching ($0.0000015046/GB-sec per active version) and restore ($0.0001398/GB) fees for Python 3.12+ and .NET 8+ vs Java ($0).</p>
+          <a class="btn btn-primary" href="tools/aws-lambda-snapstart-python-dotnet-cost-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="ai" data-search="s3 intelligent-tiering 128 kb & 238 kb break-even calculator s3 intelligent-tiering 128kb calc calculate whether amazon s3 intelligent-tiering ($0.0025/1,000 objects monitoring fee) saves money or increases your bill based on average object size (128 kb exemption & 238 kb ia break-even). aws s3 storage finops aws-s3-intelligent-tiering-128kb-breakeven-calculator">
+          <span class="badge">AWS S3 STORAGE FINOPS</span>
+          <h2><a href="tools/aws-s3-intelligent-tiering-128kb-breakeven-calculator/" style="text-decoration:none; color:inherit;">S3 Intelligent-Tiering 128 KB & 238 KB Break-Even Calculator</a></h2>
+          <p>Calculate whether Amazon S3 Intelligent-Tiering ($0.0025/1,000 objects monitoring fee) saves money or increases your bill based on average object size (128 KB exemption & 238 KB IA break-even).</p>
+          <a class="btn btn-primary" href="tools/aws-s3-intelligent-tiering-128kb-breakeven-calculator/">Open Free Tool →</a>
+        </article>
+        <article class="card tool-card" data-cat="data" data-search="aws datasync vs aws transfer family sftp cost calculator datasync vs transfer family sftp compare monthly aws file transfer costs between aws datasync (pay-per-gb with $0 idle cost) and aws transfer family sftp ($0.30/hr always-on endpoint = ~$216/mo + $0.04/gb). aws data transfer finops aws-datasync-vs-transfer-family-sftp-calculator">
+          <span class="badge">AWS DATA TRANSFER FINOPS</span>
+          <h2><a href="tools/aws-datasync-vs-transfer-family-sftp-calculator/" style="text-decoration:none; color:inherit;">AWS DataSync vs AWS Transfer Family SFTP Cost Calculator</a></h2>
+          <p>Compare monthly AWS file transfer costs between AWS DataSync (pay-per-GB with $0 idle cost) and AWS Transfer Family SFTP ($0.30/hr always-on endpoint = ~$216/mo + $0.04/GB).</p>
+          <a class="btn btn-primary" href="tools/aws-datasync-vs-transfer-family-sftp-calculator/">Open Free Tool →</a>
+        </article></section>
+    <script>
+    let activeCat = 'all';
+    function setCat(cat) {
+      activeCat = cat;
+      document.querySelectorAll('.pill').forEach(b => b.classList.toggle('active', b.dataset.cat === cat));
+      filterTools();
+    }
+    function filterTools() {
+      const q = (document.getElementById('toolSearch').value || '').trim().toLowerCase();
+      const cards = document.querySelectorAll('.tool-card');
+      let shown = 0;
+      cards.forEach(c => {
+        const matchCat = activeCat === 'all' || c.dataset.cat === activeCat;
+        const matchQ = !q || c.dataset.search.includes(q);
+        const ok = matchCat && matchQ;
+        c.style.display = ok ? '' : 'none';
+        if (ok) shown++;
+      });
+      document.getElementById('toolCount').textContent = `Showing ${shown} of ${cards.length} free tools`;
+      const params = new URLSearchParams();
+      if (q) params.set('q', q);
+      if (activeCat !== 'all') params.set('cat', activeCat);
+      const qs = params.toString();
+      history.replaceState(null, '', qs ? '?' + qs : window.location.pathname);
+    }
+    window.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get('q')) document.getElementById('toolSearch').value = params.get('q');
+      if (params.get('cat')) setCat(params.get('cat'));
+      else if (params.get('q')) filterTools();
+    });
+    </script>
+    <section class="cta-box">
+      <div>
+        <strong>Need automated AWS FinOps, AI Agents, or AWS/Azure/GCP/CompTIA Certification Prep?</strong>
+        <div style="color:var(--muted); font-size:0.9rem; margin-top:0.2rem;">Explore our open-core CLI/MCP tools, 4,220-question 16-cert exam simulator, and self-hosted AI Agent kits.</div>
+      </div>
+      <div class="btn-row" style="margin-top:0;">
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=aws-cloud-tools&amp;utm_medium=home-cta" target="_blank" rel="noopener">Unlock 4,220 Qs Pro Vault ($19.99) →</a>
+        <a class="btn" href="https://gabrielnino.com/cloudcert-lab/?utm_source=aws-cloud-tools&amp;utm_medium=home-cta" target="_blank" rel="noopener">Try 240 Free Exam Qs</a>
+      </div>
+    </section>
+    <section class="growth-strip" aria-label="Free AWS FinOps Checklist and B2B Team Options">
+      <div class="lead-card">
+        <div>
+          <span class="badge">FREE FINOPS CHECKLIST · NEW TOOLS ALERTS</span>
+          <h2>Get Free AWS FinOps 40% Savings Checklist &amp; New Tools Alerts</h2>
+          <p>Receive our 2026–2027 AWS cost-reduction playbook (EBS gp3, Graviton, NAT Gateway, Bedrock Prompt Caching) plus instant alerts when we release new free browser tools. $0 forever, unsubscribe anytime.</p>
+        </div>
+        <form class="lead-form" action="https://gabbler407.gumroad.com/subscribe" method="get" target="_blank" rel="noopener" data-ga-subscribe="1">
+          <input type="hidden" name="utm_source" value="aws-cloud-tools" />
+          <input type="hidden" name="utm_medium" value="lead-magnet" />
+          <input type="hidden" name="utm_campaign" value="finops-40-checklist" />
+          <input class="input" type="email" name="email" placeholder="architect@company.com" aria-label="Your work or personal email" />
+          <button class="btn btn-emerald" type="submit">Get Free Checklist →</button>
+        </form>
+      </div>
+      <div class="b2b-card">
+        <div>
+          <span class="badge">B2B TEAM &amp; FINOPS AUDIT</span>
+          <h2>AWS FinOps Audit, AI Agents &amp; Team Kits (5–10+ Seats)</h2>
+          <p>Cut 30–40% AWS waste, deploy self-hosted B2B AI agents for your company, or license our FinOps &amp; CloudCert Vault Kits for your engineering team.</p>
+        </div>
+        <div class="btn-row" style="margin-top:0;">
+          <a class="btn btn-primary" href="https://turingagentes.com/?utm_source=aws-cloud-tools&amp;utm_medium=b2b-card&amp;utm_campaign=finops-audit" target="_blank" rel="noopener">TuringAgentes.com →</a>
+          <a class="btn" href="https://gabbler407.gumroad.com/?utm_source=aws-cloud-tools&amp;utm_medium=b2b-card&amp;utm_campaign=gumroad-kits" target="_blank" rel="noopener">Gumroad Kits</a>
+          <a class="btn" href="mailto:gabriel@turingagentes.com?subject=AWS%20FinOps%20Audit%20%2F%20Team%20License">Email B2B</a>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div>© 2026 TuringTec · 100% Client-Side Browser Tools (Zero Cloud Credentials Uploaded) · Updated 2026-12-13</div>
+      <div>
+        <a href="https://github.com/gabhack/aws-finops-guard" target="_blank" rel="noopener">AWS FinOps Guard</a> ·
+        <a href="https://gabrielnino.com/cloudcert-lab/" target="_blank" rel="noopener">CloudCert Lab (16 Certs · 4,220 Qs)</a> ·
+        <a href="https://www.amazon.com/dp/B0HTKF39YF" target="_blank" rel="noopener">MCP &amp; AI Agents Handbook ($2.99)</a> ·
+        <a href="https://turingagentes.com/" target="_blank" rel="noopener">TuringAgentes.com</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

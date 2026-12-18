@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-density="comfortable">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AWS Certified Developer Associate (DVA-C02) Free Practice Exam &amp; Serverless Guide | CloudCert Lab</title>
+  <meta name="description" content="Free AWS DVA-C02 practice questions with detailed explanations on AWS Lambda, DynamoDB, API Gateway, AWS SAM, Cognito, CI/CD CodePipeline &amp; X-Ray debugging." />
+  <link rel="canonical" href="https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c02/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="AWS Certified Developer Associate (DVA-C02) Free Practice Exam &amp; Serverless Guide" />
+  <meta property="og:description" content="Free AWS DVA-C02 practice questions with detailed explanations on AWS Lambda, DynamoDB, API Gateway, AWS SAM, Cognito, CI/CD CodePipeline &amp; X-Ray debugging." />
+  <meta property="og:url" content="https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c02/" />
+  <meta property="og:image" content="https://gabrielnino.com/cloudcert-lab/assets/og/aws-dva-c02.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AWS Certified Developer Associate (DVA-C02) Free Practice Exam &amp; Serverless Guide" />
+  <meta name="twitter:description" content="Free AWS DVA-C02 practice questions with detailed explanations on AWS Lambda, DynamoDB, API Gateway, AWS SAM, Cognito, CI/CD CodePipeline &amp; X-Ray debugging." />
+  <meta name="twitter:image" content="https://gabrielnino.com/cloudcert-lab/assets/og/aws-dva-c02.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <script src="https://gumroad.com/js/gumroad.js" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CloudCert Lab", "item": "https://gabrielnino.com/cloudcert-lab/"}, {"@type": "ListItem", "position": 2, "name": "AWS DVA-C02 Practice Exam", "item": "https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c02/"}]}, {"@type": "Course", "name": "AWS Certified Developer Associate (DVA-C02) Practice Exams", "description": "Free AWS DVA-C02 practice questions with detailed explanations on AWS Lambda, DynamoDB, API Gateway, AWS SAM, Cognito, CI/CD CodePipeline & X-Ray debugging.", "url": "https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c02/", "provider": {"@type": "Organization", "name": "CloudCert Lab", "sameAs": "https://gabrielnino.com/cloudcert-lab/"}, "offers": [{"@type": "Offer", "category": "Free", "price": "0", "priceCurrency": "USD", "url": "https://gabrielnino.com/cloudcert-lab/?exam=aws-dva-c02&mode=study"}, {"@type": "Offer", "category": "Paid", "price": "19.99", "priceCurrency": "USD", "url": "https://gabbler407.gumroad.com/l/cloudcert-lab-pro"}]}, {"@type": ["LearningResource", "Quiz"], "@id": "https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c02/#quiz", "name": "AWS DVA-C02 Free Practice Test & Diagnostic", "description": "Free AWS DVA-C02 practice questions with detailed explanations on AWS Lambda, DynamoDB, API Gateway, AWS SAM, Cognito, CI/CD CodePipeline & X-Ray debugging.", "url": "https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c02/", "learningResourceType": "Practice Test", "educationalLevel": "Professional Certification", "isAccessibleForFree": true, "educationalAlignment": {"@type": "AlignmentObject", "alignmentType": "educationalSubject", "targetName": "AWS DVA-C02 Official Exam Blueprint"}, "hasPart": [{"@type": "Question", "name": "At a mobile FinTech startup, the cloud development team is building a serverless document-upload feature where authenticated mobile app users upload 250 MB PDF statements directly to a private Amazon S3 bucket (bypassing API Gateway's 10 MB payload limit). Select and order the 4 architectural steps from login to direct S3 upload.", "acceptedAnswer": {"@type": "Answer", "text": "Option A: Order 1 -> 2 -> 3 -> 4: (1) Authenticate the mobile user against an Amazon Cognito User Pool and receive a signed JWT ID/Access token -> (2) Call an Amazon API Gateway REST endpoint (protected by a Cognito User Pool Authorizer) that invokes an AWS Lambda function -> (3) Have the Lambda function (whose Execution Role holds `s3:PutObject` permission) call the S3 SDK `generate_presigned_url('put_object')` with a 15-minute expiration and return the URL to the client -> (4) Have the mobile client perform an HTTP `PUT` of the 250 MB file directly to Amazon S3 using the Pre-Signed URL. — Because Amazon API Gateway enforces a hard 10 MB payload ceiling and 29-second timeout, large binary uploads always authenticate via Cognito (Step 1), request a short-lived S3 Pre-Signed URL from a Lambda function whose Execution Role has `s3:PutObject` permission (Steps 2-3), and upload directly from the client to S3 via HTTP PUT (Step 4). Architectural Deep Dive: AWS Lambda executes serverless functions up to 15 minutes with 128 MB to 10 GB memory, 512 MB to 10 GB /tmp ephemeral storage, Lambda Layers for shared libraries/dependencies across functions, Provisioned Concurrency (or Lambda SnapStart for Java/Python/.NET) to eliminate cold starts, and Reserved Concurrency to guarantee and cap maximum concurrent executions for a specific function. Why Distractors Fail: Option B (Order 4 -> 3 -> 2 -> 1: (1) Upload the 250 MB PDF directly through API Gate...) is incorrect because that service applies to a different workload pattern and confuses Reserved Concurrency (which throttles/caps concurrency and does NOT pre-warm execution environments) with Provisioned Concurrency (which pre-warms environments to eliminate cold-start latency). Option C (Order 1 -> 3 -> 4 -> 2: (1) Authenticate with Cognito -> (2) Embed static I...) is incorrect because that service applies to a different workload pattern and exceeds API Gateway's hard 29-second integration timeout or 10 MB payload ceiling instead of using S3 Pre-Signed URLs for large file uploads or asynchronous invocation patterns. Option D (Order 2 -> 1 -> 3 -> 4: (1) Call API Gateway unauthenticated -> (2) Make th...) is incorrect because that service applies to a different workload pattern and exceeds API Gateway's hard 29-second integration timeout or 10 MB payload ceiling instead of using S3 Pre-Signed URLs for large file uploads or asynchronous invocation patterns."}}, {"@type": "Question", "name": "At a SaaS B2B workflow automation company running event-driven workloads on AWS, a backend developer maintains a mission-critical application that uses Amazon Kinesis Data Streams to ingest and process large streams of data records in real time. Amazon EC2 instances consume and process the data from the shards of the Kinesis data stream by using Amazon Kinesis Client Library (KCL). The application handles the failure scenarios and does not require standby workers. The application reports that a specific shard is receiving more data than expected. To adapt to the changes in the rate of data flow, the `hot` shard is resharded. Assuming that the initial number of shards in the Kinesis data stream is 4, and after resharding the number of shards increased to 6, what is the maximum number of EC2 instances that can be deployed to process data from all the shards?", "acceptedAnswer": {"@type": "Answer", "text": "Option B: 6. — Correct Answer (B): Option B (6.). Amazon Kinesis Data Streams provides sub-second real-time stream ingestion with configurable retention (24 hours up to 365 days), replayability across multiple independent consumers, and optional Enhanced Fan-Out (2 MB/s dedicated throughput per consumer per shard via HTTP/2). Furthermore, Amazon AppFlow is a fully managed, no-code integration service that securely transfers data bidirectionally between SaaS applications (such as Salesforce, ServiceNow, Zendesk, Marketo, SAP, and Slack) and AWS services like Amazon S3 and Amazon Redshift - supporting event-driven triggers, scheduled incremental pulls, inline filtering, and AWS PrivateLink. Why Distractors Fail: Option A (12....) fails to satisfy the specific performance, security, or managed-service constraint stated in the prompt. Option C (4....) fails to satisfy the specific performance, security, or managed-service constraint stated in the prompt. Option D (1....) fails to satisfy the specific performance, security, or managed-service constraint stated in the prompt."}}, {"@type": "Question", "name": "[A healthcare patient-portal engineering team deploying containerized and serverless APIs on AWS has a developer who] A startup s photo-sharing site is deployed in a VPC. An ELB distributes web traffic across two subnets. ELB session stickiness is configured to use the AWS-generated session cookie, with a session TTL of 5 minutes. The webserver Auto Scaling Group is configured as: `min-size=4`, `max-size=4`, The startups preparing for a public launch, by running load-testing software installed on a single EC2 instance running in `us-west-2`. After 60 minutes of load-testing, the webserver logs show. Which recommendations can help ensure load-testing HTTP requests are evenly distributed across the four webservers? (Choose TWO)", "acceptedAnswer": {"@type": "Answer", "text": "Option B, C: Re-configure the load-testing software to re-resolve DNS for each web request. | Implement the workflow using a 3rd-party load-testing service which offers globally-distributed test clients. — Correct Answer (B, C): Option B (Re-configure the load-testing software to re-resolve DNS for each web request.); Option C (Implement the workflow using a 3rd-party load-testing service which offers globally-distributed test clients.). Amazon DynamoDB delivers single-digit millisecond NoSQL performance: 1 RCU supports one strongly consistent read per second (or two eventually consistent reads/sec) for items up to 4 KB, and 1 WCU supports one write/sec up to 1 KB; LSIs share the base table's partition key and must be created at table creation (supporting strong consistency), while GSIs can use any partition/sort key and be added anytime (eventual consistency only). Furthermore, AWS CodeBuild compiles source code, runs unit tests, and produces deployment artifacts according to `buildspec.yml` phases (`install` -> `pre_build` -> `build` -> `post_build`) while natively injecting sensitive parameters from SSM Parameter Store (`env.parameter-store`) or AWS Secrets Manager (`env.secrets-manager`) and caching dependencies in S3 or local Docker layer cache. Why Distractors Fail: Option A (Launch and run the load-tester EC2 instance from `us-east-1` instead....) fails to satisfy the specific performance, security, or managed-service constraint stated in the prompt. Option D (Configure ELB and Auto Scaling to distribute across `us-west-2a` and `us-we...) fails to satisfy the specific performance, security, or managed-service constraint stated in the prompt. Option E (Configure ELB session stickiness to use the app-specific session cookie....) fails to satisfy the specific performance, security, or managed-service constraint stated in the prompt."}}, {"@type": "Question", "name": "At a real-time logistics tracking provider operating high-throughput REST and GraphQL APIs on AWS, a cloud developer is currently building a stock trading application that requires sub-millisecond latency in processing trading requests. Amazon DynamoDB is used to store all the trading data that is used to process each request. After load testing the application, the development team found that due to data retrieval times, the latency requirement is not satisfied. Because of sudden high spikes in the number of requests, DynamoDB read capacity has to be significantly over-provisioned to avoid throttling. What steps should be taken to meet latency requirements and reduce the cost of running the application?", "acceptedAnswer": {"@type": "Answer", "text": "Option D: Use DynamoDB Accelerator to cache trading data. — Correct Answer (D): Option D (Use DynamoDB Accelerator to cache trading data.). Amazon Kinesis Data Streams provides sub-second real-time stream ingestion with configurable retention (24 hours up to 365 days), replayability across multiple independent consumers, and optional Enhanced Fan-Out (2 MB/s dedicated throughput per consumer per shard via HTTP/2). Furthermore, Amazon DynamoDB delivers single-digit millisecond NoSQL performance: 1 RCU supports one strongly consistent read per second (or two eventually consistent reads/sec) for items up to 4 KB, and 1 WCU supports one write/sec up to 1 KB; LSIs share the base table's partition key and must be created at table creation (supporting strong consistency), while GSIs can use any partition/sort key and be added anytime (eventual consistency only). Why Distractors Fail: Option A (Add Global Secondary Indexes for trading data....) is incorrect because that service applies to a different workload pattern and attempts to run strongly consistent reads against a Global Secondary Index (GSI) or tries to add a Local Secondary Index (LSI) to an existing table after creation. Option B (Store trading data in Amazon S3 and use Transfer Acceleration....) is incorrect because that service applies to a different workload pattern and routes multi-gigabyte file uploads through a Lambda function or EC2 web tier instead of generating an S3 Pre-Signed URL for direct client-to-S3 upload, or forgets that S3 Pre-Signed URLs inherit the exact IAM permissions and session expiration of the principal that generated them. Option C (Add retries with exponential back-off for DynamoDB queries....) is incorrect because that service applies to a different workload pattern and attempts to run strongly consistent reads against a Global Secondary Index (GSI) or tries to add a Local Secondary Index (LSI) to an existing table after creation."}}, {"@type": "Question", "name": "A digital banking engineering squad enforcing strict zero-trust security and CI/CD governance on AWS has a developer who manages an environment that has 25,000 employees and is growing. The enterprise is creating an application that will be accessible to its employees only. A developer is using Amazon S3 to store images and Amazon RDS to store application data. The enterprise requires that all employee information remain in the legacy Security Assertion Markup Language (SAML) employee directory only and is not interested in mirroring any employee information on AWS. How can the cloud engineer provide authorized access for the employees who will be using this application so each employee can access their own application data only?", "acceptedAnswer": {"@type": "Answer", "text": "Option C: Implement the workflow using a Amazon Cognito identity pool, federate with the SAML provider, and use an IAM condition key with a value for the `cognito-identity.amazonaws.com:sub` variable to grant access to the employees. — Correct Answer (C): Option C (Implement the workflow using a Amazon Cognito identity pool, federate with the SAML provider, and use an IAM condition key with a value for the `cognito-identity.amazonaws.com:sub` variable to grant access to the employees.). Amazon Cognito separates authentication from AWS resource authorization: Cognito User Pools are managed user directories that handle sign-up, sign-in, MFA, SAML/OIDC social federation, and issue JWT tokens (ID/Access/Refresh) for API Gateway/ALB; Cognito Identity Pools (Federated Identities) exchange a valid login token for temporary, scoped AWS IAM credentials via AWS STS so mobile/web clients can access S3 or DynamoDB directly. Furthermore, AWS SAM (Serverless Application Model) extends CloudFormation (`Transform: AWS::Serverless-2016-10-31`) to define serverless apps concisely (`AWS::Serverless::Function`, `SimpleTable`, `Api`), supports local testing (`sam local invoke`, `sam local start-api`), uses the `Globals` section to avoid repeating shared properties (Runtime, Timeout, Tracing), and integrates natively with AWS CodeDeploy (`AutoPublishAlias` + `DeploymentPreference` like `Canary10Percent10Minutes` or `Linear10PercentEvery1Minute` with `PreTraffic` and `PostTraffic` Lambda hooks). Why Distractors Fail: Option A (Use Amazon VPC and keep all resources inside the VPC, and use a VPC link fo...) is incorrect because that service applies to a different workload pattern and hardcodes plaintext credentials inside `buildspec.yml` or forgets to configure CodeBuild VPC subnet/NAT settings when build tests must reach private RDS databases. Option B (Use Amazon Cognito user pools, federate with the SAML provider, and use use...) is incorrect because that service applies to a different workload pattern and exceeds API Gateway's hard 29-second integration timeout or 10 MB payload ceiling instead of using S3 Pre-Signed URLs for large file uploads or asynchronous invocation patterns. Option D (Establish and deploy a unique IAM role for each employee and have each empl...) fails to satisfy the specific performance, security, or managed-service constraint stated in the prompt."}}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many free DVA-C02 practice questions can I take right now?", "acceptedAnswer": {"@type": "Answer", "text": "You can read 5 full sample scenarios on this page and launch our interactive 15-question DVA-C02 Free Diagnostic in the simulator with zero login required. The Pro Vault unlocks all 4 full-length 65-question timed mocks (260 scenarios for DVA-C02, plus 3,960 more across 15 other cloud certifications — 4,220 total)."}}, {"@type": "Question", "name": "What developer traps cause candidates to fail AWS DVA-C02?", "acceptedAnswer": {"@type": "Answer", "text": "Most missed points come from DynamoDB partition key/GSI throttling, Lambda execution roles vs. resource policies, API Gateway authorizer caching, SAM/CodeDeploy canary rollouts, and distributed tracing with AWS X-Ray."}}, {"@type": "Question", "name": "What is the official time limit and passing score for AWS DVA-C02?", "acceptedAnswer": {"@type": "Answer", "text": "Our full-length timed mock exams mirror the official pacing of 130 minutes per 65-question exam and a 72% passing benchmark, complete with domain-level accuracy breakdowns."}}, {"@type": "Question", "name": "Is the CloudCert Lab Pro Vault a recurring monthly subscription?", "acceptedAnswer": {"@type": "Answer", "text": "No. CloudCert Lab Pro is a single one-time payment of $19.99 USD via Gumroad. It includes instant browser Pro activation across all 16 certifications (4,220 scenarios) plus a downloadable offline HTML bundle, Master Exam Hacks Cheat Sheets PDF, and lifetime 2026–2027 blueprint updates."}}]}, {"@type": "EducationalOccupationalCredential", "name": "AWS Certified Developer - Associate (DVA-C02)", "credentialCategory": "Professional Certification", "educationalLevel": "Associate", "identifier": "DVA-C02", "recognizedBy": {"@type": "Organization", "name": "Amazon Web Services", "url": "https://aws.amazon.com/certification/"}, "url": "https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c02/"}]}</script>
+  <script>
+    (function () {
+      var t = localStorage.getItem("cloudcert_theme");
+      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8NYSKT483"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Y8NYSKT483');
+    document.addEventListener('click', function(e){
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if(!a) return;
+      var h = a.getAttribute('href') || '';
+      if(h.includes('gumroad.com')) gtag('event', 'click_gumroad_checkout', {link_url: h});
+      else if(h.includes('amazon.com')) gtag('event', 'click_kdp_book', {link_url: h});
+      else if(h.includes('udemy.com')) gtag('event', 'click_udemy_course', {link_url: h});
+    });
+  </script>
+</head>
+<body class="has-sticky-cro">
+  <div class="accent-bar" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-group" href="../../" style="text-decoration:none; color:inherit;">
+        <div class="brand-mark">CC</div>
+        <div>
+          <div class="brand-title">CloudCert Lab</div>
+          <div class="brand-sub">AWS · DVA-C02 (2026–2027)</div>
+        </div>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../../?exam=aws-dva-c02&amp;mode=study">Start Free 15 Qs</a>
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=aws-dva-c02" rel="noopener">Unlock 4,220 Qs ($19.99)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="exam-breadcrumb" aria-label="Breadcrumb">
+      <a href="../../">All 16 Cloud, AI &amp; Security Certs</a>
+      <span>/</span>
+      <a href="../">Exam Guides</a>
+      <span>/</span>
+      <span>AWS DVA-C02 Practice Exam</span>
+    </nav>
+
+    <section class="kdp-cross-sell" style="margin-top:0; margin-bottom:1rem; background:var(--brand-soft); border-color:var(--brand);" role="note">
+      <div>
+        <span class="badge badge-warning">EXAM TRANSITION ALERT · DVA-C02 RETIRED NOV 30, 2026</span>
+        <div style="font-weight:700; margin-top:0.3rem;">AWS DVA-C03 Is Officially LIVE as of December 1, 2026 — Switch to the Updated Blueprint</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);">Testing on or after Dec 1, 2026? Practice our new <strong>AWS DVA-C03</strong> scenarios (Amazon Q Developer, Bedrock Guardrails &amp; Testing) or unlock both DVA-C02 + DVA-C03 inside the Pro Vault.</div>
+      </div>
+      <a class="btn btn-primary" href="../aws-dva-c03/">Go to New DVA-C03 Guide →</a>
+    </section>
+
+    <section class="card hero">
+      <div>
+        <span class="badge badge-brand">AWS · DVA-C02 · UPDATED 2026–2027</span>
+        <h1>AWS Certified Developer Associate (DVA-C02) Free Practice Exam &amp; Serverless Guide</h1>
+        <p>AWS Certified Developer – Associate (DVA-C02) focuses on building, securing, deploying, and troubleshooting cloud-native applications using Lambda, DynamoDB, API Gateway, Step Functions, Cognito, KMS, SAM, and CloudWatch/X-Ray.</p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:0.55rem; min-width:235px;">
+        <a class="btn btn-primary" href="../../?exam=aws-dva-c02&amp;mode=study">Launch Free 15-Q Simulator →</a>
+        <a class="btn" href="../../?exam=aws-dva-c02&amp;mode=exam">Take Free Timed Diagnostic</a>
+        <a class="btn" href="../../?tool=calculator&amp;cert=aws-dva-c02">Pass Readiness Calculator</a>
+        <a class="btn btn-ghost" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=aws-dva-c02" rel="noopener">Unlock All 260 Qs + 10 Certs ($19.99)</a>
+      </div>
+    </section>
+
+    <section class="stats-grid" aria-label="Exam specifications">
+      <div class="stat-card">
+        <div class="stat-label">Exam Pacing</div>
+        <div class="stat-value">130 min</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Passing Benchmark</div>
+        <div class="stat-value">72%</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Full Pro Question Bank</div>
+        <div class="stat-value">260 Qs (4 Mocks)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Free Interactive Test</div>
+        <div class="stat-value">15 Qs ($0)</div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:1.25rem;">
+      <h2 style="margin:0 0 0.35rem; font-size:1.15rem;">Official AWS DVA-C02 Blueprint Domains &amp; Weights (Retired Nov 30, 2026)</h2>
+      <p style="margin:0 0 0.65rem; font-size:var(--fs-sm); line-height:1.55;">
+        <strong>Quick Answer:</strong> AWS retired <strong>DVA-C02</strong> (32% / 26% / 24% / 18%) on November 30, 2026 and replaced it with <a href="../aws-dva-c03/"><strong>DVA-C03</strong></a> (30% / 26% / 22% / 22%) on December 1, 2026. You can still drill core Lambda, DynamoDB, API Gateway, and SAM fundamentals here or switch directly to our <a href="../aws-dva-c02-vs-dva-c03/">DVA-C02 vs DVA-C03 Migration Guide →</a>
+      </p>
+      <p style="margin:0 0 0.75rem; color:var(--muted); font-size:var(--fs-sm);">4 Full-Length 65-Question Mock Tests (260 Scenarios) · Lambda, DynamoDB, API Gateway, SAM &amp; X-Ray</p>
+      <table class="domain-table">
+        <thead><tr><th>Domain</th><th>Scored Exam Objective Area</th><th>DVA-C02 Weight</th></tr></thead>
+        <tbody><tr><td><strong>Domain 1</strong></td><td>Development with AWS Services (Lambda, API Gateway, DynamoDB, SDKs)</td><td><strong>32%</strong></td></tr><tr><td><strong>Domain 2</strong></td><td>Security (IAM, KMS, Cognito, Secrets Manager, least privilege)</td><td><strong>26%</strong></td></tr><tr><td><strong>Domain 3</strong></td><td>Deployment (SAM, CodeBuild, CodeDeploy, CodePipeline, CloudFormation)</td><td><strong>24%</strong></td></tr><tr><td><strong>Domain 4</strong></td><td>Troubleshooting and Optimization (CloudWatch Logs Insights, X-Ray, caching)</td><td><strong>18%</strong></td></tr></tbody>
+      </table>
+    </section>
+
+    <section style="margin-top:1.5rem;">
+      <h2 style="margin:0 0 0.35rem; font-size:1.2rem;">5 Free DVA-C02 Scenario-Based Sample Questions (With Explanations &amp; Exam Hacks)</h2>
+      <p style="margin:0 0 0.75rem; color:var(--muted); font-size:var(--fs-sm);">
+        Test yourself on real production-grade scenarios below, or <a href="../../?exam=aws-dva-c02&amp;mode=study">launch the interactive 15-question simulator</a> for live timing and domain analytics.
+      </p>
+      <article class="seo-sample-q">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.55rem;">
+            <span class="badge badge-info">Sample Q1 · Domain 1: Development with AWS Services</span>
+            <span class="badge badge-neutral">SINGLE-SELECT</span>
+          </div>
+          <p style="margin:0 0 0.5rem; font-weight:600;">At a mobile FinTech startup, the cloud development team is building a serverless document-upload feature where authenticated mobile app users upload 250 MB PDF statements directly to a private Amazon S3 bucket (bypassing API Gateway&#x27;s 10 MB payload limit). Select and order the 4 architectural steps from login to direct S3 upload.</p>
+          <ol type="A"><li><strong>A.</strong> Order 1 -&gt; 2 -&gt; 3 -&gt; 4: (1) Authenticate the mobile user against an Amazon Cognito User Pool and receive a signed JWT ID/Access token -&gt; (2) Call an Amazon API Gateway REST endpoint (protected by a Cognito User Pool Authorizer) that invokes an AWS Lambda function -&gt; (3) Have the Lambda function (whose Execution Role holds `s3:PutObject` permission) call the S3 SDK `generate_presigned_url(&#x27;put_object&#x27;)` with a 15-minute expiration and return the URL to the client -&gt; (4) Have the mobile client perform an HTTP `PUT` of the 250 MB file directly to Amazon S3 using the Pre-Signed URL.</li><li><strong>B.</strong> Order 4 -&gt; 3 -&gt; 2 -&gt; 1: (1) Upload the 250 MB PDF directly through API Gateway -&gt; (2) Invoke Lambda -&gt; (3) Generate a Pre-Signed URL after upload -&gt; (4) Authenticate with Cognito last.</li><li><strong>C.</strong> Order 1 -&gt; 3 -&gt; 4 -&gt; 2: (1) Authenticate with Cognito -&gt; (2) Embed static IAM root access keys inside the mobile app binary -&gt; (3) Upload to S3 -&gt; (4) Call API Gateway.</li><li><strong>D.</strong> Order 2 -&gt; 1 -&gt; 3 -&gt; 4: (1) Call API Gateway unauthenticated -&gt; (2) Make the S3 bucket completely public -&gt; (3) Generate a Pre-Signed URL with no IAM permissions -&gt; (4) Upload via SQS.</li></ol>
+          <details>
+            <summary>Reveal Verified Answer (A), Technical Explanation &amp; Exam Hack</summary>
+            <div style="margin-top:0.65rem; font-size:var(--fs-sm);">
+              <p style="margin:0 0 0.5rem;"><strong style="color:var(--success);">Correct Answer: Option A</strong></p>
+              <p style="margin:0;">Because Amazon API Gateway enforces a hard 10 MB payload ceiling and 29-second timeout, large binary uploads always authenticate via Cognito (Step 1), request a short-lived S3 Pre-Signed URL from a Lambda function whose Execution Role has `s3:PutObject` permission (Steps 2-3), and upload directly from the client to S3 via HTTP PUT (Step 4). Architectural Deep Dive: AWS Lambda executes serverless functions up to 15 minutes with 128 MB to 10 GB memory, 512 MB to 10 GB /tmp ephemeral storage, Lambda Layers for shared libraries/dependencies across functions, Provisioned Concurrency (or Lambda SnapStart for Java/Python/.NET) to eliminate cold starts, and Reserved Concurrency to guarantee and cap maximum concurrent executions for a specific function. Why Distractors Fail: Option B (Order 4 -&gt; 3 -&gt; 2 -&gt; 1: (1) Upload the 250 MB PDF directly through API Gate...) is incorrect because that service applies to a different workload pattern and confuses Reserved Concurrency (which throttles/caps concurrency and does NOT pre-warm execution environments) with Provisioned Concurrency (which pre-warms environments to eliminate cold-start latency). Option C (Order 1 -&gt; 3 -&gt; 4 -&gt; 2: (1) Authenticate with Cognito -&gt; (2) Embed static I...) is incorrect because that service applies to a different workload pattern and exceeds API Gateway&#x27;s hard 29-second integration timeout or 10 MB payload ceiling instead of using S3 Pre-Signed URLs for large file uploads or asynchronous invocation patterns. Option D (Order 2 -&gt; 1 -&gt; 3 -&gt; 4: (1) Call API Gateway unauthenticated -&gt; (2) Make th...) is incorrect because that service applies to a different workload pattern and exceeds API Gateway&#x27;s hard 29-second integration timeout or 10 MB payload ceiling instead of using S3 Pre-Signed URLs for large file uploads or asynchronous invocation patterns.</p>
+              <div class="usecase-callout"><strong>Production Use Case:</strong> Latency-sensitive checkout APIs configure an Application Auto Scaling schedule on Lambda Provisioned Concurrency (pointed at a published function Version or Alias, never $LATEST) ahead of flash sales.</div>
+              <div class="hack-callout"><strong>Exam Hack:</strong> Eliminate Lambda cold starts = Provisioned Concurrency (or SnapStart for Java) on a Version/Alias. Cap a function so it doesn&#x27;t overwhelm a downstream RDS DB = Reserved Concurrency. Share common SDKs/certs across functions = Lambda Layers.</div>
+            </div>
+          </details>
+        </article><article class="seo-sample-q">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.55rem;">
+            <span class="badge badge-info">Sample Q2 · Domain 1: Development with AWS Services</span>
+            <span class="badge badge-neutral">SINGLE-SELECT</span>
+          </div>
+          <p style="margin:0 0 0.5rem; font-weight:600;">At a SaaS B2B workflow automation company running event-driven workloads on AWS, a backend developer maintains a mission-critical application that uses Amazon Kinesis Data Streams to ingest and process large streams of data records in real time. Amazon EC2 instances consume and process the data from the shards of the Kinesis data stream by using Amazon Kinesis Client Library (KCL). The application handles the failure scenarios and does not require standby workers. The application reports that a specific shard is receiving more data than expected. To adapt to the changes in the rate of data flow, the `hot` shard is resharded. Assuming that the initial number of shards in the Kinesis data stream is 4, and after resharding the number of shards increased to 6, what is the maximum number of EC2 instances that can be deployed to process data from all the shards?</p>
+          <ol type="A"><li><strong>A.</strong> 12.</li><li><strong>B.</strong> 6.</li><li><strong>C.</strong> 4.</li><li><strong>D.</strong> 1.</li></ol>
+          <details>
+            <summary>Reveal Verified Answer (B), Technical Explanation &amp; Exam Hack</summary>
+            <div style="margin-top:0.65rem; font-size:var(--fs-sm);">
+              <p style="margin:0 0 0.5rem;"><strong style="color:var(--success);">Correct Answer: Option B</strong></p>
+              <p style="margin:0;">Correct Answer (B): Option B (6.). Amazon Kinesis Data Streams provides sub-second real-time stream ingestion with configurable retention (24 hours up to 365 days), replayability across multiple independent consumers, and optional Enhanced Fan-Out (2 MB/s dedicated throughput per consumer per shard via HTTP/2). Furthermore, Amazon AppFlow is a fully managed, no-code integration service that securely transfers data bidirectionally between SaaS applications (such as Salesforce, ServiceNow, Zendesk, Marketo, SAP, and Slack) and AWS services like Amazon S3 and Amazon Redshift - supporting event-driven triggers, scheduled incremental pulls, inline filtering, and AWS PrivateLink. Why Distractors Fail: Option A (12....) fails to satisfy the specific performance, security, or managed-service constraint stated in the prompt. Option C (4....) fails to satisfy the specific performance, security, or managed-service constraint stated in the prompt. Option D (1....) fails to satisfy the specific performance, security, or managed-service constraint stated in the prompt.</p>
+              <div class="usecase-callout"><strong>Production Use Case:</strong> High-velocity clickstream and payment fraud pipelines ingest events into Kinesis Data Streams in On-Demand mode (or Provisioned shards with 1 MB/s write and 2 MB/s read per shard) so Apache Flink, AWS Lambda, and Firehose can all read the exact same stream concurrently.</div>
+              <div class="hack-callout"><strong>Exam Hack:</strong> Multiple consumers needing real-time replay + ordering per PartitionKey = Amazon Kinesis Data Streams. Use Enhanced Fan-Out when multiple consumers need dedicated 2 MB/s read bandwidth without throttling.</div>
+            </div>
+          </details>
+        </article><article class="seo-sample-q">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.55rem;">
+            <span class="badge badge-info">Sample Q3 · Domain 2: Security</span>
+            <span class="badge badge-warning">MULTI-SELECT</span>
+          </div>
+          <p style="margin:0 0 0.5rem; font-weight:600;">[A healthcare patient-portal engineering team deploying containerized and serverless APIs on AWS has a developer who] A startup s photo-sharing site is deployed in a VPC. An ELB distributes web traffic across two subnets. ELB session stickiness is configured to use the AWS-generated session cookie, with a session TTL of 5 minutes. The webserver Auto Scaling Group is configured as: `min-size=4`, `max-size=4`, The startups preparing for a public launch, by running load-testing software installed on a single EC2 instance running in `us-west-2`. After 60 minutes of load-testing, the webserver logs show. Which recommendations can help ensure load-testing HTTP requests are evenly distributed across the four webservers? (Choose TWO)</p>
+          <ol type="A"><li><strong>A.</strong> Launch and run the load-tester EC2 instance from `us-east-1` instead.</li><li><strong>B.</strong> Re-configure the load-testing software to re-resolve DNS for each web request.</li><li><strong>C.</strong> Implement the workflow using a 3rd-party load-testing service which offers globally-distributed test clients.</li><li><strong>D.</strong> Configure ELB and Auto Scaling to distribute across `us-west-2a` and `us-west-2c`.</li><li><strong>E.</strong> Configure ELB session stickiness to use the app-specific session cookie.</li></ol>
+          <details>
+            <summary>Reveal Verified Answer (B, C), Technical Explanation &amp; Exam Hack</summary>
+            <div style="margin-top:0.65rem; font-size:var(--fs-sm);">
+              <p style="margin:0 0 0.5rem;"><strong style="color:var(--success);">Correct Answer: Option B, C</strong></p>
+              <p style="margin:0;">Correct Answer (B, C): Option B (Re-configure the load-testing software to re-resolve DNS for each web request.); Option C (Implement the workflow using a 3rd-party load-testing service which offers globally-distributed test clients.). Amazon DynamoDB delivers single-digit millisecond NoSQL performance: 1 RCU supports one strongly consistent read per second (or two eventually consistent reads/sec) for items up to 4 KB, and 1 WCU supports one write/sec up to 1 KB; LSIs share the base table&#x27;s partition key and must be created at table creation (supporting strong consistency), while GSIs can use any partition/sort key and be added anytime (eventual consistency only). Furthermore, AWS CodeBuild compiles source code, runs unit tests, and produces deployment artifacts according to `buildspec.yml` phases (`install` -&gt; `pre_build` -&gt; `build` -&gt; `post_build`) while natively injecting sensitive parameters from SSM Parameter Store (`env.parameter-store`) or AWS Secrets Manager (`env.secrets-manager`) and caching dependencies in S3 or local Docker layer cache. Why Distractors Fail: Option A (Launch and run the load-tester EC2 instance from `us-east-1` instead....) fails to satisfy the specific performance, security, or managed-service constraint stated in the prompt. Option D (Configure ELB and Auto Scaling to distribute across `us-west-2a` and `us-we...) fails to satisfy the specific performance, security, or managed-service constraint stated in the prompt. Option E (Configure ELB session stickiness to use the app-specific session cookie....) fails to satisfy the specific performance, security, or managed-service constraint stated in the prompt.</p>
+              <div class="usecase-callout"><strong>Production Use Case:</strong> To prevent concurrent overwrites on an inventory item in DynamoDB, developers enable Optimistic Locking using a version number attribute (@DynamoDBVersionAttribute or ConditionExpression on version); to cache hot reads in microseconds without rewriting SDK queries, they deploy DynamoDB Accelerator (DAX).</div>
+              <div class="hack-callout"><strong>Exam Hack:</strong> DynamoDB Golden Math: 1 RCU = 4 KB Strong (or 2x4 KB Eventual); 1 WCU = 1 KB. Add new Partition Key query pattern on existing table = GSI (Eventual reads only). Microsecond read cache for hot keys = DAX.</div>
+            </div>
+          </details>
+        </article><article class="seo-sample-q">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.55rem;">
+            <span class="badge badge-info">Sample Q4 · Domain 2: Security</span>
+            <span class="badge badge-neutral">SINGLE-SELECT</span>
+          </div>
+          <p style="margin:0 0 0.5rem; font-weight:600;">At a real-time logistics tracking provider operating high-throughput REST and GraphQL APIs on AWS, a cloud developer is currently building a stock trading application that requires sub-millisecond latency in processing trading requests. Amazon DynamoDB is used to store all the trading data that is used to process each request. After load testing the application, the development team found that due to data retrieval times, the latency requirement is not satisfied. Because of sudden high spikes in the number of requests, DynamoDB read capacity has to be significantly over-provisioned to avoid throttling. What steps should be taken to meet latency requirements and reduce the cost of running the application?</p>
+          <ol type="A"><li><strong>A.</strong> Add Global Secondary Indexes for trading data.</li><li><strong>B.</strong> Store trading data in Amazon S3 and use Transfer Acceleration.</li><li><strong>C.</strong> Add retries with exponential back-off for DynamoDB queries.</li><li><strong>D.</strong> Use DynamoDB Accelerator to cache trading data.</li></ol>
+          <details>
+            <summary>Reveal Verified Answer (D), Technical Explanation &amp; Exam Hack</summary>
+            <div style="margin-top:0.65rem; font-size:var(--fs-sm);">
+              <p style="margin:0 0 0.5rem;"><strong style="color:var(--success);">Correct Answer: Option D</strong></p>
+              <p style="margin:0;">Correct Answer (D): Option D (Use DynamoDB Accelerator to cache trading data.). Amazon Kinesis Data Streams provides sub-second real-time stream ingestion with configurable retention (24 hours up to 365 days), replayability across multiple independent consumers, and optional Enhanced Fan-Out (2 MB/s dedicated throughput per consumer per shard via HTTP/2). Furthermore, Amazon DynamoDB delivers single-digit millisecond NoSQL performance: 1 RCU supports one strongly consistent read per second (or two eventually consistent reads/sec) for items up to 4 KB, and 1 WCU supports one write/sec up to 1 KB; LSIs share the base table&#x27;s partition key and must be created at table creation (supporting strong consistency), while GSIs can use any partition/sort key and be added anytime (eventual consistency only). Why Distractors Fail: Option A (Add Global Secondary Indexes for trading data....) is incorrect because that service applies to a different workload pattern and attempts to run strongly consistent reads against a Global Secondary Index (GSI) or tries to add a Local Secondary Index (LSI) to an existing table after creation. Option B (Store trading data in Amazon S3 and use Transfer Acceleration....) is incorrect because that service applies to a different workload pattern and routes multi-gigabyte file uploads through a Lambda function or EC2 web tier instead of generating an S3 Pre-Signed URL for direct client-to-S3 upload, or forgets that S3 Pre-Signed URLs inherit the exact IAM permissions and session expiration of the principal that generated them. Option C (Add retries with exponential back-off for DynamoDB queries....) is incorrect because that service applies to a different workload pattern and attempts to run strongly consistent reads against a Global Secondary Index (GSI) or tries to add a Local Secondary Index (LSI) to an existing table after creation.</p>
+              <div class="usecase-callout"><strong>Production Use Case:</strong> High-velocity clickstream and payment fraud pipelines ingest events into Kinesis Data Streams in On-Demand mode (or Provisioned shards with 1 MB/s write and 2 MB/s read per shard) so Apache Flink, AWS Lambda, and Firehose can all read the exact same stream concurrently.</div>
+              <div class="hack-callout"><strong>Exam Hack:</strong> Multiple consumers needing real-time replay + ordering per PartitionKey = Amazon Kinesis Data Streams. Use Enhanced Fan-Out when multiple consumers need dedicated 2 MB/s read bandwidth without throttling.</div>
+            </div>
+          </details>
+        </article><article class="seo-sample-q">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.55rem;">
+            <span class="badge badge-info">Sample Q5 · Domain 2: Security</span>
+            <span class="badge badge-neutral">SINGLE-SELECT</span>
+          </div>
+          <p style="margin:0 0 0.5rem; font-weight:600;">A digital banking engineering squad enforcing strict zero-trust security and CI/CD governance on AWS has a developer who manages an environment that has 25,000 employees and is growing. The enterprise is creating an application that will be accessible to its employees only. A developer is using Amazon S3 to store images and Amazon RDS to store application data. The enterprise requires that all employee information remain in the legacy Security Assertion Markup Language (SAML) employee directory only and is not interested in mirroring any employee information on AWS. How can the cloud engineer provide authorized access for the employees who will be using this application so each employee can access their own application data only?</p>
+          <ol type="A"><li><strong>A.</strong> Use Amazon VPC and keep all resources inside the VPC, and use a VPC link for the S3 bucket with the bucket policy.</li><li><strong>B.</strong> Use Amazon Cognito user pools, federate with the SAML provider, and use user pool groups with an IAM policy.</li><li><strong>C.</strong> Implement the workflow using a Amazon Cognito identity pool, federate with the SAML provider, and use an IAM condition key with a value for the `cognito-identity.amazonaws.com:sub` variable to grant access to the employees.</li><li><strong>D.</strong> Establish and deploy a unique IAM role for each employee and have each employee assume the role to access the application so they can access their personal data only.</li></ol>
+          <details>
+            <summary>Reveal Verified Answer (C), Technical Explanation &amp; Exam Hack</summary>
+            <div style="margin-top:0.65rem; font-size:var(--fs-sm);">
+              <p style="margin:0 0 0.5rem;"><strong style="color:var(--success);">Correct Answer: Option C</strong></p>
+              <p style="margin:0;">Correct Answer (C): Option C (Implement the workflow using a Amazon Cognito identity pool, federate with the SAML provider, and use an IAM condition key with a value for the `cognito-identity.amazonaws.com:sub` variable to grant access to the employees.). Amazon Cognito separates authentication from AWS resource authorization: Cognito User Pools are managed user directories that handle sign-up, sign-in, MFA, SAML/OIDC social federation, and issue JWT tokens (ID/Access/Refresh) for API Gateway/ALB; Cognito Identity Pools (Federated Identities) exchange a valid login token for temporary, scoped AWS IAM credentials via AWS STS so mobile/web clients can access S3 or DynamoDB directly. Furthermore, AWS SAM (Serverless Application Model) extends CloudFormation (`Transform: AWS::Serverless-2016-10-31`) to define serverless apps concisely (`AWS::Serverless::Function`, `SimpleTable`, `Api`), supports local testing (`sam local invoke`, `sam local start-api`), uses the `Globals` section to avoid repeating shared properties (Runtime, Timeout, Tracing), and integrates natively with AWS CodeDeploy (`AutoPublishAlias` + `DeploymentPreference` like `Canary10Percent10Minutes` or `Linear10PercentEvery1Minute` with `PreTraffic` and `PostTraffic` Lambda hooks). Why Distractors Fail: Option A (Use Amazon VPC and keep all resources inside the VPC, and use a VPC link fo...) is incorrect because that service applies to a different workload pattern and hardcodes plaintext credentials inside `buildspec.yml` or forgets to configure CodeBuild VPC subnet/NAT settings when build tests must reach private RDS databases. Option B (Use Amazon Cognito user pools, federate with the SAML provider, and use use...) is incorrect because that service applies to a different workload pattern and exceeds API Gateway&#x27;s hard 29-second integration timeout or 10 MB payload ceiling instead of using S3 Pre-Signed URLs for large file uploads or asynchronous invocation patterns. Option D (Establish and deploy a unique IAM role for each employee and have each empl...) fails to satisfy the specific performance, security, or managed-service constraint stated in the prompt.</p>
+              <div class="usecase-callout"><strong>Production Use Case:</strong> A mobile photo app authenticates users via a Cognito User Pool (or Google/Apple login) and then exchanges that token at a Cognito Identity Pool to obtain temporary STS credentials restricted by an IAM policy using ${cognito-identity.amazonaws.com:sub} to the user&#x27;s own S3 prefix.</div>
+              <div class="hack-callout"><strong>Exam Hack:</strong> Need JWT tokens for API Gateway/ALB login? -&gt; Cognito User Pool. Need temporary AWS IAM credentials for mobile/browser clients to access S3/DynamoDB directly? -&gt; Cognito Identity Pool.</div>
+            </div>
+          </details>
+        </article>
+    </section>
+
+    <section class="card" style="margin-top:1.5rem;">
+      <span class="badge badge-info">2026–2027 CHEAT SHEET PREVIEW (5 OF 275 EXAM HACKS)</span>
+      <h2 style="margin:0.45rem 0 0.35rem; font-size:1.15rem;">Top DVA-C02 Exam Traps &amp; Rapid-Fire Memory Hacks</h2>
+      <p style="margin:0 0 0.65rem; color:var(--muted); font-size:var(--fs-sm);">
+        Preview 5 high-yield DVA-C02 elimination rules from our 12-page <strong>Master Exam Hacks Cheat Sheets PDF (275 Hacks · 16 Certs)</strong> (included free inside the Pro Vault).
+      </p>
+      <div class="hack-callout" style="margin-top:0.6rem;">
+          <strong>Hack #1 (Domain 3: Deployment):</strong> SAM CLI sequence: `sam build` -&gt; `sam local invoke` (local Docker test) -&gt; `sam package` / `sam deploy --guided`. Safe Lambda traffic shifting = SAM `AutoPublishAlias` + `DeploymentPreference` (CodeDeploy Canary/Linear).
+        </div><div class="hack-callout" style="margin-top:0.6rem;">
+          <strong>Hack #2 (Domain 2: Security):</strong> Eliminate Lambda cold starts = Provisioned Concurrency (or SnapStart for Java) on a Version/Alias. Cap a function so it doesn&#x27;t overwhelm a downstream RDS DB = Reserved Concurrency. Share common SDKs/certs across functions = Lambda Layers.
+        </div><div class="hack-callout" style="margin-top:0.6rem;">
+          <strong>Hack #3 (Domain 1: Development with AWS Services):</strong> Eliminate Lambda cold starts = Provisioned Concurrency (or SnapStart for Java) on a Version/Alias. Cap a function so it doesn&#x27;t overwhelm a downstream RDS DB = Reserved Concurrency. Share common SDKs/certs across functions = Lambda Layers.
+        </div><div class="hack-callout" style="margin-top:0.6rem;">
+          <strong>Hack #4 (Domain 4: Troubleshooting and Optimization):</strong> Existing Apache Airflow Python DAGs / cross-cloud portability = Amazon MWAA. Serverless AWS-native orchestration / Distributed Map over S3 = AWS Step Functions.
+        </div><div class="hack-callout" style="margin-top:0.6rem;">
+          <strong>Hack #5 (Domain 2: Security):</strong> API Gateway Shortcuts: 504 error = Backend exceeded 29s timeout; 429 error = Throttling limit exceeded; Upload &gt;10 MB file = Return an S3 Pre-Signed URL; Authenticate with 3rd-party OAuth/JWT bearer token = Lambda Authorizer.
+        </div>
+    </section>
+
+    <section class="cro-paywall">
+      <span class="badge badge-brand">ALL 16 CERTIFICATIONS · $799+ VALUE → $19.99 (SAVE 97%)</span>
+      <h3>Ready to Master All 260 DVA-C02 Scenarios (4 Full-Length Timed Mocks)?</h3>
+      <p style="margin:0; color:var(--muted); font-size:var(--fs-sm);">
+        Instead of paying <strong>$49.99 per course ($799+ total)</strong> or $29/month subscriptions, get instant browser activation for all 4 timed 65-question DVA-C02 exams <strong>plus all 15 other AWS, Microsoft Azure (AI-103 &amp; AI-901), and Google Cloud GenAI Leader banks (4,220 scenarios · 64 mocks total)</strong>, the downloadable offline HTML pack, and the Master Exam Hacks Cheat Sheets PDF for a single one-time payment of <strong>$19.99 USD</strong>.
+      </p>
+      <div style="display:flex; gap:0.65rem; flex-wrap:wrap; margin-top:0.9rem;">
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=aws-dva-c02" rel="noopener">Unlock Pro Vault on Gumroad ($19.99 One-Time) →</a>
+        <a class="btn" href="../../?exam=aws-dva-c02&amp;mode=study">Try 15 Questions Free First</a>
+        <a class="btn btn-ghost" href="https://www.udemy.com/course/aws-certified-developer-associate-dva-c02-practice-exams-dx/?couponCode=DVAC02DEC26&amp;referralCode=5842552C40A062AE0228" target="_blank" rel="noopener">Official Udemy Course ($12.99 Launch Deal · 74% Off) →</a>
+      </div>
+      <div class="cro-trust-row">
+        <span>✓ One-Time Payment ($0/month)</span>
+        <span>✓ Instant AES-256 Pro Key + Offline ZIP + Cheat Sheets PDF</span>
+        <span>✓ Lifetime 2026–2027 Updates</span>
+      </div>
+    </section>
+
+    <section class="kdp-cross-sell">
+      <div>
+        <span class="badge badge-info">AWS Associate Series · Free on Kindle Unlimited</span>
+        <div style="font-weight:700; margin-top:0.3rem;">Companion Book on Amazon: AWS Certification Practice Exams Series (2026–2027 Editions · Gabriel N.)</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);">Study offline on Kindle, tablet, or paperback alongside the interactive CloudCert Lab simulator.</div>
+      </div>
+      <a class="btn" href="https://www.amazon.com/dp/B0HTK8KRM5" target="_blank" rel="noopener">View on Amazon →</a>
+    </section>
+
+    <section style="margin-top:1.75rem;">
+      <h2 style="margin:0 0 0.5rem; font-size:1.15rem;">Frequently Asked Questions — AWS DVA-C02</h2>
+      <div class="faq-item">
+          <h3>How many free DVA-C02 practice questions can I take right now?</h3>
+          <p>You can read 5 full sample scenarios on this page and launch our interactive 15-question DVA-C02 Free Diagnostic in the simulator with zero login required. The Pro Vault unlocks all 4 full-length 65-question timed mocks (260 scenarios for DVA-C02, plus 3,960 more across 15 other cloud certifications — 4,220 total).</p>
+        </div><div class="faq-item">
+          <h3>What developer traps cause candidates to fail AWS DVA-C02?</h3>
+          <p>Most missed points come from DynamoDB partition key/GSI throttling, Lambda execution roles vs. resource policies, API Gateway authorizer caching, SAM/CodeDeploy canary rollouts, and distributed tracing with AWS X-Ray.</p>
+        </div><div class="faq-item">
+          <h3>What is the official time limit and passing score for AWS DVA-C02?</h3>
+          <p>Our full-length timed mock exams mirror the official pacing of 130 minutes per 65-question exam and a 72% passing benchmark, complete with domain-level accuracy breakdowns.</p>
+        </div><div class="faq-item">
+          <h3>Is the CloudCert Lab Pro Vault a recurring monthly subscription?</h3>
+          <p>No. CloudCert Lab Pro is a single one-time payment of $19.99 USD via Gumroad. It includes instant browser Pro activation across all 16 certifications (4,220 scenarios) plus a downloadable offline HTML bundle, Master Exam Hacks Cheat Sheets PDF, and lifetime 2026–2027 blueprint updates.</p>
+        </div>
+    </section>
+
+    <footer class="seo-footer">
+      <div class="seo-footer-grid">
+        <div>
+          <h4>Explore Other Free 2026–2027 Practice Exams</h4>
+          <ul><li><a href="../azure-ai-901/">Microsoft Azure AI-901 Practice Exam (260 Qs)</a></li><li><a href="../gcp-genai-leader/">Google Cloud GenAI Leader Practice Exam (260 Qs)</a></li><li><a href="../aws-aif-c01/">AWS AIF-C01 Practice Exam (260 Qs)</a></li><li><a href="../aws-mla-c01/">AWS MLA-C01 Practice Exam (260 Qs)</a></li><li><a href="../aws-dea-c01/">AWS DEA-C01 Practice Exam (260 Qs)</a></li><li><a href="../aws-saa-c03/">AWS SAA-C03 Practice Exam (260 Qs)</a></li><li><a href="../aws-clf-c02/">AWS CLF-C02 Practice Exam (260 Qs)</a></li><li><a href="../aws-dva-c03/">AWS DVA-C03 Practice Exam (260 Qs)</a></li><li><a href="../azure-ai-103/">Microsoft Azure AI-103 Practice Exam (260 Qs)</a></li><li><a href="../aws-aip-c01/">AWS GenAI Developer Pro (AIP-C01) Practice Exam (260 Qs)</a></li></ul>
+        </div>
+        <div>
+          <h4>2026–2027 Exam Comparisons &amp; Quick Links</h4>
+          <ul>
+            <li><a href="../aws-dva-c02-vs-dva-c03/">AWS DVA-C02 vs DVA-C03 (New Dec 2026)</a></li><li><a href="../ai-certifications-comparison-2026/">Azure AI-901 vs AWS AIF-C01 vs GCP GenAI Leader</a></li><li><a href="../aws-aip-c01-guide/">AWS GenAI Developer Pro (AIP-C01)</a></li><li><a href="../aws-associate-certifications-comparison-2026/">AWS Associate Certs: SAA-C03 vs DVA-C03 vs DEA-C01 vs MLA-C01</a></li><li><a href="../azure-ai-900-vs-ai-901/">Azure AI-900 vs AI-901 (2026 Migration)</a></li><li><a href="../aws-clf-c02-vs-aif-c01-vs-saa-c03/">AWS CLF-C02 vs AIF-C01 vs SAA-C03</a></li><li><a href="../free-cloud-ai-exam-cheat-sheet-2026/">Free 48-Hack Multi-Cloud Exam Cheat Sheet (2026–2027)</a></li><li><a href="../cloud-ai-exam-glossary-2026/">Cloud &amp; AI Certification Exam Traps Glossary (2026–2027)</a></li>
+            <li><a href="../../">CloudCert Lab Home (Interactive Simulator)</a></li>
+            <li><a href="../../?unlock=1">Activate Pro License Key</a></li>
+            <li><a href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=aws-dva-c02" rel="noopener">Pro Vault — All 4,220 Questions ($19.99)</a></li>
+            <li><a href="https://www.amazon.com/author/gabrieln" target="_blank" rel="noopener">Amazon Author Page — Gabriel N.</a></li>
+          </ul>
+        </div>
+      </div>
+      <div>Updated 2026-12-01 · CloudCert Lab Independent Practice Exam Simulator.</div>
+    </footer>
+  </main>
+  <aside class="sticky-cro-bar" aria-label="Quick exam actions">
+    <div class="sticky-cro-inner">
+      <div style="font-size:var(--fs-sm);">
+        <strong>AWS DVA-C02:</strong> 15 Free Qs online · 260 Pro Qs + 15 more certs for <strong>$19.99 once</strong>
+      </div>
+      <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+        <a class="btn" href="../../?exam=aws-dva-c02&amp;mode=study">Start Free 15 Qs</a>
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=aws-dva-c02" rel="noopener">Unlock 4,220 Qs ($19.99) →</a>
+      </div>
+    </div>
+  </aside>
+</body>
+</html>

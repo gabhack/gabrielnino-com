@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-density="comfortable">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HashiCorp Terraform Associate (003) vs (004) (2026–2027): Terraform v1.12, Ephemeral Values &amp; HCP Projects | CloudCert Lab</title>
+  <meta name="description" content="Compare HashiCorp Terraform Associate 003 (retired Jan 7, 2026) vs 004 (active): Terraform v1.12, explicit depends_on lifecycle rules, custom validation blocks, ephemeral/write-only args &amp; HCP Terraform." />
+  <link rel="canonical" href="https://gabrielnino.com/cloudcert-lab/exams/hashicorp-terraform-003-vs-004/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="HashiCorp Terraform Associate 003 vs 004 (2026–2027): What Changed?" />
+  <meta property="og:description" content="Complete blueprint migration guide from retired Terraform 003 to active Terraform Associate 004 (v1.12, ephemeral values, custom validation, HCP Terraform projects)." />
+  <meta property="og:url" content="https://gabrielnino.com/cloudcert-lab/exams/hashicorp-terraform-003-vs-004/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <script src="https://gumroad.com/js/gumroad.js" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CloudCert Lab", "item": "https://gabrielnino.com/cloudcert-lab/"}, {"@type": "ListItem", "position": 2, "name": "Exam Guides", "item": "https://gabrielnino.com/cloudcert-lab/exams/"}, {"@type": "ListItem", "position": 3, "name": "HashiCorp Terraform Associate 003 vs 004", "item": "https://gabrielnino.com/cloudcert-lab/exams/hashicorp-terraform-003-vs-004/"}]}, {"@type": "Article", "headline": "HashiCorp Terraform Associate (003) vs (004) (2026–2027): Terraform v1.12, Ephemeral Values & HCP Projects", "description": "Side-by-side comparison of retired Terraform Associate 003 and active Terraform Associate 004.", "dateModified": "2026-12-15", "author": {"@type": "Organization", "name": "CloudCert Lab"}, "mainEntityOfPage": "https://gabrielnino.com/cloudcert-lab/exams/hashicorp-terraform-003-vs-004/"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When did HashiCorp Terraform Associate 003 retire?", "acceptedAnswer": {"@type": "Answer", "text": "HashiCorp Terraform Associate (003) retired on January 7, 2026. Terraform Associate (004) aligned with Terraform v1.12 is now the active default exam."}}, {"@type": "Question", "name": "What are the biggest new topics in Terraform Associate 004?", "acceptedAnswer": {"@type": "Answer", "text": "While ~70% overlaps with 003, Terraform Associate 004 adds explicit testing of lifecycle meta-arguments (create_before_destroy, prevent_destroy, ignore_changes), custom variable validation blocks, ephemeral values and write-only arguments, and expanded HCP Terraform Projects & Workspaces governance."}}]}]}</script>
+  <script>
+    (function () {
+      var t = localStorage.getItem("cloudcert_theme");
+      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8NYSKT483"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Y8NYSKT483');
+    document.addEventListener('click', function(e){
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if(!a) return;
+      var h = a.getAttribute('href') || '';
+      if(h.includes('gumroad.com')) gtag('event', 'click_gumroad_checkout', {link_url: h});
+      else if(h.includes('amazon.com')) gtag('event', 'click_kdp_book', {link_url: h});
+    });
+  </script>
+</head>
+<body class="has-sticky-cro">
+  <div class="accent-bar" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-group" href="../../" style="text-decoration:none; color:inherit;">
+        <div class="brand-mark">CC</div>
+        <div>
+          <div class="brand-title">CloudCert Lab</div>
+          <div class="brand-sub">IaC &amp; DevOps · Terraform 003 vs 004</div>
+        </div>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="https://gabrielnino.com/aws-cloud-tools/tools/terraform-aws-finops-linter/" target="_blank" rel="noopener">Free Terraform FinOps Linter</a>
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=terraform-003-vs-004">Unlock 4,220 Qs ($19.99)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="exam-breadcrumb" aria-label="Breadcrumb">
+      <a href="../../">All 16 Cloud, AI &amp; Security Certs</a>
+      <span>/</span>
+      <a href="../">Exam Guides</a>
+      <span>/</span>
+      <span>HashiCorp Terraform Associate 003 vs 004 (2026–2027)</span>
+    </nav>
+
+    <section class="card hero">
+      <div>
+        <span class="badge badge-brand">HASHICORP TERRAFORM v1.12 · 004 ACTIVE EXAM</span>
+        <h1>HashiCorp Terraform Associate (003) vs (004): Ephemeral Values, Lifecycle &amp; HCP Updates</h1>
+        <p><strong>BLUF:</strong> <strong>Terraform Associate (003)</strong> retired on <strong>January 7, 2026</strong>, replaced by <strong>Terraform Associate (004)</strong> targeting <strong>Terraform v1.12</strong> (60 minutes, 2-year validity, ~70% overlap). New 004 objectives explicitly test <strong>ephemeral values &amp; write-only arguments</strong>, custom <code>validation {}</code> blocks, lifecycle rules (<code>create_before_destroy</code> / <code>prevent_destroy</code>), and <strong>HCP Terraform Projects</strong>.</p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:0.55rem; min-width:235px;">
+        <a class="btn btn-primary" href="https://gabrielnino.com/aws-cloud-tools/tools/terraform-aws-finops-linter/" target="_blank" rel="noopener">Try Free Terraform FinOps Linter →</a>
+        <a class="btn" href="https://github.com/gabhack/aws-ai-saas-terraform-starter" target="_blank" rel="noopener">AWS AI SaaS Terraform Starter (MIT)</a>
+        <a class="btn btn-ghost" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=terraform-003-vs-004">Pro Vault — 4,220 Qs ($19.99)</a>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:1.25rem; overflow-x:auto;">
+      <h2 style="margin:0 0 0.55rem; font-size:1.15rem;">Side-by-Side Comparison: Terraform Associate 003 vs 004</h2>
+      <table class="domain-table">
+        <thead>
+          <tr>
+            <th>Exam Area</th>
+            <th>Terraform Associate (003 — Retired)</th>
+            <th>Terraform Associate (004 — Active)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Target Version</strong></td><td>Terraform v1.3 – v1.5</td><td><strong>Terraform v1.12</strong></td></tr>
+          <tr><td><strong>State &amp; Secrets Security</strong></td><td>Standard <code>sensitive = true</code> variables</td><td><strong>Ephemeral values &amp; write-only arguments</strong> (never persisted in state)</td></tr>
+          <tr><td><strong>Dependencies &amp; Lifecycle</strong></td><td>Implicit/explicit overview</td><td>Explicit testing of <code>depends_on</code>, <code>create_before_destroy</code>, <code>prevent_destroy</code>, <code>ignore_changes</code></td></tr>
+          <tr><td><strong>Input Validation</strong></td><td>Basic variable types</td><td>Custom <code>validation { condition ... }</code> blocks</td></tr>
+          <tr><td><strong>Collaboration</strong></td><td>Terraform Cloud basics</td><td><strong>HCP Terraform Projects, Workspaces &amp; Team Governance</strong></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="cro-paywall">
+      <span class="badge badge-brand">ALL 16 CLOUD, AI &amp; SECURITY CERTS · 4,220 SCENARIOS · $19.99 ONE-TIME</span>
+      <h3>Pair Terraform IaC With AWS, Azure, GCP &amp; CompTIA Certifications</h3>
+      <p style="margin:0; color:var(--muted); font-size:var(--fs-sm);">
+        Unlock 64 timed mock exams across <strong>16 certifications (4,220 scenarios)</strong> + Offline HTML Simulator ZIP + Master Cheat Sheets PDF for a single <strong>$19.99 USD</strong> payment.
+      </p>
+      <div style="display:flex; gap:0.65rem; flex-wrap:wrap; margin-top:0.9rem;">
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=terraform-003-vs-004">Unlock Pro Vault ($19.99 One-Time) →</a>
+        <a class="btn" href="https://gabrielnino.com/aws-cloud-tools/" target="_blank" rel="noopener">Explore 60 Free AWS &amp; Terraform Tools →</a>
+      </div>
+    </section>
+    <section class="kdp-cross-sell">
+      <div>
+        <span class="badge badge-info">Kindle Unlimited $0.00 · Companion Amazon Book</span>
+        <div style="font-weight:700; margin-top:0.3rem;">AWS Architecture & Cloud Infrastructure Practice Tests (SAA-C03)</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);">Pair Terraform IaC mastery with AWS multi-VPC & IAM architecture drills — FREE on Kindle Unlimited ($0.00).</div>
+      </div>
+      <a class="btn" href="https://www.amazon.com/dp/B0HRVB8PZ3" target="_blank" rel="noopener">View Book on Amazon (KU $0) →</a>
+    </section>
+
+    <footer class="seo-footer">
+      <div class="seo-footer-grid">
+        <div>
+          <h4>DevOps &amp; Cloud Guides</h4>
+          <ul>
+            <li><a href="../kubernetes-cka-vs-aws-saa-c03/">Kubernetes CKA vs AWS SAA-C03</a></li>
+            <li><a href="../aws-sap-c03-vs-dop-c02/">AWS SAP-C03 vs DOP-C02 Pro</a></li>
+            <li><a href="../aws-50-percent-voucher-snowball-calculator/">AWS 50% Voucher Snowball Calculator</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Free AWS &amp; Terraform FinOps Tools (57 Live)</h4>
+          <ul>
+            <li><a href="https://gabrielnino.com/aws-cloud-tools/tools/terraform-aws-finops-linter/" target="_blank" rel="noopener">Terraform AWS FinOps &amp; Security Linter</a></li>
+            <li><a href="https://gabrielnino.com/aws-cloud-tools/tools/aws-rds-proxy-vs-pgbouncer-ecs-calculator/" target="_blank" rel="noopener">AWS RDS Proxy vs PgBouncer ECS Calculator</a></li>
+            <li><a href="https://gabrielnino.com/aws-cloud-tools/tools/aws-bedrock-guardrails-cost-calculator/" target="_blank" rel="noopener">Amazon Bedrock Guardrails Cost Calculator</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="seo-footer-bottom">
+        <span>© 2026 CloudCert Lab by TuringTec · Updated 2026-12-15</span>
+        <span><a href="../../">Simulator Home</a> · <a href="../">All Exam Guides</a></span>
+      </div>
+    </footer>
+  </main>
+
+  <div class="sticky-cro-bar" role="region" aria-label="Pro Vault offer">
+    <div class="sticky-cro-inner">
+      <span><strong>Leveling up in Cloud &amp; DevOps?</strong> Unlock 4,220 Pro scenarios (16 certs + Master PDF) for $19.99 one-time.</span>
+      <a class="btn btn-primary btn-sm" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=sticky_bar&amp;utm_campaign=pro_vault_2026&amp;utm_content=terraform-003-vs-004">Unlock Pro Vault ($19.99) →</a>
+    </div>
+  </div>
+</body>
+</html>

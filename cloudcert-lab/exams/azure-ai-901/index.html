@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-density="comfortable">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Microsoft Azure AI Fundamentals (AI-901) Free Practice Exam &amp; 2026 Blueprint Guide | CloudCert Lab</title>
+  <meta name="description" content="Practice free 2026 Microsoft Azure AI-901 exam questions covering Microsoft Foundry, Foundry SDK &amp; Responses API, Agentic AI, Content Understanding &amp; Responsible AI." />
+  <link rel="canonical" href="https://gabrielnino.com/cloudcert-lab/exams/azure-ai-901/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Microsoft Azure AI Fundamentals (AI-901) Free Practice Exam &amp; 2026 Blueprint Guide" />
+  <meta property="og:description" content="Practice free 2026 Microsoft Azure AI-901 exam questions covering Microsoft Foundry, Foundry SDK &amp; Responses API, Agentic AI, Content Understanding &amp; Responsible AI." />
+  <meta property="og:url" content="https://gabrielnino.com/cloudcert-lab/exams/azure-ai-901/" />
+  <meta property="og:image" content="https://gabrielnino.com/cloudcert-lab/assets/og/azure-ai-901.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Microsoft Azure AI Fundamentals (AI-901) Free Practice Exam &amp; 2026 Blueprint Guide" />
+  <meta name="twitter:description" content="Practice free 2026 Microsoft Azure AI-901 exam questions covering Microsoft Foundry, Foundry SDK &amp; Responses API, Agentic AI, Content Understanding &amp; Responsible AI." />
+  <meta name="twitter:image" content="https://gabrielnino.com/cloudcert-lab/assets/og/azure-ai-901.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <script src="https://gumroad.com/js/gumroad.js" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CloudCert Lab", "item": "https://gabrielnino.com/cloudcert-lab/"}, {"@type": "ListItem", "position": 2, "name": "Microsoft Azure AI-901 Practice Exam", "item": "https://gabrielnino.com/cloudcert-lab/exams/azure-ai-901/"}]}, {"@type": "Course", "name": "Microsoft Azure AI Fundamentals (AI-901) Practice Exams 2026", "description": "Free Microsoft Azure AI-901 practice questions (2026 successor to AI-900) covering Microsoft Foundry, AI Agents, RAG, Responsible AI & real exam explanations.", "url": "https://gabrielnino.com/cloudcert-lab/exams/azure-ai-901/", "provider": {"@type": "Organization", "name": "CloudCert Lab", "sameAs": "https://gabrielnino.com/cloudcert-lab/"}, "offers": [{"@type": "Offer", "category": "Free", "price": "0", "priceCurrency": "USD", "url": "https://gabrielnino.com/cloudcert-lab/?exam=azure-ai-901&mode=study"}, {"@type": "Offer", "category": "Paid", "price": "19.99", "priceCurrency": "USD", "url": "https://gabbler407.gumroad.com/l/cloudcert-lab-pro"}]}, {"@type": ["LearningResource", "Quiz"], "@id": "https://gabrielnino.com/cloudcert-lab/exams/azure-ai-901/#quiz", "name": "Microsoft Azure AI-901 Free Practice Test & Diagnostic", "description": "Free Microsoft Azure AI-901 practice questions (2026 successor to AI-900) covering Microsoft Foundry, AI Agents, RAG, Responsible AI & real exam explanations.", "url": "https://gabrielnino.com/cloudcert-lab/exams/azure-ai-901/", "learningResourceType": "Practice Test", "educationalLevel": "Professional Certification", "isAccessibleForFree": true, "educationalAlignment": {"@type": "AlignmentObject", "alignmentType": "educationalSubject", "targetName": "Microsoft Azure AI-901 Official Exam Blueprint"}, "hasPart": [{"@type": "Question", "name": "A global logistics carrier wants an AI system that receives a delayed-shipment alert, autonomously queries carrier weather feeds, recalculates delivery SLAs, calls an ERP API to rebook freight capacity, and emails affected customers without human intervention at each intermediate step. Which AI workload paradigm best describes this capability?", "acceptedAnswer": {"@type": "Answer", "text": "Option B: Agentic AI orchestrating reasoning, memory, and multi-step tool execution. — Option B is correct because Agentic AI systems combine a foundation model's reasoning with persistent state/memory and autonomous tool calling (APIs, search, code execution) to plan and complete multi-step goals dynamically. Option A fails because traditional RPA follows brittle, deterministic UI scripts and cannot reason over unstructured weather alerts or adapt plans when exceptions occur. Option C fails because supervised regression only outputs a numeric prediction rather than invoking external APIs or composing communications. Option D fails because single-turn extractive QA merely returns a text span from a document with no planning or action execution."}}, {"@type": "Question", "name": "An enterprise cloud platform team is onboarding three separate business units (Retail, Wealth Management, and Claims) into Microsoft Foundry. All three teams must share a centralized Private Link network topology, enterprise Azure Key Vault, and approved model connections, while keeping each team's prompt flows, evaluation runs, uploaded datasets, and developer RBAC strictly isolated. How should the team structure Microsoft Foundry?", "acceptedAnswer": {"@type": "Answer", "text": "Option C: Create one Foundry Hub for shared security, networking, and connections, and three separate Foundry Projects under that Hub. — Option C is correct because a Microsoft Foundry Hub is the top-level governance container that centralizes shared networking (VNet/Private Endpoints), compute, security settings, and external connections, while child Foundry Projects provide isolated workspaces for team-level assets, evaluations, files, and RBAC assignments. Option A fails because Hubs contain Projects, never the reverse. Option B fails because a single Project does not isolate prompt flows, datasets, or developer RBAC between business units. Option D fails because standalone AI Services accounts lack Foundry's unified project governance, evaluation, and agent workspace."}}, {"@type": "Question", "name": "During pre-release auditing of a retail bank's automated mortgage pre-qualification model, data scientists discover that applicants with identical credit scores and debt-to-income ratios receive 18% lower approval rates when their residential postal code historically correlates with lower-income neighborhoods. Which Microsoft Responsible AI principle is most directly violated?", "acceptedAnswer": {"@type": "Answer", "text": "Option A: Fairness. — Option A is correct because Microsoft's Fairness principle requires AI systems to treat similarly situated people equitably and avoid allocative harm or proxy discrimination (such as postal codes acting as socioeconomic proxies in lending). Option B fails because Inclusiveness focuses on empowering diverse populations and accessibility (e.g., disabilities, languages, accents) rather than disparate lending outcomes for identical profiles. Option C fails because Transparency concerns disclosing how the system works and its limitations, not the underlying discriminatory disparity itself. Option D fails because Privacy and Security addresses protecting personal data confidentiality and defending against unauthorized access."}}, {"@type": "Question", "name": "An aviation engineering firm using the Microsoft Foundry Model Catalog needs to deploy a single foundation model endpoint that inspects uploaded photographs of turbine blade cracks alongside maintenance PDFs and generates detailed inspection notes. Which model from the Foundry Model Catalog is the best fit for native vision-plus-text multimodal analysis?", "acceptedAnswer": {"@type": "Answer", "text": "Option D: GPT-4o. — Option D is correct because GPT-4o is a native multimodal foundation model in the Microsoft Foundry Model Catalog capable of reasoning jointly over images (such as turbine blade photos) and text instructions to generate structured inspection reports. Option A fails because text-embedding-3-large only converts text into numerical vectors for semantic search and cannot analyze images or generate text. Option B fails because Cohere Rerank reorders search results by relevance rather than processing images or writing prose. Option C fails because Whisper is an automatic speech-to-text audio transcription model."}}, {"@type": "Question", "name": "A commercial real-estate energy company has five years of historical hourly building data including outdoor temperature, occupancy count, HVAC setpoint, and the exact kilowatt-hours (kWh) consumed. The team wants a model that predicts tomorrow's exact continuous kWh demand for each building. Which machine learning technique should they use?", "acceptedAnswer": {"@type": "Answer", "text": "Option C: Supervised regression. — Option C is correct because predicting a continuous numerical value (exact kWh demand) from historical labeled features (temperature, occupancy, HVAC setpoint) is the textbook definition of supervised regression. Option A fails because binary classification predicts one of two discrete categories (such as outage vs. normal), not a continuous quantity. Option B fails because K-Means clustering is an unsupervised method used to group unlabeled observations rather than predict a known target number. Option D fails because Named Entity Recognition extracts entities from unstructured text."}}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many free AI-901 practice questions can I take right now?", "acceptedAnswer": {"@type": "Answer", "text": "You can read 5 full sample scenarios on this page and launch our interactive 15-question AI-901 Free Diagnostic in the simulator with zero login required. The Pro Vault unlocks all 4 full-length 65-question timed mocks (260 scenarios for AI-901, plus 3,960 more across 15 other cloud certifications — 4,220 total)."}}, {"@type": "Question", "name": "How is Microsoft Azure AI-901 different from the older AI-900 exam?", "acceptedAnswer": {"@type": "Answer", "text": "AI-901 shifts heavily from standalone legacy Cognitive Services toward unified Microsoft Foundry Hubs and Projects, multi-step AI Agents, serverless partner models (GPT-4o, Llama, Phi), Managed Identities, and Responsible AI governance."}}, {"@type": "Question", "name": "What is the official time limit and passing score for Microsoft Azure AI-901?", "acceptedAnswer": {"@type": "Answer", "text": "Our full-length timed mock exams mirror the official pacing of 90 minutes per 65-question exam and a 70% passing benchmark, complete with domain-level accuracy breakdowns."}}, {"@type": "Question", "name": "Is the CloudCert Lab Pro Vault a recurring monthly subscription?", "acceptedAnswer": {"@type": "Answer", "text": "No. CloudCert Lab Pro is a single one-time payment of $19.99 USD via Gumroad. It includes instant browser Pro activation across all 16 certifications (4,220 scenarios) plus a downloadable offline HTML bundle, Master Exam Hacks Cheat Sheets PDF, and lifetime 2026–2027 blueprint updates."}}]}, {"@type": "EducationalOccupationalCredential", "name": "Microsoft Certified: Azure AI Fundamentals (AI-901)", "credentialCategory": "Professional Certification", "educationalLevel": "Foundational", "identifier": "AI-901", "recognizedBy": {"@type": "Organization", "name": "Microsoft", "url": "https://learn.microsoft.com/en-us/credentials/"}, "url": "https://gabrielnino.com/cloudcert-lab/exams/azure-ai-901/"}]}</script>
+  <script>
+    (function () {
+      var t = localStorage.getItem("cloudcert_theme");
+      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8NYSKT483"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Y8NYSKT483');
+    document.addEventListener('click', function(e){
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if(!a) return;
+      var h = a.getAttribute('href') || '';
+      if(h.includes('gumroad.com')) gtag('event', 'click_gumroad_checkout', {link_url: h});
+      else if(h.includes('amazon.com')) gtag('event', 'click_kdp_book', {link_url: h});
+      else if(h.includes('udemy.com')) gtag('event', 'click_udemy_course', {link_url: h});
+    });
+  </script>
+</head>
+<body class="has-sticky-cro">
+  <div class="accent-bar" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-group" href="../../" style="text-decoration:none; color:inherit;">
+        <div class="brand-mark">CC</div>
+        <div>
+          <div class="brand-title">CloudCert Lab</div>
+          <div class="brand-sub">Microsoft Azure · AI-901 (2026–2027)</div>
+        </div>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../../?exam=azure-ai-901&amp;mode=study">Start Free 15 Qs</a>
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=azure-ai-901" rel="noopener">Unlock 4,220 Qs ($19.99)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="exam-breadcrumb" aria-label="Breadcrumb">
+      <a href="../../">All 16 Cloud, AI &amp; Security Certs</a>
+      <span>/</span>
+      <a href="../">Exam Guides</a>
+      <span>/</span>
+      <span>Microsoft Azure AI-901 Practice Exam</span>
+    </nav>
+
+    <section class="card hero">
+      <div>
+        <span class="badge badge-brand">Microsoft Azure · AI-901 · UPDATED 2026–2027</span>
+        <h1>Microsoft Azure AI Fundamentals (AI-901) Free Practice Exam &amp; 2026 Blueprint Guide</h1>
+        <p>Exam AI-901 replaces the legacy AI-900 track with modern Microsoft Foundry architecture, Agentic AI workflows, Retrieval-Augmented Generation (RAG), serverless model deployments, and Entra ID zero-trust security.</p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:0.55rem; min-width:235px;">
+        <a class="btn btn-primary" href="../../?exam=azure-ai-901&amp;mode=study">Launch Free 15-Q Simulator →</a>
+        <a class="btn" href="../../?exam=azure-ai-901&amp;mode=exam">Take Free Timed Diagnostic</a>
+        <a class="btn" href="../../?tool=calculator&amp;cert=azure-ai-901">Pass Readiness Calculator</a>
+        <a class="btn btn-ghost" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=azure-ai-901" rel="noopener">Unlock All 260 Qs + 10 Certs ($19.99)</a>
+      </div>
+    </section>
+
+    <section class="stats-grid" aria-label="Exam specifications">
+      <div class="stat-card">
+        <div class="stat-label">Exam Pacing</div>
+        <div class="stat-value">90 min</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Passing Benchmark</div>
+        <div class="stat-value">70%</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Full Pro Question Bank</div>
+        <div class="stat-value">260 Qs (4 Mocks)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Free Interactive Test</div>
+        <div class="stat-value">15 Qs ($0)</div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:1.25rem;">
+      <h2 style="margin:0 0 0.35rem; font-size:1.15rem;">Official Microsoft Azure AI-901 Blueprint Domains &amp; 2026 Exam Weights</h2>
+      <p style="margin:0 0 0.65rem; font-size:var(--fs-sm); line-height:1.55;">
+        <strong>Quick Answer:</strong> Microsoft Azure AI Fundamentals (<strong>AI-901</strong>, replacing retired AI-900 as of June 30, 2026) runs 90 minutes with a 700/1000 passing score ($99 USD) and focuses on two weighted domains: <strong>Identify AI Concepts and Capabilities (40–45%)</strong> and <strong>Implement AI Solutions by Using Microsoft Foundry (55–60%)</strong>. <a href="../azure-ai-900-vs-ai-901/">Compare AI-900 vs AI-901 →</a>
+      </p>
+      <p style="margin:0 0 0.75rem; color:var(--muted); font-size:var(--fs-sm);">4 Full-Length 65-Question Mock Tests (260 Scenarios) · Microsoft Foundry, AI Agents, RAG &amp; Responsible AI</p>
+      <table class="domain-table">
+        <thead><tr><th>Domain</th><th>Scored Exam Objective Area</th><th>Official Weight</th></tr></thead>
+        <tbody><tr><td><strong>Domain 1</strong></td><td>Identify AI Concepts and Capabilities (Generative AI, Agentic AI, Responsible AI, Vision, NLP)</td><td><strong>40–45%</strong></td></tr><tr><td><strong>Domain 2</strong></td><td>Implement AI Solutions by Using Microsoft Foundry (Foundry Hubs/Projects, Model Catalog, RAG, Prompt Flow, Content Safety)</td><td><strong>55–60%</strong></td></tr></tbody>
+      </table>
+    </section>
+
+    <section style="margin-top:1.5rem;">
+      <h2 style="margin:0 0 0.35rem; font-size:1.2rem;">5 Free AI-901 Scenario-Based Sample Questions (With Explanations &amp; Exam Hacks)</h2>
+      <p style="margin:0 0 0.75rem; color:var(--muted); font-size:var(--fs-sm);">
+        Test yourself on real production-grade scenarios below, or <a href="../../?exam=azure-ai-901&amp;mode=study">launch the interactive 15-question simulator</a> for live timing and domain analytics.
+      </p>
+      <article class="seo-sample-q">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.55rem;">
+            <span class="badge badge-info">Sample Q1 · Domain 1: Identify AI Concepts and Capabilities</span>
+            <span class="badge badge-neutral">SINGLE-SELECT</span>
+          </div>
+          <p style="margin:0 0 0.5rem; font-weight:600;">A global logistics carrier wants an AI system that receives a delayed-shipment alert, autonomously queries carrier weather feeds, recalculates delivery SLAs, calls an ERP API to rebook freight capacity, and emails affected customers without human intervention at each intermediate step. Which AI workload paradigm best describes this capability?</p>
+          <ol type="A"><li><strong>A.</strong> Robotic Process Automation (RPA) executing fixed UI click macros.</li><li><strong>B.</strong> Agentic AI orchestrating reasoning, memory, and multi-step tool execution.</li><li><strong>C.</strong> Classical supervised regression forecasting transit duration from historical tables.</li><li><strong>D.</strong> Single-turn extractive question answering over static SOP manuals.</li></ol>
+          <details>
+            <summary>Reveal Verified Answer (B), Technical Explanation &amp; Exam Hack</summary>
+            <div style="margin-top:0.65rem; font-size:var(--fs-sm);">
+              <p style="margin:0 0 0.5rem;"><strong style="color:var(--success);">Correct Answer: Option B</strong></p>
+              <p style="margin:0;">Option B is correct because Agentic AI systems combine a foundation model&#x27;s reasoning with persistent state/memory and autonomous tool calling (APIs, search, code execution) to plan and complete multi-step goals dynamically. Option A fails because traditional RPA follows brittle, deterministic UI scripts and cannot reason over unstructured weather alerts or adapt plans when exceptions occur. Option C fails because supervised regression only outputs a numeric prediction rather than invoking external APIs or composing communications. Option D fails because single-turn extractive QA merely returns a text span from a document with no planning or action execution.</p>
+              <div class="usecase-callout"><strong>Production Use Case:</strong> Supply-chain operations teams build autonomous disruption-resolution agents in Azure AI Agent Service using OpenAPI tools for ERP rebooking and Grounding with Bing Search for live port and weather advisories.</div>
+              <div class="hack-callout"><strong>Exam Hack:</strong> Autonomous multi-step planning + calling external tools/APIs + adapting to intermediate results = Agentic AI.</div>
+            </div>
+          </details>
+        </article><article class="seo-sample-q">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.55rem;">
+            <span class="badge badge-info">Sample Q2 · Domain 2: Implement AI Solutions by Using Microsoft Foundry</span>
+            <span class="badge badge-neutral">SINGLE-SELECT</span>
+          </div>
+          <p style="margin:0 0 0.5rem; font-weight:600;">An enterprise cloud platform team is onboarding three separate business units (Retail, Wealth Management, and Claims) into Microsoft Foundry. All three teams must share a centralized Private Link network topology, enterprise Azure Key Vault, and approved model connections, while keeping each team&#x27;s prompt flows, evaluation runs, uploaded datasets, and developer RBAC strictly isolated. How should the team structure Microsoft Foundry?</p>
+          <ol type="A"><li><strong>A.</strong> Create one Foundry Project and place three Foundry Hubs inside it.</li><li><strong>B.</strong> Create a single Foundry Hub and a single Foundry Project shared by all three business units.</li><li><strong>C.</strong> Create one Foundry Hub for shared security, networking, and connections, and three separate Foundry Projects under that Hub.</li><li><strong>D.</strong> Deploy three standalone Azure AI Services accounts without a Foundry Hub or Projects.</li></ol>
+          <details>
+            <summary>Reveal Verified Answer (C), Technical Explanation &amp; Exam Hack</summary>
+            <div style="margin-top:0.65rem; font-size:var(--fs-sm);">
+              <p style="margin:0 0 0.5rem;"><strong style="color:var(--success);">Correct Answer: Option C</strong></p>
+              <p style="margin:0;">Option C is correct because a Microsoft Foundry Hub is the top-level governance container that centralizes shared networking (VNet/Private Endpoints), compute, security settings, and external connections, while child Foundry Projects provide isolated workspaces for team-level assets, evaluations, files, and RBAC assignments. Option A fails because Hubs contain Projects, never the reverse. Option B fails because a single Project does not isolate prompt flows, datasets, or developer RBAC between business units. Option D fails because standalone AI Services accounts lack Foundry&#x27;s unified project governance, evaluation, and agent workspace.</p>
+              <div class="usecase-callout"><strong>Production Use Case:</strong> Platform engineering teams provision one Hub per environment (dev/prod) via Bicep or Terraform and stamp out dedicated Foundry Projects for each product squad with scoped Azure AI Developer RBAC.</div>
+              <div class="hack-callout"><strong>Exam Hack:</strong> Foundry Hub = shared security, networking, compute, and connections; Foundry Project = isolated team workspace for assets, runs, and scoped RBAC.</div>
+            </div>
+          </details>
+        </article><article class="seo-sample-q">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.55rem;">
+            <span class="badge badge-info">Sample Q3 · Domain 1: Identify AI Concepts and Capabilities</span>
+            <span class="badge badge-neutral">SINGLE-SELECT</span>
+          </div>
+          <p style="margin:0 0 0.5rem; font-weight:600;">During pre-release auditing of a retail bank&#x27;s automated mortgage pre-qualification model, data scientists discover that applicants with identical credit scores and debt-to-income ratios receive 18% lower approval rates when their residential postal code historically correlates with lower-income neighborhoods. Which Microsoft Responsible AI principle is most directly violated?</p>
+          <ol type="A"><li><strong>A.</strong> Fairness.</li><li><strong>B.</strong> Inclusiveness.</li><li><strong>C.</strong> Transparency.</li><li><strong>D.</strong> Privacy and Security.</li></ol>
+          <details>
+            <summary>Reveal Verified Answer (A), Technical Explanation &amp; Exam Hack</summary>
+            <div style="margin-top:0.65rem; font-size:var(--fs-sm);">
+              <p style="margin:0 0 0.5rem;"><strong style="color:var(--success);">Correct Answer: Option A</strong></p>
+              <p style="margin:0;">Option A is correct because Microsoft&#x27;s Fairness principle requires AI systems to treat similarly situated people equitably and avoid allocative harm or proxy discrimination (such as postal codes acting as socioeconomic proxies in lending). Option B fails because Inclusiveness focuses on empowering diverse populations and accessibility (e.g., disabilities, languages, accents) rather than disparate lending outcomes for identical profiles. Option C fails because Transparency concerns disclosing how the system works and its limitations, not the underlying discriminatory disparity itself. Option D fails because Privacy and Security addresses protecting personal data confidentiality and defending against unauthorized access.</p>
+              <div class="usecase-callout"><strong>Production Use Case:</strong> Financial institutions evaluate tabular models with Fairlearn disparity metrics and remove proxy features like ZIP/postal codes before promoting lending models through governance gates.</div>
+              <div class="hack-callout"><strong>Exam Hack:</strong> Unequal outcomes or proxy bias affecting comparable individuals (loans, hiring, sentencing) = Fairness.</div>
+            </div>
+          </details>
+        </article><article class="seo-sample-q">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.55rem;">
+            <span class="badge badge-info">Sample Q4 · Domain 2: Implement AI Solutions by Using Microsoft Foundry</span>
+            <span class="badge badge-neutral">SINGLE-SELECT</span>
+          </div>
+          <p style="margin:0 0 0.5rem; font-weight:600;">An aviation engineering firm using the Microsoft Foundry Model Catalog needs to deploy a single foundation model endpoint that inspects uploaded photographs of turbine blade cracks alongside maintenance PDFs and generates detailed inspection notes. Which model from the Foundry Model Catalog is the best fit for native vision-plus-text multimodal analysis?</p>
+          <ol type="A"><li><strong>A.</strong> text-embedding-3-large.</li><li><strong>B.</strong> Cohere Rerank v3.</li><li><strong>C.</strong> Whisper.</li><li><strong>D.</strong> GPT-4o.</li></ol>
+          <details>
+            <summary>Reveal Verified Answer (D), Technical Explanation &amp; Exam Hack</summary>
+            <div style="margin-top:0.65rem; font-size:var(--fs-sm);">
+              <p style="margin:0 0 0.5rem;"><strong style="color:var(--success);">Correct Answer: Option D</strong></p>
+              <p style="margin:0;">Option D is correct because GPT-4o is a native multimodal foundation model in the Microsoft Foundry Model Catalog capable of reasoning jointly over images (such as turbine blade photos) and text instructions to generate structured inspection reports. Option A fails because text-embedding-3-large only converts text into numerical vectors for semantic search and cannot analyze images or generate text. Option B fails because Cohere Rerank reorders search results by relevance rather than processing images or writing prose. Option C fails because Whisper is an automatic speech-to-text audio transcription model.</p>
+              <div class="usecase-callout"><strong>Production Use Case:</strong> Field-service inspection apps send high-resolution equipment photos and checklist prompts to GPT-4o deployed in Microsoft Foundry to draft standardized maintenance work orders.</div>
+              <div class="hack-callout"><strong>Exam Hack:</strong> Native image + text multimodal reasoning in Foundry Model Catalog = GPT-4o (or Phi-4-multimodal for lightweight edge/SLM cases).</div>
+            </div>
+          </details>
+        </article><article class="seo-sample-q">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.55rem;">
+            <span class="badge badge-info">Sample Q5 · Domain 1: Identify AI Concepts and Capabilities</span>
+            <span class="badge badge-neutral">SINGLE-SELECT</span>
+          </div>
+          <p style="margin:0 0 0.5rem; font-weight:600;">A commercial real-estate energy company has five years of historical hourly building data including outdoor temperature, occupancy count, HVAC setpoint, and the exact kilowatt-hours (kWh) consumed. The team wants a model that predicts tomorrow&#x27;s exact continuous kWh demand for each building. Which machine learning technique should they use?</p>
+          <ol type="A"><li><strong>A.</strong> Binary classification.</li><li><strong>B.</strong> K-Means clustering.</li><li><strong>C.</strong> Supervised regression.</li><li><strong>D.</strong> Named Entity Recognition.</li></ol>
+          <details>
+            <summary>Reveal Verified Answer (C), Technical Explanation &amp; Exam Hack</summary>
+            <div style="margin-top:0.65rem; font-size:var(--fs-sm);">
+              <p style="margin:0 0 0.5rem;"><strong style="color:var(--success);">Correct Answer: Option C</strong></p>
+              <p style="margin:0;">Option C is correct because predicting a continuous numerical value (exact kWh demand) from historical labeled features (temperature, occupancy, HVAC setpoint) is the textbook definition of supervised regression. Option A fails because binary classification predicts one of two discrete categories (such as outage vs. normal), not a continuous quantity. Option B fails because K-Means clustering is an unsupervised method used to group unlabeled observations rather than predict a known target number. Option D fails because Named Entity Recognition extracts entities from unstructured text.</p>
+              <div class="usecase-callout"><strong>Production Use Case:</strong> Smart-grid utilities train gradient-boosted regression models on weather and smart-meter histories to forecast 24-hour continuous energy load and optimize peak generation dispatch.</div>
+              <div class="hack-callout"><strong>Exam Hack:</strong> Historical labeled data + predicting a continuous number (price, kWh, temperature, revenue) = Supervised Regression.</div>
+            </div>
+          </details>
+        </article>
+    </section>
+
+    <section class="card" style="margin-top:1.5rem;">
+      <span class="badge badge-info">2026–2027 CHEAT SHEET PREVIEW (5 OF 275 EXAM HACKS)</span>
+      <h2 style="margin:0.45rem 0 0.35rem; font-size:1.15rem;">Top AI-901 Exam Traps &amp; Rapid-Fire Memory Hacks</h2>
+      <p style="margin:0 0 0.65rem; color:var(--muted); font-size:var(--fs-sm);">
+        Preview 5 high-yield AI-901 elimination rules from our 12-page <strong>Master Exam Hacks Cheat Sheets PDF (275 Hacks · 16 Certs)</strong> (included free inside the Pro Vault).
+      </p>
+      <div class="hack-callout" style="margin-top:0.6rem;">
+          <strong>Hack #1 (Domain 2: Implement AI Solutions by Using Microsoft Foundry):</strong> Sporadic/bursty traffic + zero idle cost + no VM management = Serverless API (pay-as-you-go).
+        </div><div class="hack-callout" style="margin-top:0.6rem;">
+          <strong>Hack #2 (Domain 1: Identify AI Concepts and Capabilities):</strong> Fail-safes, confidence cutoffs, human escalation, edge-case testing, preventing harm = Reliability and Safety.
+        </div><div class="hack-callout" style="margin-top:0.6rem;">
+          <strong>Hack #3 (Domain 2: Implement AI Solutions by Using Microsoft Foundry):</strong> Zero-trust Foundry production = Entra ID Managed Identity (no API keys) + Azure Private Endpoints (no public internet).
+        </div><div class="hack-callout" style="margin-top:0.6rem;">
+          <strong>Hack #4 (Domain 1: Identify AI Concepts and Capabilities):</strong> No historical labels + discover natural groups/segments = Unsupervised Clustering.
+        </div><div class="hack-callout" style="margin-top:0.6rem;">
+          <strong>Hack #5 (Domain 2: Implement AI Solutions by Using Microsoft Foundry):</strong> Guaranteed low latency + reserved capacity + steady high TPM = Provisioned Throughput Units (PTU).
+        </div>
+    </section>
+
+    <section class="cro-paywall">
+      <span class="badge badge-brand">ALL 16 CERTIFICATIONS · $799+ VALUE → $19.99 (SAVE 97%)</span>
+      <h3>Ready to Master All 260 AI-901 Scenarios (4 Full-Length Timed Mocks)?</h3>
+      <p style="margin:0; color:var(--muted); font-size:var(--fs-sm);">
+        Instead of paying <strong>$49.99 per course ($799+ total)</strong> or $29/month subscriptions, get instant browser activation for all 4 timed 65-question AI-901 exams <strong>plus all 15 other AWS, Microsoft Azure (AI-103 &amp; AI-901), and Google Cloud GenAI Leader banks (4,220 scenarios · 64 mocks total)</strong>, the downloadable offline HTML pack, and the Master Exam Hacks Cheat Sheets PDF for a single one-time payment of <strong>$19.99 USD</strong>.
+      </p>
+      <div style="display:flex; gap:0.65rem; flex-wrap:wrap; margin-top:0.9rem;">
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=azure-ai-901" rel="noopener">Unlock Pro Vault on Gumroad ($19.99 One-Time) →</a>
+        <a class="btn" href="../../?exam=azure-ai-901&amp;mode=study">Try 15 Questions Free First</a>
+        <a class="btn btn-ghost" href="https://www.udemy.com/course/microsoft-azure-ai-fundamentals-ai-901-practice-exams-2026-j/?couponCode=AI901DEC26&amp;referralCode=D8A856261A80E97E9117" target="_blank" rel="noopener">Official Udemy Course ($12.99 Launch Deal · 74% Off) →</a>
+      </div>
+      <div class="cro-trust-row">
+        <span>✓ One-Time Payment ($0/month)</span>
+        <span>✓ Instant AES-256 Pro Key + Offline ZIP + Cheat Sheets PDF</span>
+        <span>✓ Lifetime 2026–2027 Updates</span>
+      </div>
+    </section>
+
+    <section class="kdp-cross-sell">
+      <div>
+        <span class="badge badge-info">Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99</span>
+        <div style="font-weight:700; margin-top:0.3rem;">Companion Book on Amazon: Microsoft Azure AI Fundamentals (AI-901) Practice Tests</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);">Study offline on Kindle, tablet, or paperback alongside the interactive CloudCert Lab simulator.</div>
+      </div>
+      <a class="btn" href="https://www.amazon.com/dp/B0HS93MZC7" target="_blank" rel="noopener">View on Amazon →</a>
+    </section>
+
+    <section style="margin-top:1.75rem;">
+      <h2 style="margin:0 0 0.5rem; font-size:1.15rem;">Frequently Asked Questions — Microsoft Azure AI-901</h2>
+      <div class="faq-item">
+          <h3>How many free AI-901 practice questions can I take right now?</h3>
+          <p>You can read 5 full sample scenarios on this page and launch our interactive 15-question AI-901 Free Diagnostic in the simulator with zero login required. The Pro Vault unlocks all 4 full-length 65-question timed mocks (260 scenarios for AI-901, plus 3,960 more across 15 other cloud certifications — 4,220 total).</p>
+        </div><div class="faq-item">
+          <h3>How is Microsoft Azure AI-901 different from the older AI-900 exam?</h3>
+          <p>AI-901 shifts heavily from standalone legacy Cognitive Services toward unified Microsoft Foundry Hubs and Projects, multi-step AI Agents, serverless partner models (GPT-4o, Llama, Phi), Managed Identities, and Responsible AI governance.</p>
+        </div><div class="faq-item">
+          <h3>What is the official time limit and passing score for Microsoft Azure AI-901?</h3>
+          <p>Our full-length timed mock exams mirror the official pacing of 90 minutes per 65-question exam and a 70% passing benchmark, complete with domain-level accuracy breakdowns.</p>
+        </div><div class="faq-item">
+          <h3>Is the CloudCert Lab Pro Vault a recurring monthly subscription?</h3>
+          <p>No. CloudCert Lab Pro is a single one-time payment of $19.99 USD via Gumroad. It includes instant browser Pro activation across all 16 certifications (4,220 scenarios) plus a downloadable offline HTML bundle, Master Exam Hacks Cheat Sheets PDF, and lifetime 2026–2027 blueprint updates.</p>
+        </div>
+    </section>
+
+    <footer class="seo-footer">
+      <div class="seo-footer-grid">
+        <div>
+          <h4>Explore Other Free 2026–2027 Practice Exams</h4>
+          <ul><li><a href="../gcp-genai-leader/">Google Cloud GenAI Leader Practice Exam (260 Qs)</a></li><li><a href="../aws-aif-c01/">AWS AIF-C01 Practice Exam (260 Qs)</a></li><li><a href="../aws-mla-c01/">AWS MLA-C01 Practice Exam (260 Qs)</a></li><li><a href="../aws-dea-c01/">AWS DEA-C01 Practice Exam (260 Qs)</a></li><li><a href="../aws-dva-c02/">AWS DVA-C02 Practice Exam (260 Qs)</a></li><li><a href="../aws-saa-c03/">AWS SAA-C03 Practice Exam (260 Qs)</a></li><li><a href="../aws-clf-c02/">AWS CLF-C02 Practice Exam (260 Qs)</a></li><li><a href="../aws-dva-c03/">AWS DVA-C03 Practice Exam (260 Qs)</a></li><li><a href="../azure-ai-103/">Microsoft Azure AI-103 Practice Exam (260 Qs)</a></li><li><a href="../aws-aip-c01/">AWS GenAI Developer Pro (AIP-C01) Practice Exam (260 Qs)</a></li></ul>
+        </div>
+        <div>
+          <h4>2026–2027 Exam Comparisons &amp; Quick Links</h4>
+          <ul>
+            <li><a href="../aws-dva-c02-vs-dva-c03/">AWS DVA-C02 vs DVA-C03 (New Dec 2026)</a></li><li><a href="../ai-certifications-comparison-2026/">Azure AI-901 vs AWS AIF-C01 vs GCP GenAI Leader</a></li><li><a href="../aws-aip-c01-guide/">AWS GenAI Developer Pro (AIP-C01)</a></li><li><a href="../aws-associate-certifications-comparison-2026/">AWS Associate Certs: SAA-C03 vs DVA-C03 vs DEA-C01 vs MLA-C01</a></li><li><a href="../azure-ai-900-vs-ai-901/">Azure AI-900 vs AI-901 (2026 Migration)</a></li><li><a href="../aws-clf-c02-vs-aif-c01-vs-saa-c03/">AWS CLF-C02 vs AIF-C01 vs SAA-C03</a></li><li><a href="../free-cloud-ai-exam-cheat-sheet-2026/">Free 48-Hack Multi-Cloud Exam Cheat Sheet (2026–2027)</a></li><li><a href="../cloud-ai-exam-glossary-2026/">Cloud &amp; AI Certification Exam Traps Glossary (2026–2027)</a></li>
+            <li><a href="../../">CloudCert Lab Home (Interactive Simulator)</a></li>
+            <li><a href="../../?unlock=1">Activate Pro License Key</a></li>
+            <li><a href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=azure-ai-901" rel="noopener">Pro Vault — All 4,220 Questions ($19.99)</a></li>
+            <li><a href="https://www.amazon.com/author/gabrieln" target="_blank" rel="noopener">Amazon Author Page — Gabriel N.</a></li>
+          </ul>
+        </div>
+      </div>
+      <div>Updated 2026-11-30 · CloudCert Lab Independent Practice Exam Simulator.</div>
+    </footer>
+  </main>
+  <aside class="sticky-cro-bar" aria-label="Quick exam actions">
+    <div class="sticky-cro-inner">
+      <div style="font-size:var(--fs-sm);">
+        <strong>Microsoft Azure AI-901:</strong> 15 Free Qs online · 260 Pro Qs + 15 more certs for <strong>$19.99 once</strong>
+      </div>
+      <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+        <a class="btn" href="../../?exam=azure-ai-901&amp;mode=study">Start Free 15 Qs</a>
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=azure-ai-901" rel="noopener">Unlock 4,220 Qs ($19.99) →</a>
+      </div>
+    </div>
+  </aside>
+</body>
+</html>

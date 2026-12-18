@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amazon S3 Express One Zone vs S3 Standard Cost Calculator (2026)</title>
+  <meta name="description" content="Compare Amazon S3 Standard ($0.023/GB + $0.005/1k PUT, $0.0004/1k GET) vs S3 Express One Zone ($0.11/GB + 80% cheaper PUT/GET requests) for high-frequency ML & analytics." />
+  <link rel="canonical" href="https://gabrielnino.com/aws-cloud-tools/tools/aws-s3-express-one-zone-vs-standard-calculator/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Amazon S3 Express One Zone vs S3 Standard Cost Calculator (2026)" />
+  <meta property="og:description" content="Compare Amazon S3 Standard ($0.023/GB + $0.005/1k PUT, $0.0004/1k GET) vs S3 Express One Zone ($0.11/GB + 80% cheaper PUT/GET requests) for high-frequency ML & analytics." />
+  <meta property="og:url" content="https://gabrielnino.com/aws-cloud-tools/tools/aws-s3-express-one-zone-vs-standard-calculator/" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Amazon S3 Express One Zone vs S3 Standard Calculator", "url": "https://gabrielnino.com/aws-cloud-tools/tools/aws-s3-express-one-zone-vs-standard-calculator/", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any (Browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When is Amazon S3 Express One Zone actually cheaper than S3 Standard?", "acceptedAnswer": {"@type": "Answer", "text": "For request-heavy workloads (hundreds of millions of small PUT/GET calls per month on a relatively small hot dataset), where S3 Express One Zone's 80% lower request rates outweigh its higher $0.11/GB storage price."}}, {"@type": "Question", "name": "What are the exact request prices for S3 Express One Zone vs S3 Standard?", "acceptedAnswer": {"@type": "Answer", "text": "In us-east-1, PUT requests drop from $0.005 to $0.00113 per 1,000, and GET requests drop from $0.0004 to $0.00003 per 1,000 \u2014 making it ideal for AI/ML training checkpoints and low-latency analytics."}}, {"@type": "Question", "name": "Does S3 Express One Zone replicate across multiple Availability Zones?", "acceptedAnswer": {"@type": "Answer", "text": "No. Directory buckets store data in a single Availability Zone for single-digit millisecond latency; keep durable master copies in S3 Standard if multi-AZ resilience is required."}}]}]}</script>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8NYSKT483"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Y8NYSKT483');
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if(!a) return;
+    var h = a.getAttribute('href') || '';
+    if(h.includes('gumroad.com/subscribe') || h.includes('gumroad.com/follow')) gtag('event', 'click_email_subscribe', {link_url: h});
+    else if(h.includes('gumroad.com')) gtag('event', 'click_gumroad_checkout', {link_url: h});
+    else if(h.includes('turingagentes.com') || h.includes('mailto:gabriel@turingagentes.com')) gtag('event', 'click_b2b_team', {link_url: h});
+    else if(h.includes('cloudcert-lab')) gtag('event', 'click_cloudcert_lab', {link_url: h});
+    else if(h.includes('amazon.com')) gtag('event', 'click_kdp_book', {link_url: h});
+  });
+  document.addEventListener('submit', function(e){
+    var f = e.target;
+    if(f && f.dataset && f.dataset.gaSubscribe) gtag('event', 'click_email_subscribe', {link_url: f.action || 'gumroad_subscribe_form'});
+  });
+</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../">
+        <span class="brand-mark">AC</span>
+        <span>AWS Cloud &amp; AI DevTools</span>
+      </a>
+      <nav class="nav">
+        <a href="../../">All 66 Tools</a>
+        <a href="https://gabrielnino.com/cloudcert-lab/" target="_blank" rel="noopener">CloudCert Lab</a>
+        <a href="https://turingagentes.com/studio/" target="_blank" rel="noopener">AI Agent Studio</a>
+        <a href="https://turingagentes.com/?utm_source=aws-cloud-tools&amp;utm_medium=nav" target="_blank" rel="noopener">Live AI Agents</a>
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=aws-cloud-tools&amp;utm_medium=nav" target="_blank" rel="noopener">Pro Vault 4,220 Qs ($19.99)</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    
+        <div style="font-size:0.84rem; color:var(--muted); margin-top:0.5rem;"><a href="../../">All 66 Tools</a> / S3 Express One Zone vs Standard</div>
+        <section class="hero" style="padding-top:0.8rem;">
+          <span class="badge">AWS HIGH-PERF STORAGE FINOPS</span>
+          <h1>Amazon S3 Express One Zone vs S3 Standard Calculator</h1>
+          <p class="lead">S3 Express One Zone costs ~4.8x more per GB stored ($0.11 vs $0.023) but slashes PUT/GET request fees by up to 80% with single-digit millisecond latency. Find your request-volume breakeven.</p>
+        </section>
+        
+        <div class="tool-grid">
+          <div class="card">
+            <label class="lbl" for="s3xGb">Hot Dataset Size Stored (GB)</label>
+            <input id="s3xGb" type="number" class="input" value="500" min="1" oninput="calcS3X()">
+            <label class="lbl" for="s3xPutM">Monthly PUT / Write Requests (Millions)</label>
+            <input id="s3xPutM" type="number" class="input" value="50" min="0" oninput="calcS3X()">
+            <label class="lbl" for="s3xGetM">Monthly GET / Read Requests (Millions)</label>
+            <input id="s3xGetM" type="number" class="input" value="500" min="0" oninput="calcS3X()">
+          </div>
+          <div class="card">
+            <div class="lbl">Monthly S3 Storage + Request Cost (us-east-1)</div>
+            <div id="s3xOut" class="metrics"></div>
+          </div>
+        </div>
+        <script>
+        function calcS3X(){
+          const gb = Math.max(1, Number(document.getElementById('s3xGb').value)||1);
+          const putM = Math.max(0, Number(document.getElementById('s3xPutM').value)||0);
+          const getM = Math.max(0, Number(document.getElementById('s3xGetM').value)||0);
+          const std = gb * 0.023 + putM * 1000 * 0.005 + getM * 1000 * 0.0004;
+          const exp = gb * 0.11 + putM * 1000 * 0.00113 + getM * 1000 * 0.00003;
+          const diff = Math.abs(std - exp);
+          const winner = exp < std ? 'S3 Express One Zone (saves $' + diff.toFixed(0) + '/mo)' : 'S3 Standard (saves $' + diff.toFixed(0) + '/mo)';
+          document.getElementById('s3xOut').innerHTML = `
+            <div class="m-row ${std <= exp ? 'good' : ''}"><span>Amazon S3 Standard (3+ AZs · $0.023/GB + requests)</span><strong>$${std.toFixed(2)} /mo</strong></div>
+            <div class="m-row ${exp < std ? 'good' : ''}"><span>S3 Express One Zone (1 AZ · $0.11/GB · -80% request fees)</span><strong>$${exp.toFixed(2)} /mo</strong></div>
+            <div class="m-row good"><span>Cost Winner</span><strong>${winner}</strong></div>
+            <div class="m-row"><span>Annualized Difference</span><strong>$${(diff*12).toFixed(2)} /yr</strong></div>
+          `;
+        }
+        window.addEventListener('DOMContentLoaded', calcS3X);
+        </script>
+        
+        <section class="cta-box">
+          <div>
+            <strong>Want automated AWS storage & FinOps optimization in your repos?</strong>
+            <div style="color:var(--muted); font-size:0.88rem; margin-top:0.2rem;">Built by TuringTec · Zero SaaS lock-in · Instant access.</div>
+          </div>
+          <a class="btn btn-primary" href="https://github.com/gabhack/aws-finops-guard" target="_blank" rel="noopener">Get AWS FinOps Guard CLI + MCP (Free) →</a>
+        </section>
+        <section class="faq">
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-item"><h3>When is Amazon S3 Express One Zone actually cheaper than S3 Standard?</h3><p>For request-heavy workloads (hundreds of millions of small PUT/GET calls per month on a relatively small hot dataset), where S3 Express One Zone's 80% lower request rates outweigh its higher $0.11/GB storage price.</p></div><div class="faq-item"><h3>What are the exact request prices for S3 Express One Zone vs S3 Standard?</h3><p>In us-east-1, PUT requests drop from $0.005 to $0.00113 per 1,000, and GET requests drop from $0.0004 to $0.00003 per 1,000 — making it ideal for AI/ML training checkpoints and low-latency analytics.</p></div><div class="faq-item"><h3>Does S3 Express One Zone replicate across multiple Availability Zones?</h3><p>No. Directory buckets store data in a single Availability Zone for single-digit millisecond latency; keep durable master copies in S3 Standard if multi-AZ resilience is required.</p></div>
+        </section>
+        <div style="margin-top:1.2rem; font-size:0.86rem; color:var(--muted);">More free AWS &amp; AI tools: <a href="../aws-iam-policy-auditor/">IAM Policy Auditor</a> · <a href="../aws-bedrock-llm-cost-calculator/">Bedrock & LLM Cost Calc</a> · <a href="../aws-eventbridge-cron-builder/">EventBridge Cron Builder</a> · <a href="../aws-fargate-ecs-cost-calculator/">ECS Fargate Cost Calc</a> · <a href="../aws-dynamodb-cost-calculator/">DynamoDB Cost Calc</a> · <a href="../terraform-aws-finops-linter/">Terraform FinOps Linter</a> · <a href="../aws-lambda-cost-calculator/">Lambda Cost Calc</a> · <a href="../aws-s3-storage-cost-calculator/">S3 Storage Calc</a> · <a href="../aws-api-gateway-vs-alb-calculator/">API GW vs ALB Calc</a> · <a href="../aws-cloudwatch-logs-cost-calculator/">CloudWatch Logs Calc</a> · <a href="../aws-aurora-serverless-vs-rds-calculator/">Aurora v2 vs RDS Calc</a> · <a href="../aws-vpc-cidr-subnet-calculator/">VPC CIDR Subnet Calc</a> · <a href="../aws-nat-gateway-vs-vpc-endpoint-calculator/">NAT GW vs Endpoint Calc</a> · <a href="../aws-sqs-sns-eventbridge-cost-calculator/">SQS vs SNS vs EB Calc</a> · <a href="../aws-ec2-savings-plan-spot-calculator/">EC2 Savings & Spot Calc</a> · <a href="../aws-ebs-gp2-vs-gp3-vs-io2-calculator/">EBS gp2 vs gp3 vs io2</a> · <a href="../aws-cloudfront-vs-s3-egress-calculator/">CloudFront vs S3 Egress</a> · <a href="../aws-step-functions-standard-vs-express-calculator/">Step Functions Standard vs Express</a> · <a href="../aws-eks-vs-ecs-fargate-cost-calculator/">EKS vs ECS Fargate</a> · <a href="../aws-secrets-manager-vs-ssm-parameter-store-calculator/">Secrets Manager vs SSM</a> · <a href="../aws-bedrock-rag-vector-store-cost-calculator/">Bedrock RAG Vector Store</a> · <a href="../aws-elasticache-valkey-vs-redis-calculator/">ElastiCache Valkey vs Redis</a> · <a href="../aws-transit-gateway-vs-vpc-peering-calculator/">Transit Gateway vs VPC Peering</a> · <a href="../aws-waf-vs-shield-advanced-cost-calculator/">AWS WAF vs Shield Advanced</a> · <a href="../aws-rds-extended-support-cost-calculator/">RDS Extended Support</a> · <a href="../aws-kinesis-vs-msk-serverless-cost-calculator/">Kinesis vs MSK Serverless</a> · <a href="../aws-redshift-serverless-vs-athena-calculator/">Redshift Serverless vs Athena</a> · <a href="../aws-ebs-snapshots-standard-vs-archive-calculator/">EBS Snapshots vs Archive</a> · <a href="../aws-aurora-dsql-vs-serverless-vs-dynamodb-calculator/">Aurora DSQL vs Serverless</a> · <a href="../aws-app-runner-vs-ecs-fargate-calculator/">App Runner vs ECS Fargate</a> · <a href="../aws-cognito-pricing-calculator/">Cognito Lite/Essentials/Plus</a> · <a href="../aws-glue-vs-emr-serverless-calculator/">AWS Glue vs EMR Serverless</a> · <a href="../aws-cloudtrail-and-guardduty-cost-calculator/">CloudTrail & GuardDuty</a> · <a href="../aws-route53-pricing-calculator/">Route 53 DNS & Health Checks</a> · <a href="../aws-ses-vs-sendgrid-vs-resend-calculator/">Amazon SES vs SendGrid vs Resend</a> · <a href="../aws-efs-standard-vs-ia-elastic-calculator/">EFS Standard vs IA & Elastic</a> · <a href="../mcp-server-ai-agent-roi-cost-calculator/">MCP Server & AI Agent ROI</a> · <a href="../aws-serverless-vs-ec2-tco-calculator/">Serverless vs EC2 TCO</a> · <a href="../aws-ebs-adaptive-volumes-vs-gp3-calculator/">EBS Adaptive vs gp3 (re:Invent 2026)</a> · <a href="../aws-bedrock-gateway-routing-budget-calculator/">Bedrock Gateway Routing (2026)</a> · <a href="../aws-gpu-llm-inference-vs-bedrock-api-calculator/">Self-Hosted GPU vs LLM API</a> · <a href="../aws-security-hub-inspector-macie-cost-calculator/">Security Hub + Inspector + Macie</a> · <a href="../aws-data-transfer-cross-az-egress-calculator/">Data Transfer & Cross-AZ</a> · <a href="../aws-s3-glacier-retrieval-early-deletion-calculator/">S3 Glacier Hidden Fees</a> · <a href="../aws-bedrock-agentcore-vs-lambda-mcp-calculator/">Bedrock AgentCore vs Lambda MCP</a> · <a href="../aws-vpc-lattice-vs-transit-gateway-privatelink-calculator/">VPC Lattice vs TGW vs PrivateLink</a> · <a href="../aws-dynamodb-global-tables-vs-aurora-global-calculator/">DynamoDB Global vs Aurora Global</a> · <a href="../aws-eks-auto-mode-vs-karpenter-fargate-calculator/">EKS Auto Mode vs Karpenter vs Fargate</a> · <a href="../aws-kms-s3-bucket-keys-vs-cloudhsm-calculator/">KMS vs S3 Bucket Keys vs CloudHSM</a> · <a href="../ai-subscription-vs-api-prompt-caching-roi-calculator/">AI Subscription vs API + Cache</a> · <a href="../aws-s3-tables-iceberg-vs-standard-athena-calculator/">S3 Tables (Iceberg) vs Athena</a> · <a href="../aws-eventbridge-pipes-vs-lambda-sqs-cost-calculator/">EventBridge Pipes vs Lambda SQS</a> · <a href="../aws-cloudfront-functions-vs-lambda-edge-calculator/">CloudFront Functions vs Lambda@Edge</a> · <a href="../aws-bedrock-batch-vs-prompt-caching-calculator/">Bedrock Batch vs Prompt Caching</a> · <a href="../aws-rds-proxy-vs-pgbouncer-cost-calculator/">RDS Proxy vs PgBouncer</a> · <a href="../aws-bedrock-guardrails-cost-calculator/">Bedrock Guardrails Cost</a> · <a href="../aws-amp-prometheus-vs-cloudwatch-metrics-calculator/">AMP Prometheus vs CloudWatch</a> · <a href="../aws-dynamodb-streams-vs-kinesis-cdc-calculator/">DynamoDB Streams vs Kinesis CDC</a> · <a href="../aws-global-accelerator-vs-cloudfront-calculator/">Global Accelerator vs CloudFront</a> · <a href="../aws-step-functions-distributed-map-vs-batch-calculator/">Step Functions Map vs AWS Batch</a> · <a href="../aws-opensearch-serverless-vs-managed-ec2-calculator/">OpenSearch Serverless vs EC2</a> · <a href="../aws-network-firewall-vs-nat-gateway-calculator/">Network Firewall + NAT Waiver</a> · <a href="../aws-lambda-snapstart-python-dotnet-cost-calculator/">Lambda SnapStart Python/.NET</a> · <a href="../aws-s3-intelligent-tiering-128kb-breakeven-calculator/">S3 Intelligent-Tiering 128KB Calc</a> · <a href="../aws-datasync-vs-transfer-family-sftp-calculator/">DataSync vs Transfer Family SFTP</a></div>
+        
+    <section class="growth-strip" aria-label="Free AWS FinOps Checklist and B2B Team Options">
+      <div class="lead-card">
+        <div>
+          <span class="badge">FREE FINOPS CHECKLIST · NEW TOOLS ALERTS</span>
+          <h2>Get Free AWS FinOps 40% Savings Checklist &amp; New Tools Alerts</h2>
+          <p>Receive our 2026–2027 AWS cost-reduction playbook (EBS gp3, Graviton, NAT Gateway, Bedrock Prompt Caching) plus instant alerts when we release new free browser tools. $0 forever, unsubscribe anytime.</p>
+        </div>
+        <form class="lead-form" action="https://gabbler407.gumroad.com/subscribe" method="get" target="_blank" rel="noopener" data-ga-subscribe="1">
+          <input type="hidden" name="utm_source" value="aws-cloud-tools" />
+          <input type="hidden" name="utm_medium" value="lead-magnet" />
+          <input type="hidden" name="utm_campaign" value="finops-40-checklist" />
+          <input class="input" type="email" name="email" placeholder="architect@company.com" aria-label="Your work or personal email" />
+          <button class="btn btn-emerald" type="submit">Get Free Checklist →</button>
+        </form>
+      </div>
+      <div class="b2b-card">
+        <div>
+          <span class="badge">B2B TEAM &amp; FINOPS AUDIT</span>
+          <h2>AWS FinOps Audit, AI Agents &amp; Team Kits (5–10+ Seats)</h2>
+          <p>Cut 30–40% AWS waste, deploy self-hosted B2B AI agents for your company, or license our FinOps &amp; CloudCert Vault Kits for your engineering team.</p>
+        </div>
+        <div class="btn-row" style="margin-top:0;">
+          <a class="btn btn-primary" href="https://turingagentes.com/?utm_source=aws-cloud-tools&amp;utm_medium=b2b-card&amp;utm_campaign=finops-audit" target="_blank" rel="noopener">TuringAgentes.com →</a>
+          <a class="btn" href="https://gabbler407.gumroad.com/?utm_source=aws-cloud-tools&amp;utm_medium=b2b-card&amp;utm_campaign=gumroad-kits" target="_blank" rel="noopener">Gumroad Kits</a>
+          <a class="btn" href="mailto:gabriel@turingagentes.com?subject=AWS%20FinOps%20Audit%20%2F%20Team%20License">Email B2B</a>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div>© 2026 TuringTec · 100% Client-Side Browser Tools (Zero Cloud Credentials Uploaded) · Updated 2026-12-13</div>
+      <div>
+        <a href="https://github.com/gabhack/aws-finops-guard" target="_blank" rel="noopener">AWS FinOps Guard</a> ·
+        <a href="https://gabrielnino.com/cloudcert-lab/" target="_blank" rel="noopener">CloudCert Lab (16 Certs · 4,220 Qs)</a> ·
+        <a href="https://www.amazon.com/dp/B0HTKF39YF" target="_blank" rel="noopener">MCP &amp; AI Agents Handbook ($2.99)</a> ·
+        <a href="https://turingagentes.com/" target="_blank" rel="noopener">TuringAgentes.com</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
