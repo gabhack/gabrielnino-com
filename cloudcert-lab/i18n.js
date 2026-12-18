@@ -266,15 +266,31 @@
 
   let currentLang = detectLang();
 
+  function localizePricesInString(str) {
+    const tp = window.TuringPricing;
+    if (!tp || typeof str !== "string") return str;
+    return str
+      .replace(/\$99–\$404(?:\s*USD)?/g, () => tp.formatRange(99, 404))
+      .replace(/\$99–\$300(?:\s*USD)?/g, () => tp.formatRange(99, 300))
+      .replace(/\$799\+(?:\s*USD)?/g, () => tp.format(799, { plus: true }))
+      .replace(/\$49\.99(?:\s*USD)?/g, () => tp.format(49.99))
+      .replace(/\$19\.99(?:\s*USD)?/g, () => tp.format(19.99))
+      .replace(/\$29(?=\/mo|\/mes)/g, () => tp.format(29))
+      .replace(/\$1\.25(?=\/cert)/g, () => tp.format(1.25));
+  }
+
   function t(key, vars) {
     const dict = I18N[currentLang] || I18N.en;
     let str = dict[key] != null ? dict[key] : I18N.en[key] != null ? I18N.en[key] : key;
     if (vars) {
       Object.keys(vars).forEach((k) => {
+        if (k === "fee" && window.TuringPricing && Number(vars[k]) > 0) {
+          str = str.replace(/\$\{fee\}/g, window.TuringPricing.format(Number(vars[k])));
+        }
         str = str.replace(new RegExp(`\\{${k}\\}`, "g"), String(vars[k]));
       });
     }
-    return str;
+    return localizePricesInString(str);
   }
 
   function applyStaticI18n() {
@@ -314,4 +330,18 @@
     t,
     applyStaticI18n,
   };
+
+  function bindPricingSync() {
+    if (window.TuringPricing) {
+      window.TuringPricing.onChange(() => {
+        applyStaticI18n();
+        if (window.TuringPricing) window.TuringPricing.hydrate(document);
+      });
+    }
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", bindPricingSync);
+  } else {
+    bindPricingSync();
+  }
 })();
