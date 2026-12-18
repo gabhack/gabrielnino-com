@@ -518,7 +518,7 @@
         sel = document.createElement("select");
         sel.className = "turing-trm-select";
         sel.setAttribute("aria-label", lang === "en" ? "Select country & currency" : "Cambiar país y moneda");
-        sel.style.cssText = "background:rgba(15,23,42,.72);color:inherit;border:1px solid rgba(148,163,184,.35);border-radius:8px;padding:3px 8px;font-size:12px;font-weight:600;cursor:pointer;";
+        sel.style.cssText = "background:transparent;color:inherit;border:1px solid rgba(100,116,139,.45);border-radius:8px;padding:3px 8px;font-size:12px;font-weight:600;cursor:pointer;";
         SWITCHER_OPTIONS.forEach(([code, label]) => {
           const opt = document.createElement("option");
           opt.value = code;
