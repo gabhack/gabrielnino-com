@@ -3,6 +3,9 @@
 > Personal hub, 38-edition Amazon KDP technical book catalog, TuringTec product ecosystem, and 100-article KDP SEO blog.
 
 - Homepage: https://gabrielnino.com/
+- Free 2027 48-Hack Multi-Cloud & AWS FinOps PDF Kit: https://gabrielnino.com/free-kit/
+- 100 Free AWS & LLM FinOps Calculators: https://gabrielnino.com/aws-cloud-tools/
+- CloudCert Lab (16 Certifications · 4,220 Exam Qs): https://gabrielnino.com/cloudcert-lab/
 - Amazon Author Central: https://www.amazon.com/author/gabrieln
 - KDP Book Catalog: https://gabrielnino.com/libros/
 - Turing Ecosystem: https://gabrielnino.com/turing/
