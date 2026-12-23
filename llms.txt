@@ -13,7 +13,7 @@
 - CloudCert Lab: Simulador interactivo para 16 certificaciones Cloud, IA y Seguridad (https://gabhack.github.io/cloudcert-lab/)
 - Turing KDP Editorial: Editorial técnica independiente en Amazon Kindle, Paperback y Hardcover (https://www.amazon.com/author/gabrieln)
 - FerreteroIA: Mostrador inteligente por voz, texto y foto para ferreterías (https://turingagentes.com/blog/ferreteroia-agente-whatsapp-inventario-ferreterias-guia)
-- AWS Cloud & AI DevTools: 90 calculadoras y auditores gratuitos que corren 100% en tu navegador (https://gabhack.github.io/aws-cloud-tools/)
+- AWS Cloud & AI DevTools: 100 calculadoras y auditores gratuitos que corren 100% en tu navegador (https://gabhack.github.io/aws-cloud-tools/)
 - AWS & AI FinOps Guard: CLI + Servidor MCP + Extensión VS Code contra desperdicio en AWS (https://github.com/gabhack/aws-finops-guard)
 - AWS AI SaaS Terraform Starter: Arquitectura open-core lista para lanzar SaaS de IA en AWS (https://github.com/gabhack/aws-ai-saas-terraform-starter)
 - TuringTec Agent Studio & Kits: Sandboxes interactivos B2B, 15 workflows n8n y kits descargables (https://gabhack.github.io/turingtec-agent-studio/)
