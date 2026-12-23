@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AWS CloudFront Flat-Rate Plans ($0/$15/$200/$1,000) vs Pay-As-You-Go Calculator (2026)</title>
+  <meta name="description" content="Compare Amazon CloudFront Flat-Rate bundled plans (Free $0, Pro $15/mo for 50 TB + WAF + DDoS + Route 53, Business $200/mo, Premium $1,000+/mo) vs traditional Pay-As-You-Go pricing ($0.085/GB + WAF)." />
+  <link rel="canonical" href="https://gabrielnino.com/aws-cloud-tools/tools/aws-cloudfront-flat-rate-vs-payg-calculator/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="AWS CloudFront Flat-Rate Plans ($0/$15/$200/$1,000) vs Pay-As-You-Go Calculator (2026)" />
+  <meta property="og:description" content="Compare Amazon CloudFront Flat-Rate bundled plans (Free $0, Pro $15/mo for 50 TB + WAF + DDoS + Route 53, Business $200/mo, Premium $1,000+/mo) vs traditional Pay-As-You-Go pricing ($0.085/GB + WAF)." />
+  <meta property="og:url" content="https://gabrielnino.com/aws-cloud-tools/tools/aws-cloudfront-flat-rate-vs-payg-calculator/" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "AWS CloudFront Flat-Rate Plans vs Pay-As-You-Go Calculator", "url": "https://gabrielnino.com/aws-cloud-tools/tools/aws-cloudfront-flat-rate-vs-payg-calculator/", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any (Browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is included in the $15/mo AWS CloudFront Flat-Rate Pro plan?", "acceptedAnswer": {"@type": "Answer", "text": "It bundles 50 TB of data transfer out, 10 million HTTP/HTTPS requests, AWS WAF, DDoS protection, Bot Management, Route 53 DNS, CloudWatch Logs ingestion, TLS certificates, Edge Functions, and S3 storage credits \u2014 with zero surprise overage charges."}}, {"@type": "Question", "name": "When is Pay-As-You-Go cheaper than CloudFront Flat-Rate?", "acceptedAnswer": {"@type": "Answer", "text": "If your traffic stays inside the permanent AWS Free Tier (1 TB data transfer out + 10M requests/month) and you don't need bundled WAF/Bot Management, PAYG costs $0/mo. Above ~1.2 TB/mo (or any site needing WAF), Flat-Rate Pro ($15/mo) destroys PAYG on price."}}, {"@type": "Question", "name": "Do blocked DDoS or bot requests count against CloudFront Flat-Rate allowances?", "acceptedAnswer": {"@type": "Answer", "text": "No. A key benefit of Flat-Rate plans is that malicious traffic blocked by WAF or DDoS rules never consumes your monthly data transfer or request allowance."}}]}]}</script>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8NYSKT483"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Y8NYSKT483');
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if(!a) return;
+    var h = a.getAttribute('href') || '';
+    if(h.includes('gumroad.com/subscribe') || h.includes('gumroad.com/follow')) gtag('event', 'click_email_subscribe', {link_url: h});
+    else if(h.includes('gumroad.com')) gtag('event', 'click_gumroad_checkout', {link_url: h});
+    else if(h.includes('turingagentes.com') || h.includes('mailto:gabriel@turingagentes.com')) gtag('event', 'click_b2b_team', {link_url: h});
+    else if(h.includes('cloudcert-lab')) gtag('event', 'click_cloudcert_lab', {link_url: h});
+    else if(h.includes('amazon.com')) gtag('event', 'click_kdp_book', {link_url: h});
+  });
+  document.addEventListener('submit', function(e){
+    var f = e.target;
+    if(f && f.dataset && f.dataset.gaSubscribe) gtag('event', 'click_email_subscribe', {link_url: f.action || 'gumroad_subscribe_form'});
+  });
+</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../">
+        <span class="brand-mark">AC</span>
+        <span>AWS Cloud &amp; AI DevTools</span>
+      </a>
+      <nav class="nav">
+        <a href="../../">All 100 Tools</a>
+        <a href="https://gabhack.github.io/cloudcert-lab/" target="_blank" rel="noopener">CloudCert Lab</a>
+        <a href="https://gabhack.github.io/turingtec-agent-studio/" target="_blank" rel="noopener">AI Agent Studio</a>
+        <a href="https://turingagentes.com/?utm_source=aws-cloud-tools&amp;utm_medium=nav" target="_blank" rel="noopener">Live AI Agents</a>
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=aws-cloud-tools&amp;utm_medium=nav" target="_blank" rel="noopener">Pro Vault 4,220 Qs ($19.99)</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    
+        <div style="font-size:0.84rem; color:var(--muted); margin-top:0.5rem;"><a href="../../">All 100 Tools</a> / CloudFront Flat-Rate vs PAYG</div>
+        <section class="hero" style="padding-top:0.8rem;">
+          <span class="badge">AWS NETWORKING & CDN FINOPS</span>
+          <h1>AWS CloudFront Flat-Rate Plans vs Pay-As-You-Go Calculator</h1>
+          <p class="lead">AWS CloudFront Flat-Rate Pro ($15/mo) bundles 50 TB transfer, 10M requests, WAF, DDoS protection, Bot Management, Route 53 DNS, and TLS — with zero overage fees. Compare instantly against Pay-As-You-Go.</p>
+        </section>
+        
+        <div class="tool-grid">
+          <div class="card">
+            <label class="lbl" for="cfGb">Monthly Data Transfer Out (GB)</label>
+            <input id="cfGb" type="number" class="input" value="3000" min="0" oninput="calcCfFlat()">
+            <label class="lbl" for="cfReqM">Monthly HTTP/HTTPS Requests (Millions)</label>
+            <input id="cfReqM" type="number" class="input" value="8" min="0" oninput="calcCfFlat()">
+            <label class="lbl" for="cfWaf">Add Standalone AWS WAF ($5 ACL + 10 rules + $0.60/M reqs) to PAYG?</label>
+            <select id="cfWaf" class="input" onchange="calcCfFlat()">
+              <option value="1">Yes — Include WAF + Route 53 ($0.50 zone + queries)</option>
+              <option value="0">No — Bare CDN only (no WAF)</option>
+            </select>
+          </div>
+          <div class="card">
+            <div class="lbl">Monthly Amazon CloudFront Cost: Flat-Rate vs PAYG</div>
+            <div id="cfOut" class="metrics"></div>
+          </div>
+        </div>
+        <script>
+        function calcCfFlat(){
+          const gb = Math.max(0, Number(document.getElementById('cfGb').value)||0);
+          const reqM = Math.max(0, Number(document.getElementById('cfReqM').value)||0);
+          const addWaf = document.getElementById('cfWaf').value === '1';
+
+          const billGb = Math.max(0, gb - 1024);
+          let dto = 0;
+          const t1 = Math.min(billGb, 10240); dto += t1 * 0.085;
+          const t2 = Math.max(0, billGb - 10240); dto += t2 * 0.080;
+          const billReq = Math.max(0, reqM - 10);
+          const reqCost = billReq * 1.00;
+          const secAddon = addWaf ? (15 + reqM * 0.60 + 0.90) : 0;
+          const payg = dto + reqCost + secAddon;
+
+          let tierName = 'Free ($0/mo · 100 GB / 1M reqs)';
+          let flatCost = 0;
+          if (gb <= 100 && reqM <= 1) { tierName = 'Flat-Rate Free (≤100 GB, ≤1M reqs)'; flatCost = 0; }
+          else if (gb <= 51200 && reqM <= 10) { tierName = 'Flat-Rate Pro (≤50 TB, ≤10M reqs + WAF/DNS)'; flatCost = 15; }
+          else if (gb <= 51200 && reqM <= 125) { tierName = 'Flat-Rate Business (≤50 TB, ≤125M reqs + WAF/DNS)'; flatCost = 200; }
+          else if (gb <= 51200 && reqM <= 500) { tierName = 'Flat-Rate Premium L1 (≤50 TB, ≤500M reqs + WAF/DNS)'; flatCost = 1000; }
+          else { tierName = 'Flat-Rate Premium L2+ (Enterprise custom)'; flatCost = 2000; }
+
+          const best = Math.min(payg, flatCost);
+          const save = Math.abs(payg - flatCost);
+          document.getElementById('cfOut').innerHTML = `
+            <div class="m-row ${flatCost===best?'good':''}"><span>${tierName}</span><strong>$${flatCost.toFixed(2)} /mo</strong></div>
+            <div class="m-row ${payg===best?'good':''}"><span>Pay-As-You-Go (1 TB free + $${dto.toFixed(2)} DTO + $${reqCost.toFixed(2)} req + $${secAddon.toFixed(2)} WAF/DNS)</span><strong>$${payg.toFixed(2)} /mo</strong></div>
+            <div class="m-row good"><span>Monthly Savings Picking ${flatCost<=payg?'Flat-Rate':'PAYG'} ($${(save*12).toFixed(0)}/yr)</span><strong>$${save.toFixed(2)} /mo</strong></div>
+          `;
+        }
+        window.addEventListener('DOMContentLoaded', calcCfFlat);
+        </script>
+        
+        <section class="cta-box">
+          <div>
+            <strong>Cut hidden AWS networking, NAT Gateway & CDN egress bills automatically:</strong>
+            <div style="color:var(--muted); font-size:0.88rem; margin-top:0.2rem;">Built by TuringTec · Zero SaaS lock-in · Instant access.</div>
+          </div>
+          <a class="btn btn-primary" href="https://github.com/gabhack/aws-finops-guard" target="_blank" rel="noopener">Get AWS FinOps Guard CLI + MCP (Free) →</a>
+        </section>
+        <section class="faq">
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-item"><h3>What is included in the $15/mo AWS CloudFront Flat-Rate Pro plan?</h3><p>It bundles 50 TB of data transfer out, 10 million HTTP/HTTPS requests, AWS WAF, DDoS protection, Bot Management, Route 53 DNS, CloudWatch Logs ingestion, TLS certificates, Edge Functions, and S3 storage credits — with zero surprise overage charges.</p></div><div class="faq-item"><h3>When is Pay-As-You-Go cheaper than CloudFront Flat-Rate?</h3><p>If your traffic stays inside the permanent AWS Free Tier (1 TB data transfer out + 10M requests/month) and you don't need bundled WAF/Bot Management, PAYG costs $0/mo. Above ~1.2 TB/mo (or any site needing WAF), Flat-Rate Pro ($15/mo) destroys PAYG on price.</p></div><div class="faq-item"><h3>Do blocked DDoS or bot requests count against CloudFront Flat-Rate allowances?</h3><p>No. A key benefit of Flat-Rate plans is that malicious traffic blocked by WAF or DDoS rules never consumes your monthly data transfer or request allowance.</p></div>
+        </section>
+        <div style="margin-top:1.2rem; font-size:0.86rem; color:var(--muted);">More free AWS &amp; AI tools: <a href="../aws-iam-policy-auditor/">IAM Policy Auditor</a> · <a href="../aws-bedrock-llm-cost-calculator/">Bedrock & LLM Cost Calc</a> · <a href="../aws-eventbridge-cron-builder/">EventBridge Cron Builder</a> · <a href="../aws-fargate-ecs-cost-calculator/">ECS Fargate Cost Calc</a> · <a href="../aws-dynamodb-cost-calculator/">DynamoDB Cost Calc</a> · <a href="../terraform-aws-finops-linter/">Terraform FinOps Linter</a> · <a href="../aws-lambda-cost-calculator/">Lambda Cost Calc</a> · <a href="../aws-s3-storage-cost-calculator/">S3 Storage Calc</a> · <a href="../aws-api-gateway-vs-alb-calculator/">API GW vs ALB Calc</a> · <a href="../aws-cloudwatch-logs-cost-calculator/">CloudWatch Logs Calc</a> · <a href="../aws-aurora-serverless-vs-rds-calculator/">Aurora v2 vs RDS Calc</a> · <a href="../aws-vpc-cidr-subnet-calculator/">VPC CIDR Subnet Calc</a> · <a href="../aws-nat-gateway-vs-vpc-endpoint-calculator/">NAT GW vs Endpoint Calc</a> · <a href="../aws-sqs-sns-eventbridge-cost-calculator/">SQS vs SNS vs EB Calc</a> · <a href="../aws-ec2-savings-plan-spot-calculator/">EC2 Savings & Spot Calc</a> · <a href="../aws-ebs-gp2-vs-gp3-vs-io2-calculator/">EBS gp2 vs gp3 vs io2</a> · <a href="../aws-cloudfront-vs-s3-egress-calculator/">CloudFront vs S3 Egress</a> · <a href="../aws-step-functions-standard-vs-express-calculator/">Step Functions Standard vs Express</a> · <a href="../aws-eks-vs-ecs-fargate-cost-calculator/">EKS vs ECS Fargate</a> · <a href="../aws-secrets-manager-vs-ssm-parameter-store-calculator/">Secrets Manager vs SSM</a> · <a href="../aws-bedrock-rag-vector-store-cost-calculator/">Bedrock RAG Vector Store</a> · <a href="../aws-elasticache-valkey-vs-redis-calculator/">ElastiCache Valkey vs Redis</a> · <a href="../aws-transit-gateway-vs-vpc-peering-calculator/">Transit Gateway vs VPC Peering</a> · <a href="../aws-waf-vs-shield-advanced-cost-calculator/">AWS WAF vs Shield Advanced</a> · <a href="../aws-rds-extended-support-cost-calculator/">RDS Extended Support</a> · <a href="../aws-kinesis-vs-msk-serverless-cost-calculator/">Kinesis vs MSK Serverless</a> · <a href="../aws-redshift-serverless-vs-athena-calculator/">Redshift Serverless vs Athena</a> · <a href="../aws-ebs-snapshots-standard-vs-archive-calculator/">EBS Snapshots vs Archive</a> · <a href="../aws-aurora-dsql-vs-serverless-vs-dynamodb-calculator/">Aurora DSQL vs Serverless</a> · <a href="../aws-app-runner-vs-ecs-fargate-calculator/">App Runner vs ECS Fargate</a> · <a href="../aws-cognito-pricing-calculator/">Cognito Lite/Essentials/Plus</a> · <a href="../aws-glue-vs-emr-serverless-calculator/">AWS Glue vs EMR Serverless</a> · <a href="../aws-cloudtrail-and-guardduty-cost-calculator/">CloudTrail & GuardDuty</a> · <a href="../aws-s3-express-one-zone-vs-standard-calculator/">S3 Express One Zone vs Standard</a> · <a href="../aws-route53-pricing-calculator/">Route 53 DNS & Health Checks</a> · <a href="../aws-ses-vs-sendgrid-vs-resend-calculator/">Amazon SES vs SendGrid vs Resend</a> · <a href="../aws-efs-standard-vs-ia-elastic-calculator/">EFS Standard vs IA & Elastic</a> · <a href="../mcp-server-ai-agent-roi-cost-calculator/">MCP Server & AI Agent ROI</a> · <a href="../aws-serverless-vs-ec2-tco-calculator/">Serverless vs EC2 TCO</a> · <a href="../aws-ebs-adaptive-volumes-vs-gp3-calculator/">EBS Adaptive vs gp3 (re:Invent 2026)</a> · <a href="../aws-bedrock-gateway-routing-budget-calculator/">Bedrock Gateway Routing (2026)</a> · <a href="../aws-gpu-llm-inference-vs-bedrock-api-calculator/">Self-Hosted GPU vs LLM API</a> · <a href="../aws-security-hub-inspector-macie-cost-calculator/">Security Hub + Inspector + Macie</a> · <a href="../aws-data-transfer-cross-az-egress-calculator/">Data Transfer & Cross-AZ</a> · <a href="../aws-s3-glacier-retrieval-early-deletion-calculator/">S3 Glacier Hidden Fees</a> · <a href="../aws-bedrock-agentcore-vs-lambda-mcp-calculator/">Bedrock AgentCore vs Lambda MCP</a> · <a href="../aws-vpc-lattice-vs-transit-gateway-privatelink-calculator/">VPC Lattice vs TGW vs PrivateLink</a> · <a href="../aws-dynamodb-global-tables-vs-aurora-global-calculator/">DynamoDB Global vs Aurora Global</a> · <a href="../aws-eks-auto-mode-vs-karpenter-fargate-calculator/">EKS Auto Mode vs Karpenter vs Fargate</a> · <a href="../aws-kms-s3-bucket-keys-vs-cloudhsm-calculator/">KMS vs S3 Bucket Keys vs CloudHSM</a> · <a href="../ai-subscription-vs-api-prompt-caching-roi-calculator/">AI Subscription vs API + Cache</a> · <a href="../aws-s3-tables-iceberg-vs-standard-athena-calculator/">S3 Tables (Iceberg) vs Athena</a> · <a href="../aws-eventbridge-pipes-vs-lambda-sqs-cost-calculator/">EventBridge Pipes vs Lambda SQS</a> · <a href="../aws-cloudfront-functions-vs-lambda-edge-calculator/">CloudFront Functions vs Lambda@Edge</a> · <a href="../aws-bedrock-batch-vs-prompt-caching-calculator/">Bedrock Batch vs Prompt Caching</a> · <a href="../aws-rds-proxy-vs-pgbouncer-cost-calculator/">RDS Proxy vs PgBouncer</a> · <a href="../aws-bedrock-guardrails-cost-calculator/">Bedrock Guardrails Cost</a> · <a href="../aws-amp-prometheus-vs-cloudwatch-metrics-calculator/">AMP Prometheus vs CloudWatch</a> · <a href="../aws-dynamodb-streams-vs-kinesis-cdc-calculator/">DynamoDB Streams vs Kinesis CDC</a> · <a href="../aws-global-accelerator-vs-cloudfront-calculator/">Global Accelerator vs CloudFront</a> · <a href="../aws-step-functions-distributed-map-vs-batch-calculator/">Step Functions Map vs AWS Batch</a> · <a href="../aws-opensearch-serverless-vs-managed-ec2-calculator/">OpenSearch Serverless vs EC2</a> · <a href="../aws-network-firewall-vs-nat-gateway-calculator/">Network Firewall + NAT Waiver</a> · <a href="../aws-lambda-snapstart-python-dotnet-cost-calculator/">Lambda SnapStart Python/.NET</a> · <a href="../aws-s3-intelligent-tiering-128kb-breakeven-calculator/">S3 Intelligent-Tiering 128KB Calc</a> · <a href="../aws-datasync-vs-transfer-family-sftp-calculator/">DataSync vs Transfer Family SFTP</a> · <a href="../aws-cloudwatch-custom-metrics-alarms-calculator/">CloudWatch Metrics & Alarms</a> · <a href="../aws-alb-vs-nlb-vs-gwlb-lcu-cost-calculator/">ALB vs NLB vs GWLB LCU</a> · <a href="../aws-ecr-vs-docker-hub-vs-ghcr-cost-calculator/">ECR vs Docker Hub vs GHCR</a> · <a href="../aws-sagemaker-vs-ec2-gpu-vs-bedrock-finetuning-calculator/">SageMaker vs EC2 GPU vs Bedrock</a> · <a href="../aws-dynamodb-vs-aurora-serverless-v2-vs-documentdb-calculator/">DynamoDB vs Aurora v2 vs DocumentDB</a> · <a href="../aws-waf-2026-vs-2027-resource-pricing-calculator/">AWS WAF 2026 vs Feb 2027</a> · <a href="../aws-bedrock-agentcore-vs-self-hosted-mcp-n8n-calculator/">AgentCore vs MCP Python vs n8n</a> · <a href="../aws-backup-vs-ebs-snapshots-vs-glacier-deep-archive-calculator/">AWS Backup vs EBS Snapshots vs Glacier</a> · <a href="../aws-direct-connect-vs-site-to-site-vpn-vs-cloud-wan-calculator/">Direct Connect vs VPN vs Cloud WAN</a> · <a href="../aws-dms-serverless-vs-instance-replication-calculator/">DMS Serverless vs Instance</a> · <a href="../aws-fsx-lustre-vs-fsx-ontap-vs-efs-calculator/">FSx Lustre vs ONTAP vs EFS</a> · <a href="../aws-emr-ec2-vs-emr-serverless-vs-glue-flex-calculator/">EMR EC2 vs Serverless vs Glue Flex</a> · <a href="../aws-codebuild-vs-github-actions-runners-calculator/">CodeBuild vs GitHub Actions</a> · <a href="../hcp-terraform-rum-vs-spacelift-vs-opentofu-calculator/">HCP Terraform RUM vs Spacelift vs OpenTofu</a> · <a href="../datadog-vs-aws-cloudwatch-vs-grafana-cloud-cost-calculator/">Datadog vs CloudWatch vs Grafana</a> · <a href="../aws-cognito-vs-auth0-vs-clerk-mau-pricing-calculator/">Cognito vs Auth0 vs Clerk MAU</a> · <a href="../aws-s3-vs-cloudflare-r2-vs-backblaze-b2-egress-calculator/">S3 vs Cloudflare R2 vs Backblaze B2</a> · <a href="../supabase-pro-vs-neon-postgres-vs-aws-rds-calculator/">Supabase vs Neon vs AWS RDS</a> · <a href="../vercel-pro-vs-cloudflare-workers-vs-aws-amplify-calculator/">Vercel vs Cloudflare vs Amplify</a> · <a href="../upstash-redis-vs-aws-elasticache-valkey-serverless-calculator/">Upstash Redis vs Valkey Serverless</a> · <a href="../llm-api-dec-2026-openai-claude-gemini-nova-calculator/">Dec 2026 LLM API Pricing</a> · <a href="../aws-lightsail-vs-ec2-t4g-vs-hetzner-digitalocean-calculator/">Lightsail vs EC2 t4g vs Hetzner vs DO</a> · <a href="../pinecone-vs-qdrant-vs-pgvector-opensearch-serverless-calculator/">Pinecone vs Qdrant vs pgvector vs OpenSearch</a> · <a href="../posthog-vs-mixpanel-vs-amplitude-pricing-calculator/">PostHog vs Mixpanel vs Amplitude</a> · <a href="../temporal-cloud-vs-aws-step-functions-calculator/">Temporal Cloud vs Step Functions</a> · <a href="../sentry-vs-datadog-apm-vs-better-stack-calculator/">Sentry vs Datadog APM vs Better Stack</a> · <a href="../stripe-vs-paddle-vs-polar-sh-lemon-squeezy-fees-calculator/">Stripe vs Paddle vs Polar.sh vs LS</a> · <a href="../snowflake-vs-bigquery-vs-databricks-sql-serverless-calculator/">Snowflake vs BigQuery vs Databricks SQL</a> · <a href="../langsmith-vs-helicone-vs-braintrust-llm-observability-calculator/">LangSmith vs Helicone vs Braintrust</a> · <a href="../confluent-cloud-vs-aws-msk-serverless-vs-redpanda-serverless-calculator/">Confluent vs MSK vs Redpanda</a> · <a href="../clickhouse-cloud-vs-snowflake-vs-aws-opensearch-olap-calculator/">ClickHouse vs Snowflake vs OpenSearch</a> · <a href="../runpod-vs-modal-vs-lambda-labs-vs-aws-sagemaker-gpu-calculator/">RunPod vs Modal vs Lambda vs AWS GPU</a> · <a href="../render-vs-railway-vs-fly-io-vs-aws-ecs-fargate-calculator/">Render vs Railway vs Fly.io vs AWS ECS</a></div>
+        
+    <section class="growth-strip" aria-label="Free AWS FinOps Checklist and B2B Team Options">
+      <div class="lead-card">
+        <div>
+          <span class="badge">FREE FINOPS CHECKLIST · NEW TOOLS ALERTS</span>
+          <h2>Get Free AWS FinOps 40% Savings Checklist &amp; New Tools Alerts</h2>
+          <p>Receive our 2026–2027 AWS cost-reduction playbook (EBS gp3, Graviton, NAT Gateway, Bedrock Prompt Caching) plus instant alerts when we release new free browser tools. $0 forever, unsubscribe anytime.</p>
+        </div>
+        <form class="lead-form" action="https://gabbler407.gumroad.com/subscribe" method="get" target="_blank" rel="noopener" data-ga-subscribe="1">
+          <input type="hidden" name="utm_source" value="aws-cloud-tools" />
+          <input type="hidden" name="utm_medium" value="lead-magnet" />
+          <input type="hidden" name="utm_campaign" value="finops-40-checklist" />
+          <input class="input" type="email" name="email" placeholder="architect@company.com" aria-label="Your work or personal email" />
+          <button class="btn btn-emerald" type="submit">Get Free Checklist →</button>
+        </form>
+      </div>
+      <div class="b2b-card">
+        <div>
+          <span class="badge">SHIFT-LEFT FINOPS · PAPERBACKS &amp; B2B AUDIT</span>
+          <h2>Stop AWS Waste Automatically — GitHub Action, Books &amp; Team Kits</h2>
+          <p>Run our free GitHub Action &amp; MCP Server (<code>aws-finops-guard</code>), grab the bestselling <strong>MCP &amp; AI Agents Paperback</strong>, or license our FinOps &amp; CloudCert Vault Kits for your team.</p>
+        </div>
+        <div class="btn-row" style="margin-top:0;">
+          <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=aws-cloud-tools&amp;utm_medium=b2b-card&amp;utm_campaign=gumroad-kits" target="_blank" rel="noopener">Pro Vault ($19.99) →</a>
+          <a class="btn" href="https://www.amazon.com/dp/B0HVHRX4YP" target="_blank" rel="noopener">MCP Paperback (Amazon)</a>
+          <a class="btn" href="https://turingagentes.com/?utm_source=aws-cloud-tools&amp;utm_medium=b2b-card&amp;utm_campaign=finops-audit" target="_blank" rel="noopener">TuringAgentes B2B</a>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div>© 2026 TuringTec · 100% Client-Side Browser Tools (Zero Cloud Credentials Uploaded) · Updated 2026-12-23</div>
+      <div>
+        <a href="https://gabrielnino.com/libros/" target="_blank" rel="noopener">42 Cloud &amp; AI Books (Paperback/Kindle)</a> ·
+        <a href="https://github.com/gabhack/aws-finops-guard" target="_blank" rel="noopener">AWS FinOps Guard Action + MCP</a> ·
+        <a href="https://gabrielnino.com/cloudcert-lab/" target="_blank" rel="noopener">CloudCert Lab (16 Certs · 4,220 Qs)</a> ·
+        <a href="https://turingagentes.com/" target="_blank" rel="noopener">TuringAgentes.com</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stripe vs Paddle vs Polar.sh vs Lemon Squeezy Fees Calculator (2026–2027 MoR Shutdown)</title>
+  <meta name="description" content="Calculate exact SaaS payment & Merchant of Record fees across Stripe (+ Intl/Tax/Billing), Paddle (5%+$0.50), Polar.sh tiered plans (Starter/Pro/Growth/Scale), and Lemon Squeezy (retiring Mar 31, 2027)." />
+  <link rel="canonical" href="https://gabrielnino.com/aws-cloud-tools/tools/stripe-vs-paddle-vs-polar-sh-lemon-squeezy-fees-calculator/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Stripe vs Paddle vs Polar.sh vs Lemon Squeezy Fees Calculator (2026–2027 MoR Shutdown)" />
+  <meta property="og:description" content="Calculate exact SaaS payment & Merchant of Record fees across Stripe (+ Intl/Tax/Billing), Paddle (5%+$0.50), Polar.sh tiered plans (Starter/Pro/Growth/Scale), and Lemon Squeezy (retiring Mar 31, 2027)." />
+  <meta property="og:url" content="https://gabrielnino.com/aws-cloud-tools/tools/stripe-vs-paddle-vs-polar-sh-lemon-squeezy-fees-calculator/" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Stripe vs Paddle vs Polar.sh vs Lemon Squeezy Fees Calculator", "url": "https://gabrielnino.com/aws-cloud-tools/tools/stripe-vs-paddle-vs-polar-sh-lemon-squeezy-fees-calculator/", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any (Browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When does Lemon Squeezy stop processing payments?", "acceptedAnswer": {"@type": "Answer", "text": "Following its acquisition by Stripe, Lemon Squeezy announced a wind-down halting all payment processing on March 31, 2027. SaaS and digital product founders are actively migrating to Polar.sh, Paddle, or Stripe Managed Payments."}}, {"@type": "Question", "name": "Why is Stripe's real effective fee often 5%\u20137% instead of 2.9% + $0.30?", "acceptedAnswer": {"@type": "Answer", "text": "Stripe's headline 2.9% + $0.30 applies only to domestic US cards. Adding international cards (+1.5%), currency conversion (+1.0%), Stripe Billing (~0.7%), and Stripe Tax (~$0.50/txn or 0.5%) quickly pushes global SaaS effective fees near 5%\u20137%+ while leaving tax registration liability with you."}}, {"@type": "Question", "name": "When do Polar.sh paid tiers beat Paddle's flat 5% + $0.50?", "acceptedAnswer": {"@type": "Answer", "text": "Polar.sh Starter is 5% + $0.50 ($0/mo), matching Paddle's base rate. Once monthly revenue crosses ~$1,700/mo, Polar Pro ($20/mo + 3.8% + $0.40) beats flat 5% + $0.50; Growth ($100/mo + 3.6% + $0.35) and Scale ($400/mo + 3.4% + $0.30) save thousands per year at higher MRR."}}]}]}</script>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8NYSKT483"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Y8NYSKT483');
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if(!a) return;
+    var h = a.getAttribute('href') || '';
+    if(h.includes('gumroad.com/subscribe') || h.includes('gumroad.com/follow')) gtag('event', 'click_email_subscribe', {link_url: h});
+    else if(h.includes('gumroad.com')) gtag('event', 'click_gumroad_checkout', {link_url: h});
+    else if(h.includes('turingagentes.com') || h.includes('mailto:gabriel@turingagentes.com')) gtag('event', 'click_b2b_team', {link_url: h});
+    else if(h.includes('cloudcert-lab')) gtag('event', 'click_cloudcert_lab', {link_url: h});
+    else if(h.includes('amazon.com')) gtag('event', 'click_kdp_book', {link_url: h});
+  });
+  document.addEventListener('submit', function(e){
+    var f = e.target;
+    if(f && f.dataset && f.dataset.gaSubscribe) gtag('event', 'click_email_subscribe', {link_url: f.action || 'gumroad_subscribe_form'});
+  });
+</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../">
+        <span class="brand-mark">AC</span>
+        <span>AWS Cloud &amp; AI DevTools</span>
+      </a>
+      <nav class="nav">
+        <a href="../../">All 100 Tools</a>
+        <a href="https://gabhack.github.io/cloudcert-lab/" target="_blank" rel="noopener">CloudCert Lab</a>
+        <a href="https://gabhack.github.io/turingtec-agent-studio/" target="_blank" rel="noopener">AI Agent Studio</a>
+        <a href="https://turingagentes.com/?utm_source=aws-cloud-tools&amp;utm_medium=nav" target="_blank" rel="noopener">Live AI Agents</a>
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=aws-cloud-tools&amp;utm_medium=nav" target="_blank" rel="noopener">Pro Vault 4,220 Qs ($19.99)</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    
+        <div style="font-size:0.84rem; color:var(--muted); margin-top:0.5rem;"><a href="../../">All 100 Tools</a> / Stripe vs Paddle vs Polar.sh vs LS</div>
+        <section class="hero" style="padding-top:0.8rem;">
+          <span class="badge">SAAS BILLING & MOR · 2027 MIGRATION</span>
+          <h1>Stripe vs Paddle vs Polar.sh vs Lemon Squeezy Fees Calculator</h1>
+          <p class="lead">With Lemon Squeezy shutting down payment processing on March 31, 2027, compare true net take-home revenue after international card surcharges, FX conversion, Stripe Tax, and Polar.sh tiered MoR plans.</p>
+        </section>
+        
+        <div class="tool-grid">
+          <div class="card">
+            <label class="lbl" for="morMrr">Monthly Gross SaaS Revenue (USD)</label>
+            <input id="morMrr" type="number" class="input" value="10000" min="100" step="1000" oninput="calcMOR()">
+            <label class="lbl" for="morTicket">Average Order / Subscription Ticket (USD)</label>
+            <input id="morTicket" type="number" class="input" value="29" min="5" step="5" oninput="calcMOR()">
+            <label class="lbl" for="morIntl">International (Non-US) Customer Share (%)</label>
+            <input id="morIntl" type="number" class="input" value="50" min="0" max="100" step="10" oninput="calcMOR()">
+            <label class="lbl" for="morPolarTier">Polar.sh Plan Tier</label>
+            <select id="morPolarTier" class="input" onchange="calcMOR()">
+              <option value="auto" selected>Auto-select cheapest Polar.sh tier</option>
+              <option value="starter">Starter ($0/mo · 5.0% + $0.50)</option>
+              <option value="pro">Pro ($20/mo · 3.8% + $0.40)</option>
+              <option value="growth">Growth ($100/mo · 3.6% + $0.35)</option>
+              <option value="scale">Scale ($400/mo · 3.4% + $0.30)</option>
+            </select>
+          </div>
+          <div class="card">
+            <div class="lbl">Monthly Payment &amp; MoR Fee Comparison (2026–2027)</div>
+            <div id="morOut" class="metrics"></div>
+          </div>
+        </div>
+        <script>
+        function calcMOR(){
+          const mrr = Math.max(100, Number(document.getElementById('morMrr').value)||100);
+          const ticket = Math.max(5, Number(document.getElementById('morTicket').value)||5);
+          const intl = Math.min(1, Math.max(0, (Number(document.getElementById('morIntl').value)||0) / 100));
+          const tier = document.getElementById('morPolarTier').value;
+          const txns = mrr / ticket;
+
+          // Stripe (you are MoR): 2.9%+$0.30 + intl 1.5% + FX 1.0%*0.5 + Billing 0.7% + Tax 0.5%
+          const stripeFee = mrr * (0.029 + intl * 0.020 + 0.007 + 0.005) + txns * 0.30;
+          // Paddle (MoR): flat 5.0% + $0.50
+          const paddleFee = mrr * 0.05 + txns * 0.50;
+          // Lemon Squeezy (retiring Mar 31, 2027): 5% + $0.50 + 1.5% intl + 0.5% sub
+          const lsFee = mrr * (0.05 + intl * 0.015 + 0.005) + txns * 0.50;
+
+          const pPlans = {
+            starter: { base: 0, pct: 0.05, fix: 0.50, label: 'Starter' },
+            pro: { base: 20, pct: 0.038, fix: 0.40, label: 'Pro' },
+            growth: { base: 100, pct: 0.036, fix: 0.35, label: 'Growth' },
+            scale: { base: 400, pct: 0.034, fix: 0.30, label: 'Scale' }
+          };
+          const polarCost = p => p.base + mrr * (p.pct + intl * 0.015) + txns * p.fix;
+          let pickedKey = tier;
+          if(tier === 'auto'){
+            pickedKey = Object.keys(pPlans).reduce((a,b) => polarCost(pPlans[a]) <= polarCost(pPlans[b]) ? a : b);
+          }
+          const polarFee = polarCost(pPlans[pickedKey]);
+
+          const best = Math.min(stripeFee, paddleFee, polarFee);
+          const saveYr = Math.max(0, lsFee - best) * 12;
+          document.getElementById('morOut').innerHTML = `
+            <div class="m-row ${stripeFee===best?'good':''}"><span>Stripe + Billing + Tax (you file taxes · ${(stripeFee/mrr*100).toFixed(2)}%)</span><strong>$${stripeFee.toFixed(2)} /mo</strong></div>
+            <div class="m-row ${polarFee===best?'good':''}"><span>Polar.sh ${pPlans[pickedKey].label} MoR (global tax handled · ${(polarFee/mrr*100).toFixed(2)}%)</span><strong>$${polarFee.toFixed(2)} /mo</strong></div>
+            <div class="m-row ${paddleFee===best?'good':''}"><span>Paddle MoR (flat 5%+$0.50 · ${(paddleFee/mrr*100).toFixed(2)}%)</span><strong>$${paddleFee.toFixed(2)} /mo</strong></div>
+            <div class="m-row"><span>Lemon Squeezy (retiring Mar 31, 2027 · ${(lsFee/mrr*100).toFixed(2)}%)</span><strong>$${lsFee.toFixed(2)} /mo</strong></div>
+            <div class="m-row good"><span>Est. Annual Savings Migrating Off Lemon Squeezy</span><strong>$${saveYr.toFixed(0)} /yr</strong></div>
+          `;
+        }
+        window.addEventListener('DOMContentLoaded', calcMOR);
+        </script>
+        
+        <section class="cta-box">
+          <div>
+            <strong>Building a global SaaS with AWS serverless infrastructure & automated billing?</strong>
+            <div style="color:var(--muted); font-size:0.88rem; margin-top:0.2rem;">Built by TuringTec · Zero SaaS lock-in · Instant access.</div>
+          </div>
+          <a class="btn btn-primary" href="https://github.com/gabhack/aws-ai-saas-terraform-starter" target="_blank" rel="noopener">Clone Free AWS AI SaaS Starter (MIT) →</a>
+        </section>
+        <section class="faq">
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-item"><h3>When does Lemon Squeezy stop processing payments?</h3><p>Following its acquisition by Stripe, Lemon Squeezy announced a wind-down halting all payment processing on March 31, 2027. SaaS and digital product founders are actively migrating to Polar.sh, Paddle, or Stripe Managed Payments.</p></div><div class="faq-item"><h3>Why is Stripe's real effective fee often 5%–7% instead of 2.9% + $0.30?</h3><p>Stripe's headline 2.9% + $0.30 applies only to domestic US cards. Adding international cards (+1.5%), currency conversion (+1.0%), Stripe Billing (~0.7%), and Stripe Tax (~$0.50/txn or 0.5%) quickly pushes global SaaS effective fees near 5%–7%+ while leaving tax registration liability with you.</p></div><div class="faq-item"><h3>When do Polar.sh paid tiers beat Paddle's flat 5% + $0.50?</h3><p>Polar.sh Starter is 5% + $0.50 ($0/mo), matching Paddle's base rate. Once monthly revenue crosses ~$1,700/mo, Polar Pro ($20/mo + 3.8% + $0.40) beats flat 5% + $0.50; Growth ($100/mo + 3.6% + $0.35) and Scale ($400/mo + 3.4% + $0.30) save thousands per year at higher MRR.</p></div>
+        </section>
+        <div style="margin-top:1.2rem; font-size:0.86rem; color:var(--muted);">More free AWS &amp; AI tools: <a href="../aws-iam-policy-auditor/">IAM Policy Auditor</a> · <a href="../aws-bedrock-llm-cost-calculator/">Bedrock & LLM Cost Calc</a> · <a href="../aws-eventbridge-cron-builder/">EventBridge Cron Builder</a> · <a href="../aws-fargate-ecs-cost-calculator/">ECS Fargate Cost Calc</a> · <a href="../aws-dynamodb-cost-calculator/">DynamoDB Cost Calc</a> · <a href="../terraform-aws-finops-linter/">Terraform FinOps Linter</a> · <a href="../aws-lambda-cost-calculator/">Lambda Cost Calc</a> · <a href="../aws-s3-storage-cost-calculator/">S3 Storage Calc</a> · <a href="../aws-api-gateway-vs-alb-calculator/">API GW vs ALB Calc</a> · <a href="../aws-cloudwatch-logs-cost-calculator/">CloudWatch Logs Calc</a> · <a href="../aws-aurora-serverless-vs-rds-calculator/">Aurora v2 vs RDS Calc</a> · <a href="../aws-vpc-cidr-subnet-calculator/">VPC CIDR Subnet Calc</a> · <a href="../aws-nat-gateway-vs-vpc-endpoint-calculator/">NAT GW vs Endpoint Calc</a> · <a href="../aws-sqs-sns-eventbridge-cost-calculator/">SQS vs SNS vs EB Calc</a> · <a href="../aws-ec2-savings-plan-spot-calculator/">EC2 Savings & Spot Calc</a> · <a href="../aws-ebs-gp2-vs-gp3-vs-io2-calculator/">EBS gp2 vs gp3 vs io2</a> · <a href="../aws-cloudfront-vs-s3-egress-calculator/">CloudFront vs S3 Egress</a> · <a href="../aws-step-functions-standard-vs-express-calculator/">Step Functions Standard vs Express</a> · <a href="../aws-eks-vs-ecs-fargate-cost-calculator/">EKS vs ECS Fargate</a> · <a href="../aws-secrets-manager-vs-ssm-parameter-store-calculator/">Secrets Manager vs SSM</a> · <a href="../aws-bedrock-rag-vector-store-cost-calculator/">Bedrock RAG Vector Store</a> · <a href="../aws-elasticache-valkey-vs-redis-calculator/">ElastiCache Valkey vs Redis</a> · <a href="../aws-transit-gateway-vs-vpc-peering-calculator/">Transit Gateway vs VPC Peering</a> · <a href="../aws-waf-vs-shield-advanced-cost-calculator/">AWS WAF vs Shield Advanced</a> · <a href="../aws-rds-extended-support-cost-calculator/">RDS Extended Support</a> · <a href="../aws-kinesis-vs-msk-serverless-cost-calculator/">Kinesis vs MSK Serverless</a> · <a href="../aws-redshift-serverless-vs-athena-calculator/">Redshift Serverless vs Athena</a> · <a href="../aws-ebs-snapshots-standard-vs-archive-calculator/">EBS Snapshots vs Archive</a> · <a href="../aws-aurora-dsql-vs-serverless-vs-dynamodb-calculator/">Aurora DSQL vs Serverless</a> · <a href="../aws-app-runner-vs-ecs-fargate-calculator/">App Runner vs ECS Fargate</a> · <a href="../aws-cognito-pricing-calculator/">Cognito Lite/Essentials/Plus</a> · <a href="../aws-glue-vs-emr-serverless-calculator/">AWS Glue vs EMR Serverless</a> · <a href="../aws-cloudtrail-and-guardduty-cost-calculator/">CloudTrail & GuardDuty</a> · <a href="../aws-s3-express-one-zone-vs-standard-calculator/">S3 Express One Zone vs Standard</a> · <a href="../aws-route53-pricing-calculator/">Route 53 DNS & Health Checks</a> · <a href="../aws-ses-vs-sendgrid-vs-resend-calculator/">Amazon SES vs SendGrid vs Resend</a> · <a href="../aws-efs-standard-vs-ia-elastic-calculator/">EFS Standard vs IA & Elastic</a> · <a href="../mcp-server-ai-agent-roi-cost-calculator/">MCP Server & AI Agent ROI</a> · <a href="../aws-serverless-vs-ec2-tco-calculator/">Serverless vs EC2 TCO</a> · <a href="../aws-ebs-adaptive-volumes-vs-gp3-calculator/">EBS Adaptive vs gp3 (re:Invent 2026)</a> · <a href="../aws-bedrock-gateway-routing-budget-calculator/">Bedrock Gateway Routing (2026)</a> · <a href="../aws-gpu-llm-inference-vs-bedrock-api-calculator/">Self-Hosted GPU vs LLM API</a> · <a href="../aws-security-hub-inspector-macie-cost-calculator/">Security Hub + Inspector + Macie</a> · <a href="../aws-data-transfer-cross-az-egress-calculator/">Data Transfer & Cross-AZ</a> · <a href="../aws-s3-glacier-retrieval-early-deletion-calculator/">S3 Glacier Hidden Fees</a> · <a href="../aws-bedrock-agentcore-vs-lambda-mcp-calculator/">Bedrock AgentCore vs Lambda MCP</a> · <a href="../aws-vpc-lattice-vs-transit-gateway-privatelink-calculator/">VPC Lattice vs TGW vs PrivateLink</a> · <a href="../aws-dynamodb-global-tables-vs-aurora-global-calculator/">DynamoDB Global vs Aurora Global</a> · <a href="../aws-eks-auto-mode-vs-karpenter-fargate-calculator/">EKS Auto Mode vs Karpenter vs Fargate</a> · <a href="../aws-kms-s3-bucket-keys-vs-cloudhsm-calculator/">KMS vs S3 Bucket Keys vs CloudHSM</a> · <a href="../ai-subscription-vs-api-prompt-caching-roi-calculator/">AI Subscription vs API + Cache</a> · <a href="../aws-s3-tables-iceberg-vs-standard-athena-calculator/">S3 Tables (Iceberg) vs Athena</a> · <a href="../aws-eventbridge-pipes-vs-lambda-sqs-cost-calculator/">EventBridge Pipes vs Lambda SQS</a> · <a href="../aws-cloudfront-functions-vs-lambda-edge-calculator/">CloudFront Functions vs Lambda@Edge</a> · <a href="../aws-bedrock-batch-vs-prompt-caching-calculator/">Bedrock Batch vs Prompt Caching</a> · <a href="../aws-rds-proxy-vs-pgbouncer-cost-calculator/">RDS Proxy vs PgBouncer</a> · <a href="../aws-bedrock-guardrails-cost-calculator/">Bedrock Guardrails Cost</a> · <a href="../aws-amp-prometheus-vs-cloudwatch-metrics-calculator/">AMP Prometheus vs CloudWatch</a> · <a href="../aws-dynamodb-streams-vs-kinesis-cdc-calculator/">DynamoDB Streams vs Kinesis CDC</a> · <a href="../aws-global-accelerator-vs-cloudfront-calculator/">Global Accelerator vs CloudFront</a> · <a href="../aws-step-functions-distributed-map-vs-batch-calculator/">Step Functions Map vs AWS Batch</a> · <a href="../aws-opensearch-serverless-vs-managed-ec2-calculator/">OpenSearch Serverless vs EC2</a> · <a href="../aws-network-firewall-vs-nat-gateway-calculator/">Network Firewall + NAT Waiver</a> · <a href="../aws-lambda-snapstart-python-dotnet-cost-calculator/">Lambda SnapStart Python/.NET</a> · <a href="../aws-s3-intelligent-tiering-128kb-breakeven-calculator/">S3 Intelligent-Tiering 128KB Calc</a> · <a href="../aws-datasync-vs-transfer-family-sftp-calculator/">DataSync vs Transfer Family SFTP</a> · <a href="../aws-cloudwatch-custom-metrics-alarms-calculator/">CloudWatch Metrics & Alarms</a> · <a href="../aws-alb-vs-nlb-vs-gwlb-lcu-cost-calculator/">ALB vs NLB vs GWLB LCU</a> · <a href="../aws-ecr-vs-docker-hub-vs-ghcr-cost-calculator/">ECR vs Docker Hub vs GHCR</a> · <a href="../aws-sagemaker-vs-ec2-gpu-vs-bedrock-finetuning-calculator/">SageMaker vs EC2 GPU vs Bedrock</a> · <a href="../aws-dynamodb-vs-aurora-serverless-v2-vs-documentdb-calculator/">DynamoDB vs Aurora v2 vs DocumentDB</a> · <a href="../aws-waf-2026-vs-2027-resource-pricing-calculator/">AWS WAF 2026 vs Feb 2027</a> · <a href="../aws-cloudfront-flat-rate-vs-payg-calculator/">CloudFront Flat-Rate vs PAYG</a> · <a href="../aws-bedrock-agentcore-vs-self-hosted-mcp-n8n-calculator/">AgentCore vs MCP Python vs n8n</a> · <a href="../aws-backup-vs-ebs-snapshots-vs-glacier-deep-archive-calculator/">AWS Backup vs EBS Snapshots vs Glacier</a> · <a href="../aws-direct-connect-vs-site-to-site-vpn-vs-cloud-wan-calculator/">Direct Connect vs VPN vs Cloud WAN</a> · <a href="../aws-dms-serverless-vs-instance-replication-calculator/">DMS Serverless vs Instance</a> · <a href="../aws-fsx-lustre-vs-fsx-ontap-vs-efs-calculator/">FSx Lustre vs ONTAP vs EFS</a> · <a href="../aws-emr-ec2-vs-emr-serverless-vs-glue-flex-calculator/">EMR EC2 vs Serverless vs Glue Flex</a> · <a href="../aws-codebuild-vs-github-actions-runners-calculator/">CodeBuild vs GitHub Actions</a> · <a href="../hcp-terraform-rum-vs-spacelift-vs-opentofu-calculator/">HCP Terraform RUM vs Spacelift vs OpenTofu</a> · <a href="../datadog-vs-aws-cloudwatch-vs-grafana-cloud-cost-calculator/">Datadog vs CloudWatch vs Grafana</a> · <a href="../aws-cognito-vs-auth0-vs-clerk-mau-pricing-calculator/">Cognito vs Auth0 vs Clerk MAU</a> · <a href="../aws-s3-vs-cloudflare-r2-vs-backblaze-b2-egress-calculator/">S3 vs Cloudflare R2 vs Backblaze B2</a> · <a href="../supabase-pro-vs-neon-postgres-vs-aws-rds-calculator/">Supabase vs Neon vs AWS RDS</a> · <a href="../vercel-pro-vs-cloudflare-workers-vs-aws-amplify-calculator/">Vercel vs Cloudflare vs Amplify</a> · <a href="../upstash-redis-vs-aws-elasticache-valkey-serverless-calculator/">Upstash Redis vs Valkey Serverless</a> · <a href="../llm-api-dec-2026-openai-claude-gemini-nova-calculator/">Dec 2026 LLM API Pricing</a> · <a href="../aws-lightsail-vs-ec2-t4g-vs-hetzner-digitalocean-calculator/">Lightsail vs EC2 t4g vs Hetzner vs DO</a> · <a href="../pinecone-vs-qdrant-vs-pgvector-opensearch-serverless-calculator/">Pinecone vs Qdrant vs pgvector vs OpenSearch</a> · <a href="../posthog-vs-mixpanel-vs-amplitude-pricing-calculator/">PostHog vs Mixpanel vs Amplitude</a> · <a href="../temporal-cloud-vs-aws-step-functions-calculator/">Temporal Cloud vs Step Functions</a> · <a href="../sentry-vs-datadog-apm-vs-better-stack-calculator/">Sentry vs Datadog APM vs Better Stack</a> · <a href="../snowflake-vs-bigquery-vs-databricks-sql-serverless-calculator/">Snowflake vs BigQuery vs Databricks SQL</a> · <a href="../langsmith-vs-helicone-vs-braintrust-llm-observability-calculator/">LangSmith vs Helicone vs Braintrust</a> · <a href="../confluent-cloud-vs-aws-msk-serverless-vs-redpanda-serverless-calculator/">Confluent vs MSK vs Redpanda</a> · <a href="../clickhouse-cloud-vs-snowflake-vs-aws-opensearch-olap-calculator/">ClickHouse vs Snowflake vs OpenSearch</a> · <a href="../runpod-vs-modal-vs-lambda-labs-vs-aws-sagemaker-gpu-calculator/">RunPod vs Modal vs Lambda vs AWS GPU</a> · <a href="../render-vs-railway-vs-fly-io-vs-aws-ecs-fargate-calculator/">Render vs Railway vs Fly.io vs AWS ECS</a></div>
+        
+    <section class="growth-strip" aria-label="Free AWS FinOps Checklist and B2B Team Options">
+      <div class="lead-card">
+        <div>
+          <span class="badge">FREE FINOPS CHECKLIST · NEW TOOLS ALERTS</span>
+          <h2>Get Free AWS FinOps 40% Savings Checklist &amp; New Tools Alerts</h2>
+          <p>Receive our 2026–2027 AWS cost-reduction playbook (EBS gp3, Graviton, NAT Gateway, Bedrock Prompt Caching) plus instant alerts when we release new free browser tools. $0 forever, unsubscribe anytime.</p>
+        </div>
+        <form class="lead-form" action="https://gabbler407.gumroad.com/subscribe" method="get" target="_blank" rel="noopener" data-ga-subscribe="1">
+          <input type="hidden" name="utm_source" value="aws-cloud-tools" />
+          <input type="hidden" name="utm_medium" value="lead-magnet" />
+          <input type="hidden" name="utm_campaign" value="finops-40-checklist" />
+          <input class="input" type="email" name="email" placeholder="architect@company.com" aria-label="Your work or personal email" />
+          <button class="btn btn-emerald" type="submit">Get Free Checklist →</button>
+        </form>
+      </div>
+      <div class="b2b-card">
+        <div>
+          <span class="badge">SHIFT-LEFT FINOPS · PAPERBACKS &amp; B2B AUDIT</span>
+          <h2>Stop AWS Waste Automatically — GitHub Action, Books &amp; Team Kits</h2>
+          <p>Run our free GitHub Action &amp; MCP Server (<code>aws-finops-guard</code>), grab the bestselling <strong>MCP &amp; AI Agents Paperback</strong>, or license our FinOps &amp; CloudCert Vault Kits for your team.</p>
+        </div>
+        <div class="btn-row" style="margin-top:0;">
+          <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=aws-cloud-tools&amp;utm_medium=b2b-card&amp;utm_campaign=gumroad-kits" target="_blank" rel="noopener">Pro Vault ($19.99) →</a>
+          <a class="btn" href="https://www.amazon.com/dp/B0HVHRX4YP" target="_blank" rel="noopener">MCP Paperback (Amazon)</a>
+          <a class="btn" href="https://turingagentes.com/?utm_source=aws-cloud-tools&amp;utm_medium=b2b-card&amp;utm_campaign=finops-audit" target="_blank" rel="noopener">TuringAgentes B2B</a>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div>© 2026 TuringTec · 100% Client-Side Browser Tools (Zero Cloud Credentials Uploaded) · Updated 2026-12-23</div>
+      <div>
+        <a href="https://gabrielnino.com/libros/" target="_blank" rel="noopener">42 Cloud &amp; AI Books (Paperback/Kindle)</a> ·
+        <a href="https://github.com/gabhack/aws-finops-guard" target="_blank" rel="noopener">AWS FinOps Guard Action + MCP</a> ·
+        <a href="https://gabrielnino.com/cloudcert-lab/" target="_blank" rel="noopener">CloudCert Lab (16 Certs · 4,220 Qs)</a> ·
+        <a href="https://turingagentes.com/" target="_blank" rel="noopener">TuringAgentes.com</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

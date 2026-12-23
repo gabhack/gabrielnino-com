@@ -2,270 +2,406 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-iam-policy-auditor/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-bedrock-llm-cost-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-eventbridge-cron-builder/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-fargate-ecs-cost-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-dynamodb-cost-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/terraform-aws-finops-linter/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-lambda-cost-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-s3-storage-cost-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-api-gateway-vs-alb-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-cloudwatch-logs-cost-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-aurora-serverless-vs-rds-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-vpc-cidr-subnet-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-nat-gateway-vs-vpc-endpoint-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-sqs-sns-eventbridge-cost-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-ec2-savings-plan-spot-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-ebs-gp2-vs-gp3-vs-io2-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-cloudfront-vs-s3-egress-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-step-functions-standard-vs-express-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-eks-vs-ecs-fargate-cost-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-secrets-manager-vs-ssm-parameter-store-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-bedrock-rag-vector-store-cost-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-elasticache-valkey-vs-redis-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-transit-gateway-vs-vpc-peering-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-waf-vs-shield-advanced-cost-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-rds-extended-support-cost-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-kinesis-vs-msk-serverless-cost-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-redshift-serverless-vs-athena-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-ebs-snapshots-standard-vs-archive-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-aurora-dsql-vs-serverless-vs-dynamodb-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-app-runner-vs-ecs-fargate-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-cognito-pricing-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-glue-vs-emr-serverless-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-cloudtrail-and-guardduty-cost-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-s3-express-one-zone-vs-standard-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-route53-pricing-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-ses-vs-sendgrid-vs-resend-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-efs-standard-vs-ia-elastic-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/mcp-server-ai-agent-roi-cost-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-serverless-vs-ec2-tco-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-ebs-adaptive-volumes-vs-gp3-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-bedrock-gateway-routing-budget-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-gpu-llm-inference-vs-bedrock-api-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-security-hub-inspector-macie-cost-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-data-transfer-cross-az-egress-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-s3-glacier-retrieval-early-deletion-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-bedrock-agentcore-vs-lambda-mcp-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-vpc-lattice-vs-transit-gateway-privatelink-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-dynamodb-global-tables-vs-aurora-global-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-eks-auto-mode-vs-karpenter-fargate-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-kms-s3-bucket-keys-vs-cloudhsm-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/ai-subscription-vs-api-prompt-caching-roi-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-s3-tables-iceberg-vs-standard-athena-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-eventbridge-pipes-vs-lambda-sqs-cost-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-cloudfront-functions-vs-lambda-edge-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-bedrock-batch-vs-prompt-caching-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-rds-proxy-vs-pgbouncer-cost-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-bedrock-guardrails-cost-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-amp-prometheus-vs-cloudwatch-metrics-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-dynamodb-streams-vs-kinesis-cdc-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-global-accelerator-vs-cloudfront-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-step-functions-distributed-map-vs-batch-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-opensearch-serverless-vs-managed-ec2-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-network-firewall-vs-nat-gateway-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-lambda-snapstart-python-dotnet-cost-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-s3-intelligent-tiering-128kb-breakeven-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-datasync-vs-transfer-family-sftp-calculator/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-cloudwatch-custom-metrics-alarms-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-alb-vs-nlb-vs-gwlb-lcu-cost-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-ecr-vs-docker-hub-vs-ghcr-cost-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-sagemaker-vs-ec2-gpu-vs-bedrock-finetuning-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-dynamodb-vs-aurora-serverless-v2-vs-documentdb-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-waf-2026-vs-2027-resource-pricing-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-cloudfront-flat-rate-vs-payg-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-bedrock-agentcore-vs-self-hosted-mcp-n8n-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-backup-vs-ebs-snapshots-vs-glacier-deep-archive-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-direct-connect-vs-site-to-site-vpn-vs-cloud-wan-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-dms-serverless-vs-instance-replication-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-fsx-lustre-vs-fsx-ontap-vs-efs-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-emr-ec2-vs-emr-serverless-vs-glue-flex-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-codebuild-vs-github-actions-runners-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/hcp-terraform-rum-vs-spacelift-vs-opentofu-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/datadog-vs-aws-cloudwatch-vs-grafana-cloud-cost-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-cognito-vs-auth0-vs-clerk-mau-pricing-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-s3-vs-cloudflare-r2-vs-backblaze-b2-egress-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/supabase-pro-vs-neon-postgres-vs-aws-rds-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/vercel-pro-vs-cloudflare-workers-vs-aws-amplify-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/upstash-redis-vs-aws-elasticache-valkey-serverless-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/llm-api-dec-2026-openai-claude-gemini-nova-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/aws-lightsail-vs-ec2-t4g-vs-hetzner-digitalocean-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/pinecone-vs-qdrant-vs-pgvector-opensearch-serverless-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/posthog-vs-mixpanel-vs-amplitude-pricing-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/temporal-cloud-vs-aws-step-functions-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/sentry-vs-datadog-apm-vs-better-stack-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/stripe-vs-paddle-vs-polar-sh-lemon-squeezy-fees-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/snowflake-vs-bigquery-vs-databricks-sql-serverless-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/langsmith-vs-helicone-vs-braintrust-llm-observability-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/confluent-cloud-vs-aws-msk-serverless-vs-redpanda-serverless-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/clickhouse-cloud-vs-snowflake-vs-aws-opensearch-olap-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/runpod-vs-modal-vs-lambda-labs-vs-aws-sagemaker-gpu-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/aws-cloud-tools/tools/render-vs-railway-vs-fly-io-vs-aws-ecs-fargate-calculator/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>

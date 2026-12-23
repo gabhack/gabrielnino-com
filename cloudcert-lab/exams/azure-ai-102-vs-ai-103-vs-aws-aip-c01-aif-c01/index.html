@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-density="comfortable">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Azure AI-102 (Retired) vs Azure AI-103 vs AWS AIP-C01 &amp; AIF-C01 (2026–2027) | CloudCert Lab</title>
+  <meta name="description" content="Microsoft retired Azure AI-102 on June 30, 2026 and replaced it with Azure AI-103 (AI Apps &amp; Agents). Compare AI-103 vs AWS AIP-C01 (GenAI Developer Pro) and AWS AIF-C01." />
+  <link rel="canonical" href="https://gabrielnino.com/cloudcert-lab/exams/azure-ai-102-vs-ai-103-vs-aws-aip-c01-aif-c01/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Azure AI-102 (Retired) vs Azure AI-103 vs AWS AIP-C01 &amp; AIF-C01 (2026–2027)" />
+  <meta property="og:description" content="Complete migration and multi-cloud comparison across Azure AI-103 (Microsoft Foundry Agents), AWS AIP-C01 (Amazon Bedrock Pro), and AWS AIF-C01." />
+  <meta property="og:url" content="https://gabrielnino.com/cloudcert-lab/exams/azure-ai-102-vs-ai-103-vs-aws-aip-c01-aif-c01/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <script src="https://gumroad.com/js/gumroad.js" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CloudCert Lab", "item": "https://gabrielnino.com/cloudcert-lab/"}, {"@type": "ListItem", "position": 2, "name": "Exam Guides", "item": "https://gabrielnino.com/cloudcert-lab/exams/"}, {"@type": "ListItem", "position": 3, "name": "Azure AI-102 vs AI-103 vs AWS AIP-C01 & AIF-C01", "item": "https://gabrielnino.com/cloudcert-lab/exams/azure-ai-102-vs-ai-103-vs-aws-aip-c01-aif-c01/"}]}, {"@type": "Article", "headline": "Azure AI-102 (Retired) vs Azure AI-103 vs AWS AIP-C01 & AIF-C01 (2026–2027)", "description": "Side-by-side AI engineering certification guide covering the retirement of Azure AI-102, the new Azure AI-103 agentic exam, AWS AIP-C01, and AWS AIF-C01.", "dateModified": "2026-12-18", "author": {"@type": "Organization", "name": "CloudCert Lab"}, "mainEntityOfPage": "https://gabrielnino.com/cloudcert-lab/exams/azure-ai-102-vs-ai-103-vs-aws-aip-c01-aif-c01/"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Did Microsoft retire Azure AI-102 in 2026?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Microsoft retired Exam AI-102 on June 30, 2026 and replaced it with Exam AI-103 (Developing AI Apps and Agents on Azure), shifting focus from legacy Cognitive Services to Azure AI Foundry, Python-first agentic workflows, and Azure AI Search RAG."}}, {"@type": "Question", "name": "How does Azure AI-103 compare to AWS AIP-C01 and AWS AIF-C01?", "acceptedAnswer": {"@type": "Answer", "text": "Azure AI-103 ($165, Associate) tests hands-on multi-agent and RAG engineering on Azure AI Foundry. AWS AIP-C01 ($300, Professional) tests senior production GenAI architecture on Amazon Bedrock, while AWS AIF-C01 ($100, Foundational) validates broad AI literacy and responsible AI concepts."}}]}]}</script>
+  <script>
+    (function () {
+      var t = localStorage.getItem("cloudcert_theme");
+      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8NYSKT483"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Y8NYSKT483');
+    document.addEventListener('click', function(e){
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if(!a) return;
+      var h = a.getAttribute('href') || '';
+      if(h.includes('gumroad.com')) gtag('event', 'click_gumroad_checkout', {link_url: h});
+      else if(h.includes('amazon.com')) gtag('event', 'click_kdp_book', {link_url: h});
+    });
+  </script>
+</head>
+<body class="has-sticky-cro">
+  <div class="accent-bar" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-group" href="../../" style="text-decoration:none; color:inherit;">
+        <div class="brand-mark">CC</div>
+        <div>
+          <div class="brand-title">CloudCert Lab</div>
+          <div class="brand-sub">AI Engineering · Azure AI-103 vs AWS AIP-C01 &amp; AIF-C01</div>
+        </div>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../../?exam=azure-ai-103&amp;mode=study">Free AI-103 Qs</a>
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=ai-102-vs-ai-103-vs-aws-aip-c01">Unlock 4,220 Qs ($19.99)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="exam-breadcrumb" aria-label="Breadcrumb">
+      <a href="../../">All 16 Cloud, AI &amp; Security Certs</a>
+      <span>/</span>
+      <a href="../">Exam Guides</a>
+      <span>/</span>
+      <span>Azure AI-102 vs AI-103 vs AWS AIP-C01 &amp; AIF-C01</span>
+    </nav>
+
+    <section class="card hero">
+      <div>
+        <span class="badge badge-brand">AI ENGINEER CERTIFICATIONS · 2026–2027</span>
+        <h1>Azure AI-102 (Retired) vs Azure AI-103 vs AWS AIP-C01 &amp; AIF-C01</h1>
+        <p><strong>BLUF:</strong> Microsoft retired <strong>AI-102</strong> on June 30, 2026—do not study legacy Cognitive Services dumps. Target <strong>Azure AI-103</strong> ($165) for hands-on <strong>Azure AI Foundry</strong> multi-agent &amp; Python RAG engineering, <strong>AWS AIP-C01</strong> ($300) for senior <strong>Amazon Bedrock</strong> GenAI architecture, or <strong>AWS AIF-C01</strong> ($100) for foundational AI literacy.</p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:0.55rem; min-width:235px;">
+        <a class="btn btn-primary" href="../../?exam=azure-ai-103&amp;mode=study">Practice Azure AI-103 Free →</a>
+        <a class="btn" href="https://www.amazon.com/dp/B0HV81FR33" target="_blank" rel="noopener">Azure AI-103 Book ($4.99 / KU $0) →</a>
+        <a class="btn btn-ghost" href="https://www.amazon.com/dp/B0HQXNM3VY" target="_blank" rel="noopener">AWS AIF-C01 Book ($2.99 / KU $0)</a>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:1.25rem; overflow-x:auto;">
+      <h2 style="margin:0 0 0.55rem; font-size:1.15rem;">AI Engineering Certification Matrix (2026–2027)</h2>
+      <table class="domain-table">
+        <thead>
+          <tr>
+            <th>Dimension</th>
+            <th>Azure AI-103 (Replaced AI-102)</th>
+            <th>AWS AIP-C01 (GenAI Pro)</th>
+            <th>AWS AIF-C01 (AI Practitioner)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Level &amp; Status</strong></td><td>Associate · <strong>Active (AI-102 retired Jun 2026)</strong></td><td>Professional · Active</td><td>Foundational · Active</td></tr>
+          <tr><td><strong>Exam Cost</strong></td><td><strong>$165 USD</strong> (free annual renewal)</td><td><strong>$300 USD</strong> (3-yr validity)</td><td><strong>$100 USD</strong> (+ 50% next-exam voucher)</td></tr>
+          <tr><td><strong>Core Stack</strong></td><td><strong>Azure AI Foundry</strong>, Multi-Agent SDK, Azure AI Search RAG</td><td><strong>Amazon Bedrock</strong>, Guardrails, Vector Stores, Prompt Caching</td><td>AI/ML fundamentals, Responsible AI, Bedrock/SageMaker use cases</td></tr>
+          <tr><td><strong>Technical Depth</strong></td><td>High (Python-first agent &amp; RAG engineering)</td><td>Very High (Production GenAI architecture &amp; FinOps)</td><td>Conceptual &amp; service matching</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="cro-paywall">
+      <span class="badge badge-brand">ALL 16 CERTIFICATIONS · 4,220 PRO SCENARIOS · $19.99 ONE-TIME</span>
+      <h3>Practice Azure AI-103, AWS AIP-C01, AWS AIF-C01 &amp; 13 More Certs in One Vault</h3>
+      <p style="margin:0; color:var(--muted); font-size:var(--fs-sm);">
+        Unlock 64 timed mock exams (4,220 scenarios) + Offline HTML Simulator ZIP + 16-Cert Master Cheat Sheets PDF for a single <strong>$19.99 USD</strong> payment.
+      </p>
+      <div style="display:flex; gap:0.65rem; flex-wrap:wrap; margin-top:0.9rem;">
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=ai-102-vs-ai-103-vs-aws-aip-c01">Unlock Pro Vault ($19.99 One-Time) →</a>
+        <a class="btn" href="https://gabrielnino.com/aws-cloud-tools/tools/aws-sagemaker-vs-ec2-gpu-vs-bedrock-finetuning-calculator/" target="_blank" rel="noopener">Free SageMaker vs EC2 GPU vs Bedrock Calculator →</a>
+      </div>
+    </section>
+
+    <footer class="seo-footer">
+      <div class="seo-footer-grid">
+        <div>
+          <h4>AI &amp; Agentic Exam Guides</h4>
+          <ul>
+            <li><a href="../azure-ai-103/">Microsoft Azure AI-103 Practice Exam</a></li>
+            <li><a href="../aws-aip-c01/">AWS AIP-C01 GenAI Pro Practice Exam</a></li>
+            <li><a href="../aws-aif-c01/">AWS AIF-C01 AI Practitioner Exam</a></li>
+            <li><a href="../claude-ccar-f-vs-azure-ai-103-vs-aws-aip-c01/">Claude CCAR-F vs Azure AI-103 vs AWS AIP-C01</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Free AWS &amp; AI FinOps Calculators (90 Live)</h4>
+          <ul>
+            <li><a href="https://gabrielnino.com/aws-cloud-tools/tools/aws-sagemaker-vs-ec2-gpu-vs-bedrock-finetuning-calculator/" target="_blank" rel="noopener">SageMaker vs EC2 GPU vs Bedrock Calculator</a></li>
+            <li><a href="https://gabrielnino.com/aws-cloud-tools/tools/aws-alb-vs-nlb-vs-gwlb-lcu-cost-calculator/" target="_blank" rel="noopener">AWS ALB vs NLB vs GWLB LCU Calculator</a></li>
+            <li><a href="https://gabrielnino.com/aws-cloud-tools/" target="_blank" rel="noopener">All 100 Free AWS &amp; AI DevTools →</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="seo-footer-bottom">
+        <span>© 2026 CloudCert Lab by TuringTec · Updated 2026-12-18</span>
+        <span><a href="../../">Simulator Home</a> · <a href="../">All Exam Guides</a></span>
+      </div>
+    </footer>
+  </main>
+
+  <div class="sticky-cro-bar" role="region" aria-label="Pro Vault offer">
+    <div class="sticky-cro-inner">
+      <span><strong>Upgrading from AI-102 to AI-103 or AWS AIP-C01?</strong> Unlock 4,220 Pro scenarios for $19.99 one-time.</span>
+      <a class="btn btn-primary btn-sm" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=sticky_bar&amp;utm_campaign=pro_vault_2026&amp;utm_content=ai-102-vs-ai-103-vs-aws-aip-c01">Unlock Pro Vault ($19.99) →</a>
+    </div>
+  </div>
+</body>
+</html>

@@ -6,8 +6,8 @@
 - Live Simulator (Español): https://gabrielnino.com/cloudcert-lab/es/
 - All Exam Guides Hub: https://gabrielnino.com/cloudcert-lab/exams/
 - Complete Single-File Knowledge Pack (llms-full.txt): https://gabrielnino.com/cloudcert-lab/llms-full.txt
-- AWS Cloud, FinOps & LLM DevTools (60 Free Calculators): https://gabrielnino.com/aws-cloud-tools/
-- TuringTec Agent Studio (B2B AI Agents & MCP Kits — EN / ES): https://turingagentes.com/studio/ | https://turingagentes.com/studio/es/
+- AWS Cloud, FinOps & LLM DevTools (100 Free Calculators): https://gabrielnino.com/aws-cloud-tools/
+- TuringTec Agent Studio (B2B AI Agents & MCP Kits — EN / ES): https://gabhack.github.io/turingtec-agent-studio/ | https://gabhack.github.io/turingtec-agent-studio/es/
 - Apify Cloud, FinOps & SEO MCP Server Suite (Open-Source MCPs): https://github.com/gabhack/apify-cloud-mcp-suite
 - Pro All-Access Vault ($19.99 one-time, 4,220 questions + offline ZIP + Cheat Sheets PDF): https://gabbler407.gumroad.com/l/cloudcert-lab-pro
 - Companion Amazon Kindle / Paperback Series (Free on Kindle Unlimited): https://www.amazon.com/author/gabrieln
@@ -70,6 +70,12 @@
 - [HashiCorp Terraform Associate (003 vs 004)](https://gabrielnino.com/cloudcert-lab/exams/hashicorp-terraform-003-vs-004/): Terraform v1.12, ephemeral values, write-only args & HCP Terraform Projects
 
 - [AWS DEA-C01 vs Google Cloud PDE (2026–2027)](https://gabrielnino.com/cloudcert-lab/exams/aws-dea-c01-vs-gcp-pde/): Glue/Redshift/Iceberg vs BigQuery/Dataflow ($150 vs $200)
+- [AWS CLF-C02 vs Azure AZ-900 vs GCP Cloud Digital Leader (2026–2027)](https://gabrielnino.com/cloudcert-lab/exams/aws-clf-c02-vs-azure-az-900-vs-gcp-cdl/): Foundational cloud cost ($99–$100), lifetime AZ-900 validity & AWS 50% voucher ROI
+- [Azure AI-102 (Retired) vs Azure AI-103 vs AWS AIP-C01 & AIF-C01](https://gabrielnino.com/cloudcert-lab/exams/azure-ai-102-vs-ai-103-vs-aws-aip-c01-aif-c01/): AI-102 retirement migration to Azure AI Foundry agents & Amazon Bedrock Pro
+- [CompTIA Security+ SY0-801 vs CySA+ CS0-004 vs AWS SCS-C03](https://gabrielnino.com/cloudcert-lab/exams/comptia-sy0-801-vs-cysa-cs0-004-vs-aws-scs-c03/): Exam costs ($439/$579 retake vs $300/$150 AWS voucher), CS0-003 Dec 22 retirement & SOC/Cloud Security roles
+- [Claude Certified Architect (CCAR-F) vs AWS AIP-C01](https://gabrielnino.com/cloudcert-lab/exams/claude-ccar-f-vs-aws-aip-c01/): $125 CPN portal / 720 pass / 18% MCP vs $300 AWS Bedrock Pro / 750 pass
+- [AWS MLA-C02 (GA Jan 14, 2027) vs SAA-C03 vs DVA-C03 vs DEA-C01](https://gabrielnino.com/cloudcert-lab/exams/aws-mla-c02-vs-saa-c03-dva-c03-dea-c01-2027/): 2027 salary ranges ($135k–$165k+ for MLA-C02), job volume & KDP prep books
+- [AWS CloudOps Engineer (SOA-C03) vs Solutions Architect (SAA-C03)](https://gabrielnino.com/cloudcert-lab/exams/aws-cloudops-soa-c03-vs-saa-c03/): $150 exam ($75 w/ voucher), 720 pass, Day-2 ops vs architecture design & salary ROI
 
 ## Official Udemy Practice Test Courses (260 Scenarios / 4 Full Exams Each · $12.99 Launch Deal)
 - [Microsoft Azure AI-901 Practice Exams on Udemy](https://www.udemy.com/course/microsoft-azure-ai-fundamentals-ai-901-practice-exams-2026-j/?couponCode=AI901DEC26&referralCode=D8A856261A80E97E9117)
@@ -93,3 +99,8 @@
 - [AWS Certified Machine Learning Engineer Associate (MLA-C01) Practice Tests](https://www.amazon.com/dp/B0HS1GKQSQ): Kindle Unlimited $0.00 · eBook $4.99 · Paperback $16.99
 - [AWS Certified Solutions Architect Associate (SAA-C03) Practice Tests](https://www.amazon.com/dp/B0HRVB8PZ3): Kindle Unlimited $0.00 · eBook $4.99 · Paperback $16.99
 - [AWS Certified Cloud Practitioner (CLF-C02) Practice Exams — 410 Questions](https://www.amazon.com/dp/B0HQ8ZT44Y): Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99
+- [FinOps Certified Practitioner (FOCP) + FOCUS 1.2 Guide (2027)](https://gabrielnino.com/cloudcert-lab/exams/finops-certified-practitioner-focus-1-2-guide-2027/): Inform-Optimize-Operate, BilledCost vs EffectiveCost, unit economics, 3 free FinOps exam scenarios & 100 free calculators.
+- [Microsoft Azure AZ-204 Retirement vs AI-200 & AI-103 Guide (2027)](https://gabrielnino.com/cloudcert-lab/exams/azure-az-204-retirement-vs-ai-200-ai-103-guide-2027/): 2027 Azure developer migration from AZ-204 into AI-200 & AI-103 (Microsoft Foundry, Hybrid RAG, Managed Identity & PTU).
+- [Microsoft Azure AZ-305 vs AWS SAP-C03 (2027 Architect Guide)](https://gabrielnino.com/cloudcert-lab/exams/azure-az-305-vs-aws-sap-c03/): Blueprint, $165k-$275k salary ROI, SCP vs RCP, Entra PIM & 3 free senior architect scenarios.
+- [Google Cloud PCSE vs AWS Security Specialty SCS-C03 (2027 Guide)](https://gabrielnino.com/cloudcert-lab/exams/gcp-pcse-vs-aws-scs-c03/): SCC Enterprise & VPC-SC vs Bedrock Guardrails, OCSF Security Lake, Cloud EKM/KMS XKS & 3 free scenarios.
+- [Kubernetes CKA vs CKAD vs CKS (2027 CNCF Guide)](https://gabrielnino.com/cloudcert-lab/exams/kubernetes-cka-vs-ckad-vs-cks-2027/): $445 exam cost + free retake, Troubleshooting 30%, Gateway API, PSA hardening & 3 scenarios.

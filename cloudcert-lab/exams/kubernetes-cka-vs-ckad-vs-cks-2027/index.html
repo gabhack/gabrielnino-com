@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-density="comfortable">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kubernetes CKA vs CKAD vs CKS (2027 CNCF Exam Cost $445, Passing Scores &amp; Blueprints) | CloudCert Lab</title>
+  <meta name="description" content="Complete 2027 CNCF Kubernetes certification comparison: CKA vs CKAD vs CKS ($445 exam cost with 1 free retake, 66%-67% pass bars, Gateway API, Helm/Kustomize, CKA prerequisite for CKS, and 3 free Kubernetes scenarios)." />
+  <link rel="canonical" href="https://gabrielnino.com/cloudcert-lab/exams/kubernetes-cka-vs-ckad-vs-cks-2027/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Kubernetes CKA vs CKAD vs CKS (2027 Cost $445, Difficulty &amp; Roadmap)" />
+  <meta property="og:description" content="Side-by-side CNCF CKA, CKAD, and CKS breakdown: $445 fee + free retake, Troubleshooting 30%, Gateway API, runtime hardening, and 3 free scenarios." />
+  <meta property="og:url" content="https://gabrielnino.com/cloudcert-lab/exams/kubernetes-cka-vs-ckad-vs-cks-2027/" />
+  <meta property="og:image" content="https://gabrielnino.com/cloudcert-lab/assets/og/aws-saa-c03.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kubernetes CKA vs CKAD vs CKS (2027 CNCF Roadmap &amp; Scenarios)" />
+  <meta name="twitter:description" content="Which $445 Kubernetes exam should you take first in 2027? Compare CKA, CKAD, and CKS + free AWS EKS cost calculator." />
+  <meta name="twitter:image" content="https://gabrielnino.com/cloudcert-lab/assets/og/aws-saa-c03.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <script src="https://gumroad.com/js/gumroad.js" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CloudCert Lab", "item": "https://gabrielnino.com/cloudcert-lab/"}, {"@type": "ListItem", "position": 2, "name": "Exam Guides", "item": "https://gabrielnino.com/cloudcert-lab/exams/"}, {"@type": "ListItem", "position": 3, "name": "Kubernetes CKA vs CKAD vs CKS (2027)", "item": "https://gabrielnino.com/cloudcert-lab/exams/kubernetes-cka-vs-ckad-vs-cks-2027/"}]}, {"@type": "Article", "headline": "Kubernetes CKA vs CKAD vs CKS (2027): CNCF $445 Exam Cost, Blueprint Changes & Career Order", "description": "Compare Certified Kubernetes Administrator (CKA), Application Developer (CKAD), and Security Specialist (CKS) for 2027 including the $445 price, 1 free retake, Gateway API, and 3 free exam scenarios.", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "CloudCert Lab"}, "mainEntityOfPage": "https://gabrielnino.com/cloudcert-lab/exams/kubernetes-cka-vs-ckad-vs-cks-2027/"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much do CKA, CKAD, and CKS cost in 2027?", "acceptedAnswer": {"@type": "Answer", "text": "All three CNCF Kubernetes exams (CKA, CKAD, and CKS) carry a standard list price of $445 USD, which includes 1 free retake within 12 months and 2 Killer.sh simulator sessions."}}, {"@type": "Question", "name": "Do I need CKA before taking CKS?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You must hold a valid, non-expired CKA (Certified Kubernetes Administrator) certification before you can sit for the CKS (Certified Kubernetes Security Specialist) exam. CKAD has no prerequisite."}}, {"@type": "Question", "name": "What are the passing scores and key blueprint differences between CKA, CKAD, and CKS?", "acceptedAnswer": {"@type": "Answer", "text": "CKA (66% pass) emphasizes cluster operations and 30% Troubleshooting (etcd, kubelet, Gateway API, Helm/Kustomize). CKAD (66% pass) has zero cluster troubleshooting and focuses on Pods, Services, ConfigMaps, and deployments. CKS (67% pass) focuses on cluster hardening, RBAC, runtime security (Falco/AppArmor), and supply chain signing."}}]}]}</script>
+  <script>(function(){var t=localStorage.getItem("cloudcert_theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);})();</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8NYSKT483"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-Y8NYSKT483');document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a)return;var h=a.getAttribute('href')||'';if(h.includes('gumroad.com'))gtag('event','click_gumroad_checkout',{link_url:h});else if(h.includes('amazon.com'))gtag('event','click_kdp_book',{link_url:h});else if(h.includes('udemy.com'))gtag('event','click_udemy_course',{link_url:h});});</script>
+</head>
+<body class="has-sticky-cro">
+  <div class="accent-bar" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-group" href="../../" style="text-decoration:none; color:inherit;">
+        <div class="brand-mark">CC</div>
+        <div>
+          <div class="brand-title">CloudCert Lab</div>
+          <div class="brand-sub">Kubernetes CKA vs CKAD vs CKS (2027 Guide)</div>
+        </div>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="https://gabrielnino.com/aws-cloud-tools/tools/aws-eks-auto-mode-vs-karpenter-fargate-calculator/" target="_blank" rel="noopener">Free EKS Cost Calc</a>
+        <a class="btn" href="../kubernetes-cka-vs-aws-saa-c03/">CKA vs AWS SAA-C03</a>
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=k8s-cka-ckad-cks-2027" rel="noopener">Unlock 4,220 Qs ($19.99)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="exam-breadcrumb" aria-label="Breadcrumb">
+      <a href="../../">All 16 Cloud, AI &amp; Security Certs</a><span>/</span><a href="../">Exam Guides</a><span>/</span><span>Kubernetes CKA vs CKAD vs CKS (2027)</span>
+    </nav>
+
+    <section class="card hero">
+      <div>
+        <span class="badge badge-brand">CNCF KUBERNETES · $445 EXAM FEE · 100% HANDS-ON TERMINAL</span>
+        <h1>Kubernetes CKA vs CKAD vs CKS: 2027 Cost ($445), Blueprint Changes &amp; Best Order</h1>
+        <p><strong>BLUF:</strong> All three CNCF Kubernetes exams are 100% hands-on terminal exams costing <strong>$445 USD</strong> (120 min, 1 free retake, valid 2 years). Start with <strong>CKAD</strong> if you are an application developer (no cluster troubleshooting), <strong>CKA</strong> if you are DevOps/SRE (30% troubleshooting + Helm/Kustomize/Gateway API), and <strong>CKS</strong> (requires active CKA) for Kubernetes security engineering.</p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:0.55rem; min-width:240px;">
+        <a class="btn btn-primary" href="https://gabrielnino.com/aws-cloud-tools/tools/aws-eks-auto-mode-vs-karpenter-fargate-calculator/" target="_blank" rel="noopener">Free AWS EKS Auto Mode vs Karpenter Calc →</a>
+        <a class="btn" href="https://gabrielnino.com/aws-cloud-tools/tools/render-vs-railway-vs-fly-io-vs-aws-ecs-fargate-calculator/" target="_blank" rel="noopener">Free Containers TCO Calc</a>
+        <a class="btn" href="../../?exam=aws-saa-c03&amp;mode=study">Practice AWS Cloud (15 Free Qs)</a>
+        <a class="btn btn-ghost" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=k8s-cka-ckad-cks-2027" rel="noopener">Pro Vault — 4,220 Qs ($19.99)</a>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:1.25rem; overflow-x:auto;">
+      <h2 style="margin:0 0 0.45rem; font-size:1.15rem;">CNCF Kubernetes 2027 Matrix: CKA vs CKAD vs CKS</h2>
+      <table class="domain-table">
+        <thead>
+          <tr><th>Metric</th><th>CKA (Administrator)</th><th>CKAD (App Developer)</th><th>CKS (Security Specialist)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Exam Fee &amp; Retake</strong></td><td><strong>$445 USD</strong> (1 free retake)</td><td><strong>$445 USD</strong> (1 free retake)</td><td><strong>$445 USD</strong> (1 free retake)</td></tr>
+          <tr><td><strong>Prerequisite</strong></td><td>None</td><td>None</td><td><strong>Active CKA required</strong></td></tr>
+          <tr><td><strong>Passing Score &amp; Time</strong></td><td><strong>66%</strong> · 120 min (15–20 tasks)</td><td><strong>66%</strong> · 120 min (15–20 tasks)</td><td><strong>67%</strong> · 120 min (15–16 tasks)</td></tr>
+          <tr><td><strong>Core 2027 Focus</strong></td><td><strong>30% Troubleshooting</strong>, etcd backup/restore, Helm, Kustomize, <strong>Gateway API</strong>, CNI</td><td>Pod design, Probes, Jobs/CronJobs, ConfigMaps/Secrets, NetworkPolicies, Rollouts</td><td>Cluster hardening, RBAC, Falco/AppArmor, Admission Controllers, SBOM/image signing</td></tr>
+          <tr><td><strong>Best Cloud Pairing</strong></td><td>AWS SAA-C03 / SAP-C03 or Terraform 004</td><td>AWS DVA-C03 or Azure AI-103</td><td>AWS SCS-C03 or CompTIA Security+ SY0-801</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section style="margin-top:1.25rem;">
+      <h2 style="margin:0 0 0.35rem; font-size:1.15rem;">3 High-Yield Kubernetes Exam Scenarios (CKA / CKAD / CKS)</h2>
+
+      <article class="sample-q">
+        <div class="q-meta"><span class="badge badge-brand">CKA Troubleshooting (30%)</span><span class="badge badge-info">Broken Worker Node &amp; Kubelet</span></div>
+        <div class="q-stem">1. A worker node <code>worker-02</code> enters <code>NotReady</code> state right after a cluster upgrade. Running <code>kubectl describe node worker-02</code> shows <code>Kubelet stopped posting node status</code>. After SSHing into <code>worker-02</code>, what is the fastest diagnostic sequence on the CKA exam?</div>
+        <ul class="q-options">
+          <li><strong>A)</strong> Delete the node object with <code>kubectl delete node worker-02</code> and wait for etcd to recreate it.</li>
+          <li><strong>B)</strong> Run <code>systemctl status kubelet</code> and <code>journalctl -u kubelet -xe</code>, verify <code>/var/lib/kubelet/config.yaml</code> and containerd status, then run <code>systemctl daemon-reload &amp;&amp; systemctl restart kubelet</code>.</li>
+          <li><strong>C)</strong> Edit the CoreDNS ConfigMap to remove <code>worker-02</code>.</li>
+          <li><strong>D)</strong> Reinstall the control-plane <code>kube-apiserver</code> static pod manifest.</li>
+        </ul>
+        <details class="q-reveal"><summary>Reveal Answer &amp; CKA Exam Hack</summary><div class="q-explain"><p><strong>Correct Answer: B.</strong> On CKA, 90% of <code>NotReady</code> worker-node tasks are caused by a stopped/misconfigured <code>kubelet</code> systemd unit, bad client certificate path, or stopped <code>containerd</code> runtime.</p><div class="q-hack"><strong>CKA Speed Hack:</strong> Always inspect <code>systemctl status kubelet</code> + <code>journalctl -u kubelet -n 50 --no-pager</code> first!</div></div></details>
+      </article>
+
+      <article class="sample-q">
+        <div class="q-meta"><span class="badge badge-brand">CKAD / CKA Networking</span><span class="badge badge-info">Gateway API vs Legacy Ingress</span></div>
+        <div class="q-stem">2. A team wants weighted 90/10 canary HTTP traffic splitting across two Kubernetes Services (<code>api-v1</code> and <code>api-v2</code>) using portable, role-oriented CNCF resources without vendor-specific NGINX Ingress annotations. Which 2027 Kubernetes API object implements this natively?</div>
+        <ul class="q-options">
+          <li><strong>A)</strong> Legacy <code>networking.k8s.io/v1 Ingress</code> with hardcoded NodePorts.</li>
+          <li><strong>B)</strong> <strong>Kubernetes Gateway API</strong> (<code>GatewayClass</code> + <code>Gateway</code> + <code>HTTPRoute</code> with weighted <code>backendRefs</code>).</li>
+          <li><strong>C)</strong> A Kubernetes <code>DaemonSet</code> running iptables rules manually.</li>
+          <li><strong>D)</strong> A <code>PersistentVolumeClaim</code> bound to two pods.</li>
+        </ul>
+        <details class="q-reveal"><summary>Reveal Answer &amp; 2027 Exam Hack</summary><div class="q-explain"><p><strong>Correct Answer: B.</strong> The updated CKA/CKAD blueprints explicitly test <strong>Gateway API</strong> (<code>Gateway</code> + <code>HTTPRoute</code>) for portable traffic splitting, header matching, and clean separation between platform ops and app developers.</p><div class="q-hack"><strong>2027 K8s Hack:</strong> Vendor-neutral canary weights &amp; modern HTTP routing = <strong>Gateway API (<code>HTTPRoute</code>)</strong>.</div></div></details>
+      </article>
+
+      <article class="sample-q">
+        <div class="q-meta"><span class="badge badge-brand">CKS Hardening</span><span class="badge badge-info">Pod Security Standards &amp; Least Privilege</span></div>
+        <div class="q-stem">3. A CKS task requires enforcing the <code>restricted</code> Pod Security Standard across namespace <code>payments</code> so any pod running as root or requesting privilege escalation is rejected at admission time (replacing deprecated PodSecurityPolicy). How should you configure it?</div>
+        <ul class="q-options">
+          <li><strong>A)</strong> Create a <code>PodSecurityPolicy</code> resource in <code>kube-system</code>.</li>
+          <li><strong>B)</strong> Label the namespace with <code>pod-security.kubernetes.io/enforce=restricted</code> (and set container <code>runAsNonRoot: true</code>, <code>allowPrivilegeEscalation: false</code>, <code>capabilities.drop: ["ALL"]</code>, <code>seccompProfile.type: RuntimeDefault</code>).</li>
+          <li><strong>C)</strong> Mount the host root filesystem <code>/</code> read-write into every pod.</li>
+          <li><strong>D)</strong> Disable RBAC authorization on <code>kube-apiserver</code>.</li>
+        </ul>
+        <details class="q-reveal"><summary>Reveal Answer &amp; CKS Exam Hack</summary><div class="q-explain"><p><strong>Correct Answer: B.</strong> <code>PodSecurityPolicy</code> was removed in Kubernetes 1.25+; built-in <strong>Pod Security Admission (PSA)</strong> uses namespace labels (<code>enforce</code>, <code>audit</code>, <code>warn</code>) set to <code>privileged</code>, <code>baseline</code>, or <code>restricted</code>.</p><div class="q-hack"><strong>CKS Hardening Hack:</strong> Namespace PSA label <code>pod-security.kubernetes.io/enforce=restricted</code> + drop <code>ALL</code> Linux capabilities + <code>RuntimeDefault</code> seccomp.</div></div></details>
+      </article>
+    </section>
+
+    <section class="cro-paywall">
+      <span class="badge badge-brand">CLOUD + KUBERNETES + SECURITY VAULT · $19.99 ONE-TIME</span>
+      <h3>Pair Your Kubernetes Career with AWS, Azure, GCP &amp; Security+ ($19.99 All-Access)</h3>
+      <p style="margin:0; color:var(--muted); font-size:var(--fs-sm);">Unlock all <strong>4,220 multi-cloud &amp; security scenarios across 16 certifications</strong> (AWS SAA-C03, SAP-C03, DVA-C03, CompTIA Security+ SY0-801, SecAI+, Azure &amp; GCP) + Offline HTML ZIP + Master Cheat Sheets PDF for <strong>$19.99 once</strong>.</p>
+      <div style="display:flex; gap:0.65rem; flex-wrap:wrap; margin-top:0.9rem;">
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=k8s-cka-ckad-cks-2027" rel="noopener">Unlock All 4,220 Qs ($19.99 One-Time) →</a>
+        <a class="btn" href="https://gabrielnino.com/aws-cloud-tools/tools/aws-eks-vs-ecs-fargate-cost-calculator/" target="_blank" rel="noopener">Free EKS vs ECS Calculator</a>
+      </div>
+    </section>
+
+    <footer class="seo-footer">
+      <div class="seo-footer-grid">
+        <div>
+          <h4>Cloud-Native &amp; DevOps Guides</h4>
+          <ul>
+            <li><a href="../kubernetes-cka-vs-aws-saa-c03/">Kubernetes CKA vs AWS SAA-C03</a></li>
+            <li><a href="../aws-dop-c02-vs-azure-az-401-agentic-devops-2027/">AWS DOP-C02 vs Azure AZ-401 Agentic DevOps (2027)</a></li>
+            <li><a href="../hashicorp-terraform-003-vs-004/">HashiCorp Terraform Associate 003 vs 004</a></li>
+            <li><a href="../finops-certified-practitioner-focus-1-2-guide-2027/">FinOps Practitioner + FOCUS 1.2 Guide</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Free Container &amp; Cloud Tools</h4>
+          <ul>
+            <li><a href="https://gabrielnino.com/aws-cloud-tools/tools/aws-eks-auto-mode-vs-karpenter-fargate-calculator/" target="_blank" rel="noopener">AWS EKS Auto Mode vs Karpenter Calculator</a></li>
+            <li><a href="https://gabrielnino.com/aws-cloud-tools/" target="_blank" rel="noopener">All 100 Free Cloud &amp; AI FinOps Calculators</a></li>
+            <li><a href="../">All CloudCert Lab Exam Guides</a></li>
+          </ul>
+        </div>
+      </div>
+      <div>Updated 2026-12-23 · CloudCert Lab Independent Practice Exam Simulator.</div>
+    </footer>
+  </main>
+
+  <aside class="sticky-cro-bar" aria-label="Quick exam actions">
+    <div class="sticky-cro-inner">
+      <div style="font-size:var(--fs-sm);"><strong>Cloud-Native Stack:</strong> Pair K8s with AWS/Azure/Security+ (<strong>4,220 Qs for $19.99 once</strong>)</div>
+      <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+        <a class="btn" href="https://gabrielnino.com/aws-cloud-tools/" target="_blank" rel="noopener">100 Free Calcs</a>
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=k8s-cka-ckad-cks-2027" rel="noopener">Unlock 4,220 Qs ($19.99) →</a>
+      </div>
+    </div>
+  </aside>
+</body>
+</html>

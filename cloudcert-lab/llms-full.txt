@@ -5,7 +5,7 @@ Live Simulator (240 Free Questions + Interactive Flashcards + Readiness Calculat
 Pro All-Access Vault ($19.99 One-Time · 4,220 Questions · 64 Timed Mocks · Offline ZIP · Master Cheat Sheets PDF): https://gabbler407.gumroad.com/l/cloudcert-lab-pro
 Amazon Kindle Unlimited Companion Books ($0 on KU / $2.99 eBook): https://www.amazon.com/author/gabrieln
 Production MCP & Self-Hosted AI Agents Handbook (Python & n8n · $2.99 / KU $0): https://www.amazon.com/dp/B0HTKF39YF
-Free 42 AWS Cloud, FinOps & LLM Calculators: https://gabrielnino.com/aws-cloud-tools/
+Free 100 AWS Cloud, FinOps & LLM Calculators: https://gabrielnino.com/aws-cloud-tools/
 
 ---
 
@@ -272,7 +272,7 @@ Free 42 AWS Cloud, FinOps & LLM Calculators: https://gabrielnino.com/aws-cloud-t
 ### Open-Source MCP Tools & FinOps Extensions
 - Apify Cloud, FinOps & Publishing MCP Server Suite: https://github.com/gabhack/apify-cloud-mcp-suite (`cloud-cert-intelligence-mcp`, `cloud-finops-cost-estimator-mcp`, `indie-publishing-seo-audit-mcp`)
 - AWS FinOps & LLM Guard CLI + MCP: https://github.com/gabhack/aws-finops-guard
-- 42 Free AWS Cloud, FinOps & LLM Calculators: https://gabrielnino.com/aws-cloud-tools/
+- 100 Free AWS Cloud, FinOps & LLM Calculators: https://gabrielnino.com/aws-cloud-tools/
 
 ---
 

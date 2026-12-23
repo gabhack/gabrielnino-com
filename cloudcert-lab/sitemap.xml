@@ -6,7 +6,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://gabrielnino.com/cloudcert-lab/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabrielnino.com/cloudcert-lab/es/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gabrielnino.com/cloudcert-lab/" />
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -15,343 +15,427 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://gabrielnino.com/cloudcert-lab/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gabrielnino.com/cloudcert-lab/es/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gabrielnino.com/cloudcert-lab/" />
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/azure-ai-901/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/gcp-genai-leader/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-aif-c01/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-mla-c01/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-dea-c01/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c02/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-saa-c03/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-clf-c02/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c03/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/azure-ai-103/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-aip-c01/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/comptia-sy0-801/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/claude-ccar-f/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/comptia-secai-cy0-001/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-sap-c03/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/azure-ai-300/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/ai-certifications-comparison-2026/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-aip-c01-guide/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-aip-c01-vs-mla-c02/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-ans-c01-retirement-2026/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-associate-certifications-comparison-2026/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-clf-c02-vs-aif-c01-vs-saa-c03/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c02-vs-dva-c03/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-mla-c01-vs-mla-c02/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-sap-c02-vs-sap-c03/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/azure-ai-102-vs-ai-103/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/azure-ai-103-vs-aws-aip-c01/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/azure-ai-900-vs-ai-901/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/azure-az-400-vs-az-401-2027/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/claude-ccar-f-vs-aws-aif-c01/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/cloud-ai-exam-costs-passing-scores-2026/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/cloud-ai-exam-glossary-2026/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/cloud-cert-study-plan-generator-2026/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/comptia-ai-security-roadmap-2026-2027/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/comptia-cysa-cs0-003-vs-cs0-004/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/comptia-sy0-701-vs-sy0-801/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/comptia-sy0-801-vs-secai-cy0-001/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/free-cloud-ai-exam-cheat-sheet-2026/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/gcp-pmle-vs-aws-mla-c02/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/azure-ai-103-vs-ai-300/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-saa-c03-vs-sap-c03/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/azure-ai-300-vs-ab-731/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-50-percent-voucher-snowball-calculator/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c03-vs-azure-ai-103-vs-gcp-genai-leader/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-scs-c02-vs-scs-c03/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/databricks-genai-vs-snowflake-snowpro-genai/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-sap-c03-vs-dop-c02/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/kubernetes-cka-vs-aws-saa-c03/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/claude-ccar-f-vs-azure-ai-103-vs-aws-aip-c01/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/hashicorp-terraform-003-vs-004/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-soa-c02-vs-soa-c03/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-dea-c01-vs-gcp-pde/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-soa-c02-vs-soa-c03/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/gcp-pca-vs-aws-sap-c03/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/cloudcert-lab/exams/azure-az-104-vs-aws-saa-c03/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-dea-c01-vs-azure-dp-700-vs-gcp-pde/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-clf-c02-vs-azure-az-900-vs-gcp-cdl/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/cloudcert-lab/exams/azure-ai-102-vs-ai-103-vs-aws-aip-c01-aif-c01/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/cloudcert-lab/exams/comptia-sy0-801-vs-cysa-cs0-004-vs-aws-scs-c03/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/cloudcert-lab/exams/claude-ccar-f-vs-aws-aip-c01/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-mla-c02-vs-saa-c03-dva-c03-dea-c01-2027/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-cloudops-soa-c03-vs-saa-c03/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/cloudcert-lab/exams/finops-certified-practitioner-focus-1-2-guide-2027/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/cloudcert-lab/exams/azure-az-204-retirement-vs-ai-200-ai-103-guide-2027/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/cloudcert-lab/exams/azure-az-305-vs-aws-sap-c03/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/cloudcert-lab/exams/gcp-pcse-vs-aws-scs-c03/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/cloudcert-lab/exams/kubernetes-cka-vs-ckad-vs-cks-2027/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/cloudcert-lab/exams/snowflake-cof-c03-vs-databricks-vs-aws-dea-c01/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/cloudcert-lab/exams/aws-dop-c02-vs-azure-az-401-agentic-devops-2027/</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>

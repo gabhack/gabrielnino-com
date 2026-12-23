@@ -1454,12 +1454,22 @@ function renderPromoBanner() {
       </div>
       <a class="btn btn-primary" href="https://www.amazon.com/dp/B0GX51KRYL" target="_blank" rel="noopener">Get Free DEA-C01 Kindle ($0) →</a>
     `;
+  } else if (now < Date.parse("2027-01-01T08:00:00Z")) {
+    const daysToYearEnd = Math.max(1, Math.ceil((Date.parse("2027-01-01T00:00:00Z") - now) / 86400000));
+    el.innerHTML = `
+      <div>
+        <span class="badge badge-brand">YEAR-END 2026 COUNTDOWN · ${daysToYearEnd} DAY${daysToYearEnd === 1 ? "" : "S"} LEFT · 16 CERTS + 100 FREE FINOPS CALCS</span>
+        <div style="font-weight:700; margin-top:0.25rem;">Lock In $12.99 Udemy Launch Deals (Ends Dec 30) &amp; $19.99 All-Access Pro Vault (4,220 Qs) Before 2027 Blueprint Shifts</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);">New Guides: <a href="exams/finops-certified-practitioner-focus-1-2-guide-2027/">FinOps FOCP + FOCUS 1.2</a> · <a href="exams/azure-az-305-vs-aws-sap-c03/">Azure AZ-305 vs AWS SAP-C03</a> · <a href="exams/gcp-pcse-vs-aws-scs-c03/">GCP PCSE vs AWS SCS-C03</a> · <a href="https://gabrielnino.com/aws-cloud-tools/" target="_blank" rel="noopener">100 Free FinOps Calculators</a></div>
+      </div>
+      <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=promo_banner&amp;utm_campaign=yearend_2026" rel="noopener">Unlock 4,220 Qs ($19.99) →</a>
+    `;
   } else {
     el.innerHTML = `
       <div>
-        <span class="badge badge-brand">16 OFFICIAL 2026–2027 BLUEPRINTS · NEW AWS SAP-C03 · AZURE AI-300 · COMPTIA SY0-801 &amp; SECAI+ · CLAUDE CCAR-F</span>
-        <div style="font-weight:700; margin-top:0.25rem;">240 Free Diagnostic Questions Across 16 Blueprints (4,220 Pro Qs) · Now With AWS SAP-C03 ($300) &amp; Azure AI-300 MLOps</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);">Guides: <a href="exams/comptia-ai-security-roadmap-2026-2027/">CompTIA AI &amp; Security Roadmap</a> · <a href="exams/comptia-cysa-cs0-003-vs-cs0-004/">CySA+ CS0-003 (Dec 22) vs CS0-004</a> · <a href="exams/azure-az-400-vs-az-401-2027/">Azure AZ-400 vs AZ-401</a> · <a href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=promo_banner&amp;utm_campaign=pro_vault_2026" rel="noopener">Pro Vault 4,220 Qs ($19.99)</a></div>
+        <span class="badge badge-brand">2027 CAREER SPRINT · 16 OFFICIAL BLUEPRINTS · AWS MLA-C02 (JAN 14) · SAP-C03 · AZURE AI-300 · SECAI+</span>
+        <div style="font-weight:700; margin-top:0.25rem;">240 Free Diagnostic Questions Across 16 Blueprints (4,220 Pro Qs) + 100 Free AWS &amp; AI FinOps Calculators</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);">2027 Guides: <a href="exams/finops-certified-practitioner-focus-1-2-guide-2027/">FinOps FOCP + FOCUS 1.2</a> · <a href="exams/azure-az-305-vs-aws-sap-c03/">Azure AZ-305 vs AWS SAP-C03</a> · <a href="exams/aws-mla-c01-vs-mla-c02/">AWS MLA-C02 (Jan 14)</a> · <a href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=promo_banner&amp;utm_campaign=pro_vault_2027" rel="noopener">Pro Vault 4,220 Qs ($19.99)</a></div>
       </div>
       <a class="btn btn-primary" href="?exam=aws-sap-c03&mode=study">Try SAP-C03 Free (15 Qs) →</a>
     `;
