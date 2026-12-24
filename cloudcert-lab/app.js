@@ -31,22 +31,22 @@ const KDP_COMPANIONS = {
   "aws-aif-c01": {
     title: "AWS Certified AI Practitioner (AIF-C01) Practice Tests",
     url: "https://www.amazon.com/dp/B0HQXNM3VY",
-    badge: "FREE on Kindle Unlimited ($2.99 eBook)",
+    badge: "FREE Kindle Promo Dec 25–26 ($0) · KU $0 · Paperback $16.99",
   },
   "aws-mla-c01": {
     title: "AWS Machine Learning Engineer Associate (MLA-C01) Practice Tests",
     url: "https://www.amazon.com/dp/B0HS1GKQSQ",
-    badge: "FREE on Kindle Unlimited ($2.99 eBook)",
+    badge: "FREE on Kindle Unlimited ($4.99 eBook · Paperback $16.99)",
   },
   "aws-saa-c03": {
     title: "AWS Solutions Architect Associate (SAA-C03) Practice Tests",
     url: "https://www.amazon.com/dp/B0HRVB8PZ3",
-    badge: "FREE on Kindle Unlimited ($2.99 eBook)",
+    badge: "Countdown Deal $0.99 Jan 10–16 · KU $0 · Paperback $16.99",
   },
   "aws-dva-c03": {
     title: "AWS Certified Developer – Associate (DVA-C03) Practice Tests (2026–2027)",
     url: "https://www.amazon.com/dp/B0HTK8KRM5",
-    badge: "NEW DEC 2026 · FREE on Kindle Unlimited ($2.99 eBook · Paperback $16.99)",
+    badge: "NEW DEC 2026 · FREE on Kindle Unlimited ($4.99 eBook · Paperback $16.99)",
   },
   "aws-dva-c02": {
     title: "AWS Certification Practice Exams Series (2026–2027 Editions)",
@@ -56,7 +56,7 @@ const KDP_COMPANIONS = {
   "aws-dea-c01": {
     title: "AWS Certified Data Engineer – Associate (DEA-C01) Practice Tests (2026–2027)",
     url: "https://www.amazon.com/dp/B0GX51KRYL",
-    badge: "FREE on Kindle Unlimited ($2.99 eBook · Paperback $16.99)",
+    badge: "FREE on Kindle Unlimited ($4.99 eBook · Paperback $16.99)",
   },
   "azure-ai-901": {
     title: "Microsoft Azure AI Fundamentals (AI-901) Practice Tests",
@@ -66,7 +66,7 @@ const KDP_COMPANIONS = {
   "azure-ai-103": {
     title: "Microsoft Azure AI-103 (AI & Agents) Practice Tests (2026–2027 Edition)",
     url: "https://www.amazon.com/dp/B0HV81FR33",
-    badge: "NEW LIVE · FREE on Kindle Unlimited ($2.99 eBook)",
+    badge: "NEW LIVE · FREE on Kindle Unlimited ($4.99 eBook · Paperback $16.99)",
   },
   "aws-aip-c01": {
     title: "AWS Generative AI Developer – Professional (AIP-C01) Practice Tests (2026–2027)",
@@ -81,7 +81,7 @@ const KDP_COMPANIONS = {
   "claude-ccar-f": {
     title: "Building Production MCP Servers & Self-Hosted AI Agents (Python & n8n)",
     url: "https://www.amazon.com/dp/B0HTKF39YF",
-    badge: "Companion MCP & Claude Handbook · FREE on Kindle Unlimited ($2.99)",
+    badge: "Bestseller MCP & Claude Handbook · KU $0 · $4.99 eBook · Paperback $14.99",
   },
   "comptia-secai-cy0-001": {
     title: "Building Production MCP Servers & AI Security Series by Gabriel N.",
@@ -96,7 +96,7 @@ const KDP_COMPANIONS = {
   "azure-ai-300": {
     title: "Microsoft Azure AI-103 & AI-300 MLOps/GenAIOps Series (Book 2–3)",
     url: "https://www.amazon.com/dp/B0HV81FR33",
-    badge: "Azure AI Series · FREE on Kindle Unlimited ($2.99)",
+    badge: "Azure AI Series · FREE on Kindle Unlimited ($4.99 eBook · Paperback $16.99)",
   },
   "gcp-genai-leader": {
     title: "Google Cloud Certified Generative AI Leader Practice Tests",
@@ -1454,15 +1454,33 @@ function renderPromoBanner() {
       </div>
       <a class="btn btn-primary" href="https://www.amazon.com/dp/B0GX51KRYL" target="_blank" rel="noopener">Get Free DEA-C01 Kindle ($0) →</a>
     `;
+  } else if (now >= Date.parse("2026-12-23T18:00:00Z") && now < Date.parse("2026-12-27T08:00:00Z")) {
+    el.innerHTML = `
+      <div>
+        <span class="badge badge-brand">CHRISTMAS 48H FREE KINDLE PROMO (DEC 25–26) · $0.00 AWS AIF-C01 + FREE 48-HACK PDF KIT</span>
+        <div style="font-weight:700; margin-top:0.25rem;">Grab AWS AI Practitioner (AIF-C01) Kindle eBook FREE ($0) Dec 25–26 + Download Our Free 2027 Multi-Cloud PDF Playbook</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="https://www.amazon.com/dp/B0HQXNM3VY" target="_blank" rel="noopener">AWS AIF-C01 Kindle ($0 Dec 25–26)</a> · <a href="https://www.amazon.com/dp/B0HVHRX4YP" target="_blank" rel="noopener">MCP Servers Paperback</a> · <a href="https://gabrielnino.com/free-kit/" target="_blank" rel="noopener">Free 48-Hack PDF Kit</a> · <a href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=promo_banner&amp;utm_campaign=xmas_2026" rel="noopener">Pro Vault ($19.99)</a></div>
+      </div>
+      <a class="btn btn-primary" href="https://www.amazon.com/dp/B0HQXNM3VY" target="_blank" rel="noopener">Get AIF-C01 on Amazon →</a>
+    `;
   } else if (now < Date.parse("2027-01-01T08:00:00Z")) {
     const daysToYearEnd = Math.max(1, Math.ceil((Date.parse("2027-01-01T00:00:00Z") - now) / 86400000));
     el.innerHTML = `
       <div>
-        <span class="badge badge-brand">YEAR-END 2026 COUNTDOWN · ${daysToYearEnd} DAY${daysToYearEnd === 1 ? "" : "S"} LEFT · 16 CERTS + 100 FREE FINOPS CALCS</span>
-        <div style="font-weight:700; margin-top:0.25rem;">Lock In $12.99 Udemy Launch Deals (Ends Dec 30) &amp; $19.99 All-Access Pro Vault (4,220 Qs) Before 2027 Blueprint Shifts</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);">New Guides: <a href="exams/finops-certified-practitioner-focus-1-2-guide-2027/">FinOps FOCP + FOCUS 1.2</a> · <a href="exams/azure-az-305-vs-aws-sap-c03/">Azure AZ-305 vs AWS SAP-C03</a> · <a href="exams/gcp-pcse-vs-aws-scs-c03/">GCP PCSE vs AWS SCS-C03</a> · <a href="https://gabrielnino.com/aws-cloud-tools/" target="_blank" rel="noopener">100 Free FinOps Calculators</a></div>
+        <span class="badge badge-brand">YEAR-END 2026 COUNTDOWN · ${daysToYearEnd} DAY${daysToYearEnd === 1 ? "" : "S"} LEFT · 16 CERTS + FREE 48-HACK PDF</span>
+        <div style="font-weight:700; margin-top:0.25rem;">Lock In $12.99 Udemy Launch Deals (Ends Dec 30) &amp; $19.99 All-Access Pro Vault (4,220 Qs) + Free 2027 PDF Kit</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="https://gabrielnino.com/free-kit/" target="_blank" rel="noopener">Free 48-Hack PDF Kit</a> · <a href="exams/finops-certified-practitioner-focus-1-2-guide-2027/">FinOps FOCP + FOCUS 1.2</a> · <a href="https://gabrielnino.com/aws-cloud-tools/" target="_blank" rel="noopener">100 Free FinOps Calculators</a> · <a href="https://www.amazon.com/dp/B0HVHRX4YP" target="_blank" rel="noopener">MCP Paperback</a></div>
       </div>
       <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=promo_banner&amp;utm_campaign=yearend_2026" rel="noopener">Unlock 4,220 Qs ($19.99) →</a>
+    `;
+  } else if (now >= Date.parse("2027-01-10T08:00:00Z") && now < Date.parse("2027-01-17T08:00:00Z")) {
+    el.innerHTML = `
+      <div>
+        <span class="badge badge-brand">NEW YEAR KINDLE COUNTDOWN DEAL (JAN 10–16) · AWS SAA-C03 FROM $0.99</span>
+        <div style="font-weight:700; margin-top:0.25rem;">AWS Solutions Architect Associate (SAA-C03) Practice Tests Starting at $0.99 on Amazon + 4,220-Q Pro Vault</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="https://www.amazon.com/dp/B0HRVB8PZ3" target="_blank" rel="noopener">SAA-C03 Deal ($0.99 Jan 10–16)</a> · <a href="https://gabrielnino.com/free-kit/" target="_blank" rel="noopener">Free 48-Hack PDF Kit</a> · <a href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=promo_banner&amp;utm_campaign=kcd_jan_2027" rel="noopener">Pro Vault ($19.99)</a></div>
+      </div>
+      <a class="btn btn-primary" href="https://www.amazon.com/dp/B0HRVB8PZ3" target="_blank" rel="noopener">Get SAA-C03 Deal ($0.99) →</a>
     `;
   } else {
     el.innerHTML = `
