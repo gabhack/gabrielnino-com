@@ -4,6 +4,13 @@
     <title>Gabriel Niño — Blog KDP AWS, IA y MCP</title>
     <link>https://gabrielnino.com/blog/</link>
     <description>Guías de arquitectura AWS, servidores MCP, agentes IA y certificaciones Cloud conectadas a los libros de Gabriel Niño en Amazon KDP.</description>
+    <item>
+      <title>Free 2027 Playbook PDF: 48 Multi-Cloud Exam Hacks &amp; AWS FinOps 40% Savings Kit</title>
+      <link>https://gabrielnino.com/free-kit/</link>
+      <guid>https://gabrielnino.com/free-kit/</guid>
+      <pubDate>Thu, 24 Dec 2026 19:00:00 -0500</pubDate>
+      <description>Download the free 4-page 2027 engineering PDF covering 48 high-yield exam hacks across 16 AWS, Azure, GCP, CompTIA, Claude &amp; Kubernetes blueprints plus 7 production AWS &amp; LLM FinOps fixes.</description>
+    </item>
     <item><title>Building Production MCP Servers with Python FastMCP and Self-Hosted n8n (Architecture Guide)</title><link>https://gabrielnino.com/blog/production-mcp-servers-python-fastmcp-n8n-architecture/</link><guid>https://gabrielnino.com/blog/production-mcp-servers-python-fastmcp-n8n-architecture/</guid><description>Most Model Context Protocol demos break the moment two users hit the same tool. Here is the exact Streamable HTTP, OAuth 2.1, and n8n Queue Mode blueprint we run in production.</description></item>
     <item><title>AWS DVA-C03 vs DVA-C02: Every Blueprint Change, New Serverless Trap, and 21-Day Study Plan</title><link>https://gabrielnino.com/blog/aws-dva-c03-vs-dva-c02-exam-changes-study-guide/</link><guid>https://gabrielnino.com/blog/aws-dva-c03-vs-dva-c02-exam-changes-study-guide/</guid><description>AWS launched DVA-C03 with heavier focus on event-driven architecture, Bedrock SDK calls, and zero-secret CI/CD. Here is what changed and how to pass on your first attempt.</description></item>
     <item><title>AWS SAA-C03 Networking Masterclass: VPC Peering vs Transit Gateway vs PrivateLink</title><link>https://gabrielnino.com/blog/aws-saa-c03-vpc-peering-transit-gateway-privatelink-traps/</link><guid>https://gabrielnino.com/blog/aws-saa-c03-vpc-peering-transit-gateway-privatelink-traps/</guid><description>Networking questions sink more Solutions Architect Associate candidates than any other domain. Learn the five decision rules that immediately eliminate three wrong answers.</description></item>
