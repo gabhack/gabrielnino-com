@@ -1,6 +1,6 @@
 # CloudCert Lab — Multi-Cloud, Cybersecurity & AI Certification Exam Simulator (2026–2027)
 
-> Zero-login interactive exam simulator covering 16 official CompTIA, Anthropic Claude, AWS, Microsoft Azure, and Google Cloud certifications (240 free scenario questions + interactive flashcards + 4,220 Pro Vault scenarios across 64 timed mock exams + Master Exam Hacks Cheat Sheets PDF for $19.99 one-time).
+> Zero-login interactive exam simulator covering 16 official CompTIA, Anthropic Claude, AWS, Microsoft Azure, and Google Cloud certifications (240 free scenario questions + interactive flashcards + 4,220 Pro Vault scenarios across 64 timed mock exams + Master Exam Hacks Cheat Sheets PDF for $9.99 New Year Launch, Reg. $19.99).
 
 - Live Simulator (English): https://gabrielnino.com/cloudcert-lab/
 - Live Simulator (Español): https://gabrielnino.com/cloudcert-lab/es/
@@ -9,7 +9,7 @@
 - AWS Cloud, FinOps & LLM DevTools (100 Free Calculators): https://gabrielnino.com/aws-cloud-tools/
 - TuringTec Agent Studio (B2B AI Agents & MCP Kits — EN / ES): https://gabhack.github.io/turingtec-agent-studio/ | https://gabhack.github.io/turingtec-agent-studio/es/
 - Apify Cloud, FinOps & SEO MCP Server Suite (Open-Source MCPs): https://github.com/gabhack/apify-cloud-mcp-suite
-- Pro All-Access Vault ($19.99 one-time, 4,220 questions + offline ZIP + Cheat Sheets PDF): https://gabbler407.gumroad.com/l/cloudcert-lab-pro
+- Pro All-Access Vault ($9.99 New Year Launch · Reg. $19.99, 4,220 questions + offline ZIP + Cheat Sheets PDF): https://gabbler407.gumroad.com/l/cloudcert-lab-pro
 - Companion Amazon Kindle / Paperback Series (Free on Kindle Unlimited): https://www.amazon.com/author/gabrieln
 
 ## Free Exam Blueprint Guides & Sample Questions (16 Certifications)

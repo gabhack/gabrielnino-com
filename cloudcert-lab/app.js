@@ -4,7 +4,7 @@
    ============================================================================ */
 
 const CONFIG = {
-  // Link real en vivo de Gumroad ($19.99 pago unico -> entrega ZIP + clave Pro AES-256):
+  // Link real en vivo de Gumroad ($9.99 New Year Launch · Reg. $19.99 -> entrega ZIP + clave Pro AES-256):
   CHECKOUT_URL: "https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true",
   // Opcional: si despliegas worker/license-worker.js en Cloudflare Workers ($0/mes), pega su URL aqui:
   LICENSE_API_URL: "",
@@ -428,7 +428,7 @@ function openCertDetail(slug) {
       <div>
         <span class="badge badge-info">${escapeHtml(getKdpCompanion(cert.slug).badge)}</span>
         <div style="font-weight:700; margin-top:0.3rem;">Study Offline or on Udemy: ${escapeHtml(getKdpCompanion(cert.slug).title)}</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);">Get all 16 exams (4,220 Qs) for <strong>$19.99</strong> on Gumroad vs <strong>$49.99/course</strong> on Udemy, or read free with Kindle Unlimited.</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);">Get all 16 exams (4,220 Qs) for <strong>$9.99 New Year Launch (Reg. $19.99)</strong> on Gumroad vs <strong>$49.99/course</strong> on Udemy, or read free with Kindle Unlimited.</div>
       </div>
       <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
         <a class="btn" href="${escapeHtml(getKdpCompanion(cert.slug).url)}" target="_blank" rel="noopener">Amazon Book →</a>
@@ -458,7 +458,7 @@ function openCertDetail(slug) {
           )
           .join("")}
         <div style="margin-top:0.75rem; font-size:var(--fs-sm); color:var(--muted); display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap;">
-          <span>Full <strong>Master Cheat Sheets PDF</strong> + Offline ZIP included in Pro Vault ($19.99).</span>
+          <span>Full <strong>Master Cheat Sheets PDF</strong> + Offline ZIP included in Pro Vault ($9.99 New Year Launch · Reg. $19.99).</span>
           <a class="btn btn-primary" href="${getCheckoutUrl("cert_detail", cert.slug)}">Get Full PDF + 4,220 Qs →</a>
         </div>
       `;
@@ -701,7 +701,7 @@ function finishExam() {
   const kdp = getKdpCompanion(STATE.activeCert.slug);
   const udemyUrl = getUdemyCompanion(STATE.activeCert.slug);
   const examFee = CERT_EXAM_FEES[STATE.activeCert.slug] || 150;
-  const retakeSavingsPct = Math.round((1 - 19.99 / examFee) * 100);
+  const retakeSavingsPct = Math.round((1 - 9.99 / examFee) * 100);
   const scoreGap = Math.max(0, STATE.activeCert.pass_pct - pct);
   const isAiDevTrack = [
     "aws-aip-c01",
@@ -719,16 +719,16 @@ function finishExam() {
   const upsellCheckoutUrl = getCheckoutUrl("results_upsell", STATE.activeCert.slug);
   const upsellBanner = !STATE.isPro
     ? `<div class="cro-paywall">
-         <span class="badge badge-brand">PRO ALL-ACCESS VAULT · $799+ VALUE → $19.99 (97% OFF)</span>
-         <span class="badge badge-warning" style="margin-left:0.35rem;">RETAKE PROTECTION: $${examFee} EXAM FEE VS $19.99 (${retakeSavingsPct}% CHEAPER THAN 1 RETAKE)</span>
+         <span class="badge badge-brand">PRO ALL-ACCESS VAULT · $799+ VALUE → $9.99 LAUNCH (REG. $19.99)</span>
+         <span class="badge badge-warning" style="margin-left:0.35rem;">RETAKE PROTECTION: $${examFee} EXAM FEE VS $9.99 LAUNCH (${retakeSavingsPct}% CHEAPER THAN 1 RETAKE)</span>
          <h3>${passed ? tr("results_upsell_title_pass", { code: escapeHtml(STATE.activeCert.code) }) : tr("results_upsell_title_fail", { code: escapeHtml(STATE.activeCert.code), fee: examFee })}</h3>
          <p style="margin:0; color:var(--muted); font-size:var(--fs-sm);">
            You just completed the 15-question Free Diagnostic (<strong>${pct}%</strong>). Instead of $49.99 per course or paying <strong>$${examFee} USD</strong> for an exam retake, unlock the remaining
-           <strong>${remainingCertQs} ${escapeHtml(STATE.activeCert.code)} scenarios</strong> plus all 15 other AWS, Azure, GCP, CompTIA &amp; Anthropic exams (<strong>4,220 scenarios · 64 timed mocks + Master Cheat Sheets PDF</strong>) for one single $19.99 payment.
+           <strong>${remainingCertQs} ${escapeHtml(STATE.activeCert.code)} scenarios</strong> plus all 15 other AWS, Azure, GCP, CompTIA &amp; Anthropic exams (<strong>4,220 scenarios · 64 timed mocks + Master Cheat Sheets PDF</strong>) for one single $9.99 New Year Launch payment (Reg. $19.99).
          </p>
          ${weakest ? `<div class="cro-gap-alert">
            <strong>Biggest Exam Risk Detected:</strong> ${escapeHtml(weakest.dom)} (<strong>${weakest.dpct}%</strong> · ${weakest.ok}/${weakest.total} correct${scoreGap > 0 ? ` · <strong>−${scoreGap}% below ${STATE.activeCert.pass_pct}% pass bar</strong>` : ""}).
-           Full Pro Mocks 1–4 drill every subdomain with production use cases and Exam Hacks — <a href="${upsellCheckoutUrl}" style="font-weight:700;">unlock all ${remainingCertQs} ${escapeHtml(STATE.activeCert.code)} scenarios for $19.99</a> or <a href="${kdp.url}" target="_blank" rel="noopener">study the companion Kindle book (KU $0)</a>.
+           Full Pro Mocks 1–4 drill every subdomain with production use cases and Exam Hacks — <a href="${upsellCheckoutUrl}" style="font-weight:700;">unlock all ${remainingCertQs} ${escapeHtml(STATE.activeCert.code)} scenarios for $9.99 Launch (Reg. $19.99)</a> or <a href="${kdp.url}" target="_blank" rel="noopener">study the companion Kindle book (KU $0)</a>.
          </div>` : ""}
          <div class="cro-blurred-wrap">
            <div class="cro-blurred-head">
@@ -746,7 +746,7 @@ function finishExam() {
              </div>
            </div>
            <div class="cro-blurred-overlay">
-             <span style="color:var(--muted);">Instant AES-256 browser unlock + Offline HTML ZIP + Master Cheat Sheets PDF (<strong>$19.99 once</strong>).</span>
+             <span style="color:var(--muted);">Instant AES-256 browser unlock + Offline HTML ZIP + Master Cheat Sheets PDF (<strong>$9.99 New Year Launch · Reg. $19.99</strong>).</span>
              <a class="btn btn-primary" href="${upsellCheckoutUrl}">${tr("results_blur_cta", { code: escapeHtml(STATE.activeCert.code) })}</a>
            </div>
          </div>
@@ -771,7 +771,7 @@ function finishExam() {
                  <th>Compare Options</th>
                  <th>Free Diagnostic ($0)</th>
                  <th>Single Udemy Course ($49.99)</th>
-                 <th style="color:var(--brand);">Pro All-Access Vault ($19.99 Once)</th>
+                 <th style="color:var(--brand);">Pro All-Access Vault ($9.99 Launch · Reg. $19.99)</th>
                </tr>
              </thead>
              <tbody>
@@ -791,7 +791,7 @@ function finishExam() {
                  <td><strong>Price &amp; Access</strong></td>
                  <td>$0 (No login)</td>
                  <td>$49.99 per cert ($799+ for 16)</td>
-                 <td><strong>$19.99 One-Time ($1.25/cert · 97% Off)</strong></td>
+                 <td><strong>$9.99 New Year Launch (Reg. $19.99 · $0.62/cert · 99% Off)</strong></td>
                </tr>
              </tbody>
            </table>
@@ -1112,12 +1112,12 @@ function renderFlashcard() {
       <span class="badge badge-success">ACTIVE-RECALL COMPLETE · ${escapeHtml(cert.code)}</span>
       <h2 style="margin:0.5rem 0 0.35rem;">You Mastered All ${STATE.flashTotal} ${escapeHtml(cert.code)} Flashcards!</h2>
       <p style="margin:0 0 1rem; color:var(--muted); font-size:var(--fs-sm);">
-        Lock in your speed before exam day by running a full timed exam or unlocking all <strong>4,220 scenarios + Master Cheat Sheets PDF</strong> ($19.99 one-time).
+        Lock in your speed before exam day by running a full timed exam or unlocking all <strong>4,220 scenarios + Master Cheat Sheets PDF</strong> ($9.99 New Year Launch · Reg. $19.99).
       </p>
       <div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
         <button class="btn btn-primary" type="button" id="btnFlashRestart">Practice Deck Again</button>
         <button class="btn" type="button" id="btnFlashTimed">Take Timed 15-Q Test</button>
-        ${!STATE.isPro ? `<a class="btn btn-primary" href="${getCheckoutUrl("flashcards_complete", cert.slug)}">Unlock All 4,220 Qs ($19.99) →</a>` : ""}
+        ${!STATE.isPro ? `<a class="btn btn-primary" href="${getCheckoutUrl("flashcards_complete", cert.slug)}">Unlock All 4,220 Qs ($9.99 Launch) →</a>` : ""}
         <a class="btn btn-ghost" href="${escapeHtml(kdp.url)}" target="_blank" rel="noopener">Amazon Book →</a>
         ${udemyUrl ? `<a class="btn btn-ghost" href="${escapeHtml(udemyUrl)}" target="_blank" rel="noopener">Udemy ($12.99 Launch Deal) →</a>` : ""}
       </div>
@@ -1161,7 +1161,7 @@ function renderFlashcard() {
              </div>`
           : `<button class="btn btn-primary" type="button" id="btnFlashReveal">Reveal Answer &amp; Exam Hack</button>`
       }
-      <a class="btn btn-ghost" href="${getCheckoutUrl("flashcards", cert.slug)}">Get All 275 Hacks PDF ($19.99) →</a>
+      <a class="btn btn-ghost" href="${getCheckoutUrl("flashcards", cert.slug)}">Get All 275 Hacks PDF ($9.99 Launch) →</a>
     </div>
   `;
 
@@ -1346,7 +1346,7 @@ function initReadinessCalculator(preselectSlug) {
     const margin = projectedScore - opt.passPct;
     const passProb = Math.max(12, Math.min(97, Math.round(50 + margin * 3.1)));
     const dailyQs = Math.max(15, Math.min(65, Math.ceil(260 / Math.max(4, days))));
-    const savingsPct = Math.round((1 - 19.99 / opt.fee) * 100);
+    const savingsPct = Math.round((1 - 9.99 / opt.fee) * 100);
     const safeTarget = Math.min(90, opt.passPct + 10);
 
     let badgeCls = "badge-danger";
@@ -1374,11 +1374,11 @@ function initReadinessCalculator(preselectSlug) {
           </div>
           <div class="calc-metric">
             <div class="calc-metric-label">${tr("calc_retake")}</div>
-            <div class="calc-metric-val">$${opt.fee} <span style="font-size:0.75rem; font-weight:500; color:var(--success);">vs $19.99</span></div>
+            <div class="calc-metric-val">$${opt.fee} <span style="font-size:0.75rem; font-weight:500; color:var(--success);">vs $9.99</span></div>
           </div>
         </div>
         <p style="margin:0.75rem 0 0; font-size:var(--fs-sm); color:var(--muted);">
-          <strong>Daily Plan (${days}d · ${Math.round(totalHours)}h):</strong> Complete <strong>${dailyQs} scenarios/day</strong> in Timed + Study mode until hitting <strong>${safeTarget}%+</strong> consistently. Pro Vault ($19.99 one-time) costs <strong>${savingsPct}% less</strong> than paying a $${opt.fee} retake fee.
+          <strong>Daily Plan (${days}d · ${Math.round(totalHours)}h):</strong> Complete <strong>${dailyQs} scenarios/day</strong> in Timed + Study mode until hitting <strong>${safeTarget}%+</strong> consistently. Pro Vault ($9.99 New Year Launch · Reg. $19.99) costs <strong>${savingsPct}% less</strong> than paying a $${opt.fee} retake fee.
         </p>
       </div>
       <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
@@ -1459,7 +1459,7 @@ function renderPromoBanner() {
       <div>
         <span class="badge badge-brand">CHRISTMAS 48H FREE KINDLE PROMO (DEC 25–26) · $0.00 AWS AIF-C01 + FREE 48-HACK PDF KIT</span>
         <div style="font-weight:700; margin-top:0.25rem;">Grab AWS AI Practitioner (AIF-C01) Kindle eBook FREE ($0) Dec 25–26 + Download Our Free 2027 Multi-Cloud PDF Playbook</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="https://www.amazon.com/dp/B0HQXNM3VY" target="_blank" rel="noopener">AWS AIF-C01 Kindle ($0 Dec 25–26)</a> · <a href="https://www.amazon.com/dp/B0HVHRX4YP" target="_blank" rel="noopener">MCP Servers Paperback</a> · <a href="https://gabrielnino.com/free-kit/" target="_blank" rel="noopener">Free 48-Hack PDF Kit</a> · <a href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=promo_banner&amp;utm_campaign=xmas_2026" rel="noopener">Pro Vault ($19.99)</a></div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="https://www.amazon.com/dp/B0HQXNM3VY" target="_blank" rel="noopener">AWS AIF-C01 Kindle ($0 Dec 25–26)</a> · <a href="https://www.amazon.com/dp/B0HVHRX4YP" target="_blank" rel="noopener">MCP Servers Paperback</a> · <a href="https://gabrielnino.com/free-kit/" target="_blank" rel="noopener">Free 48-Hack PDF Kit</a> · <a href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=promo_banner&amp;utm_campaign=xmas_2026" rel="noopener">Pro Vault ($9.99 Launch)</a></div>
       </div>
       <a class="btn btn-primary" href="https://www.amazon.com/dp/B0HQXNM3VY" target="_blank" rel="noopener">Get AIF-C01 on Amazon →</a>
     `;
@@ -1468,17 +1468,17 @@ function renderPromoBanner() {
     el.innerHTML = `
       <div>
         <span class="badge badge-brand">YEAR-END 2026 COUNTDOWN · ${daysToYearEnd} DAY${daysToYearEnd === 1 ? "" : "S"} LEFT · 16 CERTS + FREE 48-HACK PDF</span>
-        <div style="font-weight:700; margin-top:0.25rem;">Lock In $12.99 Udemy Launch Deals (Ends Dec 30) &amp; $19.99 All-Access Pro Vault (4,220 Qs) + Free 2027 PDF Kit</div>
+        <div style="font-weight:700; margin-top:0.25rem;">Lock In $9.99 New Year Launch Pro Vault (Reg. $19.99 · 4,220 Qs) + Free 2027 PDF Kit</div>
         <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="https://gabrielnino.com/free-kit/" target="_blank" rel="noopener">Free 48-Hack PDF Kit</a> · <a href="exams/finops-certified-practitioner-focus-1-2-guide-2027/">FinOps FOCP + FOCUS 1.2</a> · <a href="https://gabrielnino.com/aws-cloud-tools/" target="_blank" rel="noopener">100 Free FinOps Calculators</a> · <a href="https://www.amazon.com/dp/B0HVHRX4YP" target="_blank" rel="noopener">MCP Paperback</a></div>
       </div>
-      <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=promo_banner&amp;utm_campaign=yearend_2026" rel="noopener">Unlock 4,220 Qs ($19.99) →</a>
+      <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=promo_banner&amp;utm_campaign=yearend_2026" rel="noopener">Unlock 4,220 Qs ($9.99 Launch) →</a>
     `;
   } else if (now >= Date.parse("2027-01-10T08:00:00Z") && now < Date.parse("2027-01-17T08:00:00Z")) {
     el.innerHTML = `
       <div>
         <span class="badge badge-brand">NEW YEAR KINDLE COUNTDOWN DEAL (JAN 10–16) · AWS SAA-C03 FROM $0.99</span>
         <div style="font-weight:700; margin-top:0.25rem;">AWS Solutions Architect Associate (SAA-C03) Practice Tests Starting at $0.99 on Amazon + 4,220-Q Pro Vault</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="https://www.amazon.com/dp/B0HRVB8PZ3" target="_blank" rel="noopener">SAA-C03 Deal ($0.99 Jan 10–16)</a> · <a href="https://gabrielnino.com/free-kit/" target="_blank" rel="noopener">Free 48-Hack PDF Kit</a> · <a href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=promo_banner&amp;utm_campaign=kcd_jan_2027" rel="noopener">Pro Vault ($19.99)</a></div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="https://www.amazon.com/dp/B0HRVB8PZ3" target="_blank" rel="noopener">SAA-C03 Deal ($0.99 Jan 10–16)</a> · <a href="https://gabrielnino.com/free-kit/" target="_blank" rel="noopener">Free 48-Hack PDF Kit</a> · <a href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=promo_banner&amp;utm_campaign=kcd_jan_2027" rel="noopener">Pro Vault ($9.99 Launch)</a></div>
       </div>
       <a class="btn btn-primary" href="https://www.amazon.com/dp/B0HRVB8PZ3" target="_blank" rel="noopener">Get SAA-C03 Deal ($0.99) →</a>
     `;
@@ -1487,7 +1487,7 @@ function renderPromoBanner() {
       <div>
         <span class="badge badge-brand">2027 CAREER SPRINT · 16 OFFICIAL BLUEPRINTS · AWS MLA-C02 (JAN 14) · SAP-C03 · AZURE AI-300 · SECAI+</span>
         <div style="font-weight:700; margin-top:0.25rem;">240 Free Diagnostic Questions Across 16 Blueprints (4,220 Pro Qs) + 100 Free AWS &amp; AI FinOps Calculators</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);">2027 Guides: <a href="exams/finops-certified-practitioner-focus-1-2-guide-2027/">FinOps FOCP + FOCUS 1.2</a> · <a href="exams/azure-az-305-vs-aws-sap-c03/">Azure AZ-305 vs AWS SAP-C03</a> · <a href="exams/aws-mla-c01-vs-mla-c02/">AWS MLA-C02 (Jan 14)</a> · <a href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=promo_banner&amp;utm_campaign=pro_vault_2027" rel="noopener">Pro Vault 4,220 Qs ($19.99)</a></div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);">2027 Guides: <a href="exams/finops-certified-practitioner-focus-1-2-guide-2027/">FinOps FOCP + FOCUS 1.2</a> · <a href="exams/azure-az-305-vs-aws-sap-c03/">Azure AZ-305 vs AWS SAP-C03</a> · <a href="exams/aws-mla-c01-vs-mla-c02/">AWS MLA-C02 (Jan 14)</a> · <a href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=promo_banner&amp;utm_campaign=pro_vault_2027" rel="noopener">Pro Vault 4,220 Qs ($9.99 Launch · Reg. $19.99)</a></div>
       </div>
       <a class="btn btn-primary" href="?exam=aws-sap-c03&mode=study">Try SAP-C03 Free (15 Qs) →</a>
     `;
