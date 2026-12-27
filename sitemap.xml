@@ -2,8 +2,33 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://gabrielnino.com/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/finops-audit/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/taller-ia/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/sprints/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/llms.txt</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gabrielnino.com/llms-full.txt</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://gabrielnino.com/libros/</loc>

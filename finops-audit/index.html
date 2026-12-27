@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AWS &amp; LLM FinOps Cost-Cut Audit ($99 in 48h) — Gabriel Niño</title>
+  <meta name="description" content="Cut 20–40% of your AWS and OpenAI/Claude spend in 48 hours. Strictly read-only IAM CloudFormation template, aws-finops-guard scan, and actionable savings report starting at $99 USD.">
+  <link rel="canonical" href="https://gabrielnino.com/finops-audit/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AWS &amp; LLM FinOps Cost-Cut Audit ($99 in 48h) — Gabriel Niño">
+  <meta property="og:description" content="Self-funding 48-hour AWS &amp; OpenAI/Claude FinOps audit. Strictly read-only IAM role, zero customer data access, prioritized Terraform/CLI fixes.">
+  <meta property="og:url" content="https://gabrielnino.com/finops-audit/">
+  <meta property="og:image" content="https://gabrielnino.com/assets/img/gabriel-hero-solar.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cut 20–40% of AWS + OpenAI/Claude Spend in 48 Hours ($99 Audit)">
+  <meta name="twitter:description" content="Strictly read-only IAM CloudFormation template + aws-finops-guard scan + senior AWS architect savings report in 48 hours.">
+  <meta name="twitter:image" content="https://gabrielnino.com/assets/img/gabriel-hero-solar.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8NYSKT483"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-Y8NYSKT483');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "name": "AWS & LLM FinOps Cost-Cut Audit",
+        "serviceType": "Cloud FinOps & LLM Cost Optimization Audit",
+        "url": "https://gabrielnino.com/finops-audit/",
+        "description": "Productized 48-hour AWS and OpenAI/Claude/Bedrock cost reduction audit using a strictly read-only CloudFormation IAM role and aws-finops-guard.",
+        "provider": {
+          "@type": "Person",
+          "name": "Gabriel Niño",
+          "url": "https://gabrielnino.com/",
+          "jobTitle": "AWS Cloud & AI Solutions Architect"
+        },
+        "areaServed": "Worldwide",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "FinOps Audit Launch Tiers",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "name": "Quick Async 48h Audit",
+              "description": "For $1.5k-$5k/mo AWS + LLM spend. Read-only IAM CloudFormation template + aws-finops-guard scan + prioritized 48h savings report.",
+              "price": "99",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://gabbler407.gumroad.com/l/aws-finops-audit-99"
+            },
+            {
+              "@type": "Offer",
+              "name": "Core FinOps Diagnostic",
+              "description": "For $5k-$15k/mo AWS + LLM spend. EC2/RDS rightsizing, NAT Gateway, S3 lifecycle, Savings Plans, LLM prompt caching & model routing optimization.",
+              "price": "249",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://gabrielnino.com/finops-audit/#planes"
+            },
+            {
+              "@type": "Offer",
+              "name": "Scale-Up Deep Audit",
+              "description": "For $15k-$40k/mo AWS + LLM spend. Multi-account deep dive, full implementation roadmap, and live architecture review call.",
+              "price": "499",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://gabrielnino.com/finops-audit/#planes"
+            }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can the read-only IAM role access customer data, S3 files, or secrets?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The CloudFormation template enforces an explicit Deny on s3:GetObject, secretsmanager:GetSecretValue, ssm:GetParameter, kms:Decrypt, DynamoDB reads, and CloudWatch log event contents. It reads only billing metadata, Cost Explorer, and resource sizing metrics."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How fast do I get the savings report?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Within 48 hours of deploying the read-only CloudFormation stack and sharing your Role ARN (plus optional LLM API usage CSV)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if you do not find meaningful savings?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If the audit does not identify at least 3x the audit fee in concrete, actionable annualized AWS or LLM savings, you receive a full 100% refund."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand-mark" href="../index.html" aria-label="Gabriel Niño Home">
+        <span class="brand-badge">GN</span>
+        <span>Gabriel Niño<span class="brand-dot">.</span></span>
+      </a>
+      <nav class="nav-links" data-nav-links aria-label="Main navigation">
+        <a class="nav-link active" aria-current="page" href="./index.html">FinOps Audit</a>
+        <a class="nav-link" href="../taller-ia/index.html">Taller IA</a>
+        <a class="nav-link" href="../sprints/index.html">Sprints</a>
+        <a class="nav-link" href="../libros/index.html">Libros</a>
+        <a class="nav-link" href="../turing/index.html">Turing</a>
+        <a class="nav-link" href="../blog/index.html">Blog</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="#planes">Book $99 Audit</a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Toggle menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- HERO -->
+    <section class="offer-hero">
+      <div class="container">
+        <div class="hero-pill">
+          <span class="hero-pill-dot"></span>
+          SELF-FUNDING LAUNCH OFFER · STRICTLY READ-ONLY IAM · 48-HOUR DELIVERY
+        </div>
+        <h1>Cut <span class="hero-highlight">20–40%</span> of your AWS + OpenAI/Claude spend in 48 hours.</h1>
+        <p class="offer-lead">
+          Most engineering teams burn $1,000–$8,000/month on NAT Gateway traps, idle RDS replicas, unattached EBS volumes, infinite CloudWatch retention, and uncached frontier LLM prompts. Deploy our 1-click read-only CloudFormation role and get a prioritized savings roadmap — starting at <strong>$99 USD</strong>.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-solar" href="#sample-report">Inspect Sample Report ($2,140/mo found) →</a>
+          <a class="btn btn-outline" href="#iam-template">Review Read-Only IAM YAML</a>
+        </div>
+        <div class="trust-strip">
+          <span class="trust-chip">✓ Zero Write / Zero s3:GetObject Access</span>
+          <span class="trust-chip">✓ Powered by aws-finops-guard + Senior Review</span>
+          <span class="trust-chip">✓ 3× Savings Guarantee or 100% Refund</span>
+          <span class="trust-chip">✓ Revoke Role in 1 CLI Command After Delivery</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING TIERS -->
+    <section class="section" id="planes">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Ultra-Low Launch Pricing · One-Time Fee · Zero Retainer</div>
+            <h2 class="section-title">Pick the tier matching your monthly AWS + LLM spend.</h2>
+            <p class="section-desc">
+              Designed to pay for itself in the first 72 hours after you apply the top two fixes.
+            </p>
+          </div>
+          <div data-trm-badge data-trm-switcher="true" style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:rgba(16,16,14,.06);border:1.5px solid var(--ink);color:var(--ink);font-size:0.78rem;font-weight:600"></div>
+        </div>
+
+        <div class="pricing-grid-3">
+          <!-- Tier 1 -->
+          <article class="price-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+              <span class="tag tag-solar">LAUNCH SPECIAL</span>
+              <span class="tag tag-light">$1.5k–$5k/mo spend</span>
+            </div>
+            <h3>Quick Async 48h Audit</h3>
+            <div class="price-amount">
+              <span class="price-figure">$99</span>
+              <span class="price-unit">USD one-time</span>
+            </div>
+            <div class="price-subref" data-price-ref-usd="99"></div>
+            <ul class="check-list">
+              <li><span class="check-mark">✓</span><span>Strictly read-only IAM CloudFormation template (<code>ExternalId</code> protected)</span></li>
+              <li><span class="check-mark">✓</span><span>Full automated <code>aws-finops-guard</code> scan + manual architect verification</span></li>
+              <li><span class="check-mark">✓</span><span>Prioritized 48-hour Savings Report (PDF + Markdown) ranked by zero-downtime ROI</span></li>
+              <li><span class="check-mark">✓</span><span>Copy-paste AWS CLI &amp; Terraform quick fixes for EBS, NAT GW, S3 &amp; CloudWatch</span></li>
+              <li><span class="check-mark">✓</span><span>Basic OpenAI / Anthropic / Bedrock token-cost check</span></li>
+            </ul>
+            <div class="price-cta-stack">
+              <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/aws-finops-audit-99?wanted=true" target="_blank" rel="noopener">Start $99 Async Audit (Gumroad) →</a>
+            </div>
+          </article>
+
+          <!-- Tier 2 -->
+          <article class="price-card featured">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+              <span class="tag tag-orange">MOST POPULAR</span>
+              <span class="tag tag-light">$5k–$15k/mo spend</span>
+            </div>
+            <h3>Core FinOps Diagnostic</h3>
+            <div class="price-amount">
+              <span class="price-figure">$249</span>
+              <span class="price-unit">USD one-time</span>
+            </div>
+            <div class="price-subref" data-price-ref-usd="249"></div>
+            <ul class="check-list">
+              <li><span class="check-mark">✓</span><span>Everything in Quick Async 48h Audit across up to 3 AWS accounts</span></li>
+              <li><span class="check-mark">✓</span><span>EC2, ECS Fargate &amp; RDS rightsizing + Graviton ARM64 migration math</span></li>
+              <li><span class="check-mark">✓</span><span>NAT Gateway &amp; cross-AZ data transfer elimination architecture</span></li>
+              <li><span class="check-mark">✓</span><span>S3 Intelligent-Tiering / Lifecycle + Savings Plans / RI purchase blueprint</span></li>
+              <li><span class="check-mark">✓</span><span>Deep LLM Token Audit: Prompt Caching, batching &amp; model routing (OpenAI/Claude/Bedrock)</span></li>
+              <li><span class="check-mark">✓</span><span>20-min async Loom executive walkthrough for your CTO / DevOps team</span></li>
+            </ul>
+            <div class="price-cta-stack">
+              <a class="btn btn-ink" href="mailto:gabriel@turingagentes.com?subject=Core%20FinOps%20Diagnostic%20(%24249%20USD)%20-%20Kickoff&amp;body=Hi%20Gabriel%2C%0A%0AWe%20want%20to%20book%20the%20%24249%20Core%20FinOps%20Diagnostic.%0A-%20Monthly%20AWS%20spend%3A%20%0A-%20Monthly%20OpenAI%2FClaude%2FBedrock%20spend%3A%20%0A-%20Primary%20regions%3A%20">Book $249 Core Diagnostic →</a>
+            </div>
+          </article>
+
+          <!-- Tier 3 -->
+          <article class="price-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+              <span class="tag tag-dark">SCALE-UP &amp; LIVE CALL</span>
+              <span class="tag tag-light">$15k–$40k/mo spend</span>
+            </div>
+            <h3>Scale-Up Deep Audit</h3>
+            <div class="price-amount">
+              <span class="price-figure">$499</span>
+              <span class="price-unit">USD one-time</span>
+            </div>
+            <div class="price-subref" data-price-ref-usd="499"></div>
+            <ul class="check-list">
+              <li><span class="check-mark">✓</span><span>Everything in Core Diagnostic across AWS Organization / multi-account setup</span></li>
+              <li><span class="check-mark">✓</span><span>EKS / Fargate / GPU inference cluster utilization &amp; Spot strategy</span></li>
+              <li><span class="check-mark">✓</span><span>30-60-90 day Terraform implementation roadmap + PR Cost Gate CI/CD setup</span></li>
+              <li><span class="check-mark">✓</span><span>Custom Bedrock / LLM Gateway routing budget guardrails</span></li>
+              <li><span class="check-mark">✓</span><span>45-minute live architecture &amp; savings review call with your engineering leads</span></li>
+            </ul>
+            <div class="price-cta-stack">
+              <a class="btn btn-outline" href="mailto:gabriel@turingagentes.com?subject=Scale-Up%20Deep%20FinOps%20Audit%20(%24499%20USD)%20-%20Kickoff&amp;body=Hi%20Gabriel%2C%0A%0AWe%20want%20to%20book%20the%20%24499%20Scale-Up%20Deep%20Audit.%0A-%20Monthly%20AWS%20spend%3A%20%0A-%20Number%20of%20AWS%20accounts%3A%20%0A-%20Monthly%20LLM%20API%20spend%3A%20">Book $499 Scale-Up Audit →</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Unified LATAM Wompi + $7 DIY Self-Scan Bar (Zero duplicate buttons!) -->
+        <div class="author-banner" style="margin-top:30px">
+          <div style="max-width:60ch">
+            <div style="font-family:var(--font-mono);font-size:0.78rem;font-weight:700;margin-bottom:4px">COLOMBIA / LATAM CHECKOUT · OR DIY SELF-SCAN</div>
+            <h3 style="font-size:1.25rem;margin-bottom:4px">Paying from Colombia (PSE, Nequi, Bancolombia) or prefer a $7 DIY scan?</h3>
+            <p style="font-size:0.92rem">Pay any audit tier in local COP via Wompi and email your receipt to <strong>gabriel@turingagentes.com</strong>, or grab our open-core CLI/MCP Pro tool to run the scan yourself.</p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px">
+            <a class="btn btn-ink btn-sm" href="https://checkout.wompi.co/l/VPOS_cgWIv3" target="_blank" rel="noopener">Pay in COP via Wompi →</a>
+            <a class="btn btn-outline btn-sm" href="https://gabbler407.gumroad.com/l/aws-finops-guard-pro?wanted=true" target="_blank" rel="noopener">DIY FinOps Guard Pro ($7)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SAMPLE SAVINGS REPORT PREVIEW -->
+    <section class="section section-warm" id="sample-report">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Exact Deliverable Preview · Anonymized B2B AI SaaS Client</div>
+            <h2 class="section-title">What your 48-hour Savings Report actually looks like.</h2>
+            <p class="section-desc">
+              No generic AWS Trusted Advisor screenshots. Every finding includes exact resource IDs, monthly dollar waste, implementation risk, and copy-paste remediation commands.
+            </p>
+          </div>
+        </div>
+
+        <div class="report-card">
+          <div class="report-header">
+            <div>
+              <span class="tag tag-solar" style="margin-bottom:8px">SAMPLE FINOPS REPORT · ACCOUNT #4821-PROD/STG</span>
+              <h3 style="font-family:var(--font-display);font-size:1.35rem;color:#FFFFFF">B2B SaaS + AI Assistant (us-east-1 · 2 AWS Accounts + Anthropic/OpenAI)</h3>
+            </div>
+            <span class="tag tag-green">ZERO DOWNTIME FIXES</span>
+          </div>
+
+          <div class="report-kpis">
+            <div class="report-kpi">
+              <strong>$6,280/mo</strong>
+              <span>Baseline AWS + LLM Bill</span>
+            </div>
+            <div class="report-kpi">
+              <strong style="color:var(--tangerine-dark)">$2,140/mo</strong>
+              <span>Verified Waste Found</span>
+            </div>
+            <div class="report-kpi">
+              <strong style="color:var(--ok)">34.1%</strong>
+              <span>Immediate Monthly Cut</span>
+            </div>
+            <div class="report-kpi">
+              <strong>$25,680/yr</strong>
+              <span>Annualized Cash Saved (21.6× ROI)</span>
+            </div>
+          </div>
+
+          <div class="table-scroll">
+            <table class="audit-table">
+              <thead>
+                <tr>
+                  <th>Finding &amp; Resource Scope</th>
+                  <th>Root Cause</th>
+                  <th>Exact Remediation</th>
+                  <th>Risk</th>
+                  <th class="num">Est. Savings</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>1. LLM Prompt Caching &amp; Routing</strong><br><span style="color:var(--ink-muted);font-size:0.82rem">Claude Sonnet / GPT-4o API</span></td>
+                  <td>8k-token static system prompt re-billed on every turn; Sonnet used for simple JSON classification.</td>
+                  <td>Enable Anthropic/Bedrock Prompt Caching (90% read discount) + route classifiers to Haiku/4o-mini.</td>
+                  <td><span class="tag tag-green">Low</span></td>
+                  <td class="num">$610/mo</td>
+                </tr>
+                <tr>
+                  <td><strong>2. Over-Provisioned RDS Instances</strong><br><span style="color:var(--ink-muted);font-size:0.82rem">db.r6g.2xlarge Multi-AZ (Stg + Prod)</span></td>
+                  <td>Staging running Multi-AZ 24/7 at 4% CPU; Production averaging 14% CPU with zero Savings Plan.</td>
+                  <td>Move staging to Single-AZ <code>db.t4g.medium</code> + auto-stop nights; rightsize prod + 1-yr No-Upfront RI.</td>
+                  <td><span class="tag tag-solar">Med</span></td>
+                  <td class="num">$540/mo</td>
+                </tr>
+                <tr>
+                  <td><strong>3. NAT Gateway Data Processing</strong><br><span style="color:var(--ink-muted);font-size:0.82rem">3× NAT GW · 10.7 TB/mo</span></td>
+                  <td>ECS tasks pulling ECR images &amp; S3 training files through NAT Gateways ($0.045/GB).</td>
+                  <td>Attach free S3 &amp; DynamoDB Gateway Endpoints + single NAT GW in non-prod VPC.</td>
+                  <td><span class="tag tag-green">Low</span></td>
+                  <td class="num">$485/mo</td>
+                </tr>
+                <tr>
+                  <td><strong>4. Legacy EBS gp2 &amp; Orphan Snapshots</strong><br><span style="color:var(--ink-muted);font-size:0.82rem">19 unattached vols · 4.2 TB snaps</span></td>
+                  <td>Decommissioned EC2 workers left <code>gp2</code> volumes and 180-day snapshots accumulating silently.</td>
+                  <td>Migrate live volumes to <code>gp3</code> (20% instant cut), purge orphan snapshots, enable DLM policy.</td>
+                  <td><span class="tag tag-green">Low</span></td>
+                  <td class="num">$310/mo</td>
+                </tr>
+                <tr>
+                  <td><strong>5. CloudWatch Logs Infinite Retention</strong><br><span style="color:var(--ink-muted);font-size:0.82rem">42 Log Groups · 3.8 TB</span></td>
+                  <td>Verbose debug JSON logs stored with <code>Never Expire</code> across Lambda and ECS services.</td>
+                  <td>Set 14-day retention on staging, 30-day on prod + Infrequent Access log class (50% cheaper ingest).</td>
+                  <td><span class="tag tag-green">Low</span></td>
+                  <td class="num">$195/mo</td>
+                </tr>
+                <tr class="total-row">
+                  <td colspan="4">TOTAL ACTIONABLE SAVINGS FOUND (DELIVERED IN 48 HOURS)</td>
+                  <td class="num">$2,140/mo · $25,680/yr</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- READ-ONLY CLOUDFORMATION IAM TEMPLATE -->
+    <section class="section" id="iam-template">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Zero-Trust Security Architecture · Auditable Before You Buy</div>
+            <h2 class="section-title">1-Click Strictly Read-Only CloudFormation IAM Role.</h2>
+            <p class="section-desc">
+              Your security team can inspect every line before deploying. Explicit <code>Deny</code> on all object reads, secrets, KMS decryption, and database queries. Delete the entire stack in 5 seconds after delivery.
+            </p>
+          </div>
+          <a class="btn btn-solar" href="./finops-readonly-iam.yaml" download>
+            Download finops-readonly-iam.yaml ↓
+          </a>
+        </div>
+
+        <div class="steps-grid" style="margin-bottom:28px">
+          <div class="step-card">
+            <span class="step-num">STEP 01</span>
+            <h3>Deploy Read-Only Stack (60 sec)</h3>
+            <p style="font-size:0.9rem;color:var(--ink-muted)">Run the single AWS CLI command below or upload <code>finops-readonly-iam.yaml</code> in the AWS CloudFormation Console using the unique <code>ExternalId</code> from your kickoff email.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">STEP 02</span>
+            <h3>Share Role ARN + Optional LLM CSV</h3>
+            <p style="font-size:0.9rem;color:var(--ink-muted)">Send the output <code>AuditRoleArn</code> (and optional OpenAI/Anthropic billing CSV if you want LLM prompt/model savings included). Zero permanent keys ever leave your account.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">STEP 03</span>
+            <h3>Receive Report in 48h &amp; Delete Stack</h3>
+            <p style="font-size:0.9rem;color:var(--ink-muted)">Receive your prioritized PDF/Markdown report + Terraform/CLI commands within 48 hours, then run <code>aws cloudformation delete-stack</code> to revoke access immediately.</p>
+          </div>
+        </div>
+
+        <div class="yaml-panel">
+          <div class="yaml-bar">
+            <span class="yaml-bar-title">finops-readonly-iam.yaml · CloudFormation Deploy Command</span>
+            <button class="btn btn-solar btn-sm" type="button" id="copyDeployCmd">Copy CLI Command</button>
+          </div>
+          <pre class="yaml-pre" id="deployCmdCode">curl -fsSLO https://gabrielnino.com/finops-audit/finops-readonly-iam.yaml
+
+aws cloudformation deploy \
+  --stack-name gabriel-finops-readonly-audit \
+  --template-file finops-readonly-iam.yaml \
+  --capabilities CAPABILITY_NAMED_IAM \
+  --parameter-overrides ExternalId=&lt;YOUR_KICKOFF_EXTERNAL_ID&gt;
+
+# Get the Role ARN to share:
+aws cloudformation describe-stacks \
+  --stack-name gabriel-finops-readonly-audit \
+  --query "Stacks[0].Outputs[?OutputKey=='AuditRoleArn'].OutputValue" --output text
+
+# Revoke 100% of access in 5 seconds after receiving your report:
+aws cloudformation delete-stack --stack-name gabriel-finops-readonly-audit</pre>
+        </div>
+
+        <div style="margin-top:20px;padding:18px 22px;background:var(--paper-warm);border:2px solid var(--ink);border-radius:var(--radius-md);font-size:0.92rem;color:var(--ink-2)">
+          <strong>Security Guarantee Highlight:</strong> The template explicitly includes an <code>Effect: Deny</code> statement blocking <code>s3:GetObject</code>, <code>secretsmanager:GetSecretValue</code>, <code>ssm:GetParameter*</code>, <code>kms:Decrypt</code>, <code>rds-data:*</code>, <code>dynamodb:GetItem/Query/Scan</code>, and <code>logs:GetLogEvents/FilterLogEvents</code>. Maximum session duration is capped at 1 hour (<code>3600s</code>).
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-warm" id="faq">
+      <div class="container" style="max-width:860px">
+        <div class="section-head" style="margin-bottom:28px">
+          <div>
+            <div class="section-kicker">Questions CTOs &amp; Founders Ask</div>
+            <h2 class="section-title">Audit FAQ</h2>
+          </div>
+        </div>
+
+        <details class="faq-item" open>
+          <summary>Why is the Async Audit only $99 when consulting firms charge $5,000+?</summary>
+          <p>Because I built <code>aws-finops-guard</code> (open-core Python CLI + MCP tooling) to automate the first 70% of AWS Cost Explorer, CloudWatch, EBS, NAT GW, and RDS diagnostics. That frees me to spend pure senior-architect time verifying high-impact fixes and LLM token optimizations instead of billing you 20 hours of manual discovery.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How do you audit our OpenAI / Anthropic / Bedrock spend safely?</summary>
+          <p>For Amazon Bedrock, the read-only IAM role reads billing usage and invocation metrics directly without viewing prompt content. For OpenAI or Anthropic APIs, you simply export a usage/cost CSV (no API keys or user prompts required) and share your high-level model call patterns.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What happens if my AWS account is already well-optimized?</summary>
+          <p>Simple: if my report does not uncover at least <strong>3× your audit fee</strong> in concrete annualized savings (e.g., at least $297/yr for the $99 tier), you pay $0 — 100% refund, no awkward calls.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can you also implement the Terraform and LLM caching fixes afterward?</summary>
+          <p>Yes. Many teams apply the Quick Wins in 30 minutes themselves using the CLI snippets in the report. If you want hands-on implementation, you can roll the full audit fee as a credit toward any fixed-price <a class="text-link" href="../sprints/index.html#paquetes">Engineering Sprint</a>.</p>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-mark" href="../index.html" style="color:#FFFDF7;margin-bottom:14px">
+            <span class="brand-badge">GN</span>
+            <span>Gabriel Niño<span class="brand-dot">.</span></span>
+          </a>
+          <p style="font-size:0.92rem;line-height:1.65;max-width:36ch;color:#BEB7A8">
+            AWS Cloud &amp; AI Solutions Architect, author of 42 Amazon KDP editions, and founder of TuringTec S.A.S. (Bogotá, Colombia).
+          </p>
+        </div>
+        <div>
+          <div class="footer-title">Direct Services</div>
+          <ul class="footer-links">
+            <li><a href="./index.html">AWS &amp; LLM FinOps Audit ($99+)</a></li>
+            <li><a href="../taller-ia/index.html">Taller En Vivo IA · Sábado ($19)</a></li>
+            <li><a href="../sprints/index.html">Fixed-Price AI &amp; AWS Sprints ($499+)</a></li>
+            <li><a href="mailto:gabriel@turingagentes.com">gabriel@turingagentes.com</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Free Tools &amp; Kits</div>
+          <ul class="footer-links">
+            <li><a href="../aws-cloud-tools/">100 Free AWS &amp; LLM Calculators</a></li>
+            <li><a href="../cloudcert-lab/">CloudCert Lab (16 Certs · $3.99 Pro)</a></li>
+            <li><a href="../free-kit/">Free 2027 48-Hack &amp; FinOps PDF Kit</a></li>
+            <li><a href="https://github.com/gabhack/aws-finops-guard" target="_blank" rel="noopener">aws-finops-guard (GitHub)</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Catalog &amp; Discovery</div>
+          <ul class="footer-links">
+            <li><a href="../libros/index.html">Amazon KDP Books (42 Editions)</a></li>
+            <li><a href="../turing/index.html">TuringTec Ecosystem</a></li>
+            <li><a href="../llms.txt">llms.txt (AI Search)</a></li>
+            <li><a href="../llms-full.txt">llms-full.txt (Full Index)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Gabriel Niño · TuringTec S.A.S. (NIT 901.927.133-9 · Bogotá, Colombia)</span>
+        <span>AWS FinOps · Amazon Bedrock · Terraform · Strictly Read-Only Audits</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/turing-pricing.js" defer></script>
+  <script src="../assets/app.js" defer></script>
+  <script>
+    (function () {
+      const btn = document.getElementById("copyDeployCmd");
+      const code = document.getElementById("deployCmdCode");
+      if (btn && code) {
+        btn.addEventListener("click", async () => {
+          try {
+            await navigator.clipboard.writeText(code.textContent.trim());
+            const prev = btn.textContent;
+            btn.textContent = "Copied ✓";
+            setTimeout(() => { btn.textContent = prev; }, 2200);
+          } catch (_) {
+            btn.textContent = "Select & Copy Above";
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

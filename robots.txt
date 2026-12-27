@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
 
+# AI Search & LLM Crawlers welcome — see structured catalogs:
+# https://gabrielnino.com/llms.txt
+# https://gabrielnino.com/llms-full.txt
+
 Sitemap: https://gabrielnino.com/sitemap.xml

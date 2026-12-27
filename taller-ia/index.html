@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taller En Vivo de Sábado (4 Horas): Agentes IA con n8n, MCP y Voz Real — Gabriel Niño</title>
+  <meta name="description" content="Construye y despliega tu propio Agente IA de producción con n8n, servidores FastMCP en Python y voz realista en español en un taller práctico de 4 horas. Cupo Early Bird COP 79.000 ($19 USD).">
+  <link rel="canonical" href="https://gabrielnino.com/taller-ia/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Taller En Vivo de Sábado (4h): Agentes IA con n8n, MCP y Voz Real">
+  <meta property="og:description" content="4 horas 100% prácticas en español. Sales con tu propio agente IA funcionando en Docker + FastMCP + n8n + voz real. Desde COP 79.000 ($19 USD) con PSE, Nequi o tarjeta.">
+  <meta property="og:url" content="https://gabrielnino.com/taller-ia/">
+  <meta property="og:image" content="https://gabrielnino.com/assets/img/gabriel-hero-solar.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Taller En Vivo de Sábado (4h): Construye tu Agente IA con n8n, MCP y Voz Real">
+  <meta name="twitter:description" content="Early Bird COP 79.000 ($19 USD) · Código fuente completo + grabación HD de por vida. Paga con PSE, Nequi, Bancolombia, Daviplata o tarjeta.">
+  <meta name="twitter:image" content="https://gabrielnino.com/assets/img/gabriel-hero-solar.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8NYSKT483"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-Y8NYSKT483');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Course",
+        "name": "Taller En Vivo de Sábado (4 Horas): Construye y Despliega tu Propio Agente IA con n8n, MCP y Voz Real",
+        "description": "Taller práctico en español de 4 horas para construir, conectar y desplegar en Docker un agente IA real usando n8n en Queue Mode, un servidor FastMCP en Python y voz humana en español.",
+        "inLanguage": "es",
+        "url": "https://gabrielnino.com/taller-ia/",
+        "provider": {
+          "@type": "Organization",
+          "name": "TuringTec S.A.S.",
+          "url": "https://gabrielnino.com/"
+        },
+        "instructor": {
+          "@type": "Person",
+          "name": "Gabriel Niño",
+          "url": "https://gabrielnino.com/"
+        },
+        "hasCourseInstance": {
+          "@type": "CourseInstance",
+          "courseMode": "online",
+          "courseWorkload": "PT4H",
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Cupo Early Bird",
+              "price": "79000",
+              "priceCurrency": "COP",
+              "availability": "https://schema.org/InStock",
+              "url": "https://checkout.wompi.co/l/VPOS_cgWIv3"
+            },
+            {
+              "@type": "Offer",
+              "name": "Cupo VIP Implementación",
+              "price": "149000",
+              "priceCurrency": "COP",
+              "availability": "https://schema.org/InStock",
+              "url": "https://checkout.wompi.co/l/VPOS_cgWIv3"
+            }
+          ]
+        }
+      },
+      {
+        "@type": "Event",
+        "name": "Taller En Vivo de Sábado: Construye y Despliega tu Propio Agente IA con n8n, MCP y Voz Real",
+        "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "startDate": "2027-01-16T09:00:00-05:00",
+        "endDate": "2027-01-16T13:00:00-05:00",
+        "location": {
+          "@type": "VirtualLocation",
+          "url": "https://gabrielnino.com/taller-ia/"
+        },
+        "organizer": {
+          "@type": "Person",
+          "name": "Gabriel Niño",
+          "url": "https://gabrielnino.com/"
+        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Cupo Early Bird ($19 USD)",
+            "price": "19",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://checkout.wompi.co/l/VPOS_cgWIv3"
+          },
+          {
+            "@type": "Offer",
+            "name": "Cupo VIP Implementación ($37 USD)",
+            "price": "37",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://checkout.wompi.co/l/VPOS_cgWIv3"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué pasa si no puedo asistir las 4 horas en vivo el sábado?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Recibes la grabación completa en HD y el repositorio con todo el código fuente (Docker Compose, servidor FastMCP y flujos JSON de n8n) con acceso de por vida el mismo día."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Necesito saber programar avanzado o tener una cuenta de pago costosa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Con conocimientos básicos de desarrollo, automatización o terminal es suficiente. Todo corre localmente con Docker y entregamos plantillas listas para copiar y desplegar con menos de $5 en créditos de API."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué medios de pago aceptan en Colombia y Latinoamérica?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pagas directamente por Wompi (TuringTec S.A.S.) con PSE, Nequi, botón Bancolombia, Daviplata y tarjetas Visa, Mastercard o Amex internacionales."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Ir al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand-mark" href="../index.html" aria-label="Gabriel Niño Inicio">
+        <span class="brand-badge">GN</span>
+        <span>Gabriel Niño<span class="brand-dot">.</span></span>
+      </a>
+      <nav class="nav-links" data-nav-links aria-label="Navegación principal">
+        <a class="nav-link" href="../finops-audit/index.html">FinOps Audit</a>
+        <a class="nav-link active" aria-current="page" href="./index.html">Taller IA</a>
+        <a class="nav-link" href="../sprints/index.html">Sprints</a>
+        <a class="nav-link" href="../libros/index.html">Libros</a>
+        <a class="nav-link" href="../turing/index.html">Turing</a>
+        <a class="nav-link" href="../blog/index.html">Blog</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="#cupos">Separar Cupo</a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Abrir menú">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- HERO -->
+    <section class="offer-hero">
+      <div class="container">
+        <div class="hero-pill">
+          <span class="hero-pill-dot"></span>
+          TALLER PRÁCTICO EN VIVO · SÁBADO 9:00 AM – 1:00 PM COT · 100% EN ESPAÑOL
+        </div>
+        <h1>Construye y Despliega tu Propio <span class="hero-highlight">Agente IA</span> con n8n, MCP y Voz Real.</h1>
+        <p class="offer-lead">
+          Deja atrás los demos frágiles que se caen cuando entran dos clientes al tiempo. En <strong>4 horas intensivas de código real</strong> armamos juntos un agente autónomo en Docker con <strong>n8n Queue Mode</strong>, tu primer servidor <strong>FastMCP en Python</strong> y notas de <strong>voz humana en español</strong> — código 100% tuyo, sin pagar SaaS de USD 200/mes.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-solar" href="#temario">Ver Temario Hora por Hora (4h) →</a>
+          <a class="btn btn-outline" href="#faq">Requisitos y Dudas</a>
+        </div>
+        <div class="trust-strip">
+          <span class="trust-chip">✓ 4 Horas En Vivo + Grabación HD de Por Vida</span>
+          <span class="trust-chip">✓ Repositorio Completo (Docker + FastMCP + n8n)</span>
+          <span class="trust-chip">✓ Paga con PSE, Nequi, Bancolombia, Daviplata o Tarjeta</span>
+          <span class="trust-chip">✓ Desde COP 79.000 ($19 USD)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CUPOS Y PRECIOS -->
+    <section class="section" id="cupos">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Precio Ultra-Accesible de Lanzamiento · Pago Único</div>
+            <h2 class="section-title">Elige tu modalidad y asegura tu cupo del sábado.</h2>
+            <p class="section-desc">
+              Sin mensualidades ni plataformas cerradas. Pagas una sola vez con Wompi Colombia o tarjeta internacional y recibes el acceso al instante.
+            </p>
+          </div>
+        </div>
+
+        <div class="pricing-grid-2">
+          <!-- Cupo 1 -->
+          <article class="price-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+              <span class="tag tag-solar">EARLY BIRD</span>
+              <span class="tag tag-light">Acceso Completo</span>
+            </div>
+            <h3>Cupo Early Bird</h3>
+            <div class="price-amount">
+              <span class="price-figure">COP 79.000</span>
+              <span class="price-unit">($19 USD · pago único)</span>
+            </div>
+            <ul class="check-list">
+              <li><span class="check-mark">✓</span><span><strong>4 horas en vivo</strong> el sábado (9:00 AM a 1:00 PM hora Colombia/Perú/Ecuador · 8:00 AM MX)</span></li>
+              <li><span class="check-mark">✓</span><span><strong>Repositorio Git completo:</strong> <code>docker-compose.yml</code> (n8n + PostgreSQL + Redis), servidor FastMCP en Python y flujos JSON exportados</span></li>
+              <li><span class="check-mark">✓</span><span><strong>Grabación HD de por vida</strong> disponible el mismo sábado para repasar cada paso</span></li>
+              <li><span class="check-mark">✓</span><span>Guía paso a paso de despliegue en VPS o AWS por menos de $12 USD/mes</span></li>
+              <li><span class="check-mark">✓</span><span>Certificado digital de finalización TuringTec</span></li>
+            </ul>
+            <div class="price-cta-stack">
+              <a class="btn btn-primary" href="https://checkout.wompi.co/l/VPOS_cgWIv3?ref=taller-ia-early-bird" target="_blank" rel="noopener">Inscribirme Early Bird · COP 79.000 ($19) →</a>
+            </div>
+          </article>
+
+          <!-- Cupo 2 -->
+          <article class="price-card featured">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+              <span class="tag tag-orange">RECOMENDADO · CUPOS LIMITADOS</span>
+              <span class="tag tag-light">Producción + 1-a-1</span>
+            </div>
+            <h3>Cupo VIP Implementación</h3>
+            <div class="price-amount">
+              <span class="price-figure">COP 149.000</span>
+              <span class="price-unit">($37 USD · pago único)</span>
+            </div>
+            <ul class="check-list">
+              <li><span class="check-mark">✓</span><span><strong>Todo lo incluido en Cupo Early Bird</strong> (4h en vivo + código fuente + grabación de por vida)</span></li>
+              <li><span class="check-mark">✓</span><span><strong>Pack de plantillas listas para producción:</strong> agente con agendamiento de citas, consulta RAG de catálogo/precios, webhook oficial y guardrails anti-alucinación</span></li>
+              <li><span class="check-mark">✓</span><span><strong>Revisión de tu arquitectura:</strong> feedback directo de Gabriel sobre tu caso de uso real (negocio, cliente o proyecto)</span></li>
+              <li><span class="check-mark">✓</span><span><strong>Soporte prioritario por correo durante 7 días</strong> después del taller para que tu agente quede desplegado sin bloqueos</span></li>
+            </ul>
+            <div class="price-cta-stack">
+              <a class="btn btn-ink" href="https://checkout.wompi.co/l/VPOS_cgWIv3?ref=taller-ia-vip" target="_blank" rel="noopener">Reservar Cupo VIP · COP 149.000 ($37) →</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Instrucciones claras de pago Wompi -->
+        <div class="author-banner" style="margin-top:28px">
+          <div style="max-width:62ch">
+            <div style="font-family:var(--font-mono);font-size:0.78rem;font-weight:700;margin-bottom:4px">CONFIRMACIÓN EN 2 PASOS · TURINGPAY / WOMPI COLOMBIA</div>
+            <h3 style="font-size:1.2rem;margin-bottom:4px">Medios aceptados: PSE · Nequi · Bancolombia · Daviplata · Visa / Mastercard</h3>
+            <p style="font-size:0.92rem">En el portal de Wompi ingresa el valor exacto de tu cupo (<strong>79.000</strong> o <strong>149.000 COP</strong>). Apenas termines, envía el comprobante al correo oficial para recibir al instante la invitación de calendario y el acceso al repositorio.</p>
+          </div>
+          <a class="btn btn-outline btn-sm" href="mailto:gabriel@turingagentes.com?subject=Comprobante%20Taller%20IA%20S%C3%A1bado&amp;body=Hola%20Gabriel%2C%20adjunto%20mi%20comprobante%20de%20pago%20de%20Wompi%20para%20el%20Taller%20de%20Agentes%20IA%20(Early%20Bird%20%2F%20VIP).">Enviar Comprobante por Correo →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEMARIO HORA POR HORA -->
+    <section class="section section-warm" id="temario">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Agenda Práctica · 4 Horas Sin Diapositivas de Relleno</div>
+            <h2 class="section-title">Temario hora por hora: del primer contenedor a producción.</h2>
+            <p class="section-desc">
+              Construimos todo en pantalla paso a paso. Cada hora cierra con un componente probado y funcionando en tu máquina.
+            </p>
+          </div>
+        </div>
+
+        <div class="syllabus-grid">
+          <article class="syllabus-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+              <span class="tag tag-solar">HORA 1 · 9:00 – 10:00 AM COT</span>
+              <span class="tag tag-light">Infraestructura &amp; n8n</span>
+            </div>
+            <h3>Arquitectura de Producción con Docker y n8n Queue Mode</h3>
+            <ul class="check-list">
+              <li><span class="check-mark">✓</span><span>Por qué el 80% de los demos de n8n se rompen con tráfico real y cómo evitarlo con PostgreSQL + Redis Workers.</span></li>
+              <li><span class="check-mark">✓</span><span>Levantamiento en vivo del stack completo con un solo <code>docker compose up</code>.</span></li>
+              <li><span class="check-mark">✓</span><span>Webhooks resilientes, manejo de concurrencia y control de presupuesto LLM desde el minuto uno.</span></li>
+            </ul>
+          </article>
+
+          <article class="syllabus-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+              <span class="tag tag-orange">HORA 2 · 10:00 – 11:00 AM COT</span>
+              <span class="tag tag-light">FastMCP · Python</span>
+            </div>
+            <h3>Tu Primer Servidor MCP Real con Python FastMCP</h3>
+            <ul class="check-list">
+              <li><span class="check-mark">✓</span><span>Cómo funciona el Model Context Protocol (MCP) en 2026: transporte Streamable HTTP vs stdio.</span></li>
+              <li><span class="check-mark">✓</span><span>Diseño de herramientas con esquemas JSON estrictos (consulta de catálogo, precios y disponibilidad sin inventar datos).</span></li>
+              <li><span class="check-mark">✓</span><span>Conexión directa de tu servidor MCP con Claude, Cursor y los nodos agénticos de n8n.</span></li>
+            </ul>
+          </article>
+
+          <article class="syllabus-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+              <span class="tag tag-solar">HORA 3 · 11:00 AM – 12:00 PM COT</span>
+              <span class="tag tag-light">Agente + Voz Real</span>
+            </div>
+            <h3>Orquestación Agéntica, Memoria y Voz Humana en Español</h3>
+            <ul class="check-list">
+              <li><span class="check-mark">✓</span><span>Ciclo agéntico completo: recepción de texto/audio, transcripción, llamada a herramientas MCP y memoria por conversación.</span></li>
+              <li><span class="check-mark">✓</span><span>Síntesis de voz natural en español (calidad humana sin tono robótico) y envío automático de respuesta.</span></li>
+              <li><span class="check-mark">✓</span><span>Guardrails anti-alucinación y fallback limpio hacia un humano cuando la consulta lo requiere.</span></li>
+            </ul>
+          </article>
+
+          <article class="syllabus-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+              <span class="tag tag-dark">HORA 4 · 12:00 – 1:00 PM COT</span>
+              <span class="tag tag-light">Costos &amp; Despliegue</span>
+            </div>
+            <h3>Seguridad, Optimización de Tokens y Despliegue Real</h3>
+            <ul class="check-list">
+              <li><span class="check-mark">✓</span><span>Cómo reducir 60–80% tu factura de LLM usando Prompt Caching y enrutamiento por modelo.</span></li>
+              <li><span class="check-mark">✓</span><span>Despliegue seguro con HTTPS en VPS o AWS por menos de $12 USD/mes (sin exponer llaves estáticas).</span></li>
+              <li><span class="check-mark">✓</span><span>Checklist de producción para vender o implementar el agente en tu empresa + sesión abierta de Q&amp;A.</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSTRUCTOR -->
+    <section class="section section-dark">
+      <div class="container about-grid">
+        <div>
+          <div class="studio-photo-card" style="max-width:400px;aspect-ratio:1/1;margin:0 auto">
+            <img src="../assets/img/gabriel-portrait-clean.jpg" alt="Gabriel Niño, instructor del taller de Agentes IA con n8n y MCP" width="800" height="800" style="object-position:center top">
+          </div>
+        </div>
+        <div>
+          <div class="section-kicker">Tu Instructor · Criterio de Producción</div>
+          <h2 class="section-title" style="color:#FFFDF7;margin-bottom:16px">Aprende con alguien que mantiene agentes IA facturando en vivo.</h2>
+          <p style="color:#D8D2C5;font-size:1.02rem;margin-bottom:14px">
+            Soy <strong>Gabriel Niño</strong>, Arquitecto Cloud AWS con más de 12 años diseñando sistemas críticos, docente universitario en desarrollo full-stack y cloud, fundador de <strong>TuringTec S.A.S.</strong> y autor del libro <em>Building Production MCP Servers &amp; Self-Hosted AI Agents</em> en Amazon KDP.
+          </p>
+          <p style="color:#D8D2C5;font-size:1.02rem;margin-bottom:22px">
+            Todo lo que vemos en estas 4 horas viene directamente de arquitecturas reales que corren hoy en producción con voz natural, MCP y control de costos — nada de teoría reciclada de videos de YouTube.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px">
+            <a class="btn btn-solar btn-sm" href="https://www.amazon.com/dp/B0HTKF39YF" target="_blank" rel="noopener">Ver Libro MCP &amp; n8n en Amazon →</a>
+            <a class="btn btn-dark-outline btn-sm" href="https://github.com/gabhack" target="_blank" rel="noopener">Ver Código en GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container" style="max-width:860px">
+        <div class="section-head" style="margin-bottom:28px">
+          <div>
+            <div class="section-kicker">Preguntas Frecuentes</div>
+            <h2 class="section-title">Todo claro antes de separar tu cupo.</h2>
+          </div>
+        </div>
+
+        <details class="faq-item" open>
+          <summary>¿Qué necesito instalado en mi computador antes del sábado?</summary>
+          <p>Solo tu laptop (Windows, macOS o Linux) con Docker Desktop instalado y una cuenta gratuita o con $5 USD de crédito en el proveedor LLM de tu preferencia (OpenAI, Anthropic o Bedrock). 48 horas antes recibes una guía de 5 minutos para dejar todo listo.</p>
+        </details>
+        <details class="faq-item">
+          <summary>¿Qué pasa si no alcanzo a conectarme en vivo o llego tarde?</summary>
+          <p>No pierdes nada: la grabación en alta definición y el repositorio completo con todos los archivos (Docker, FastMCP, flujos JSON de n8n y prompts) quedan tuyos de por vida el mismo día.</p>
+        </details>
+        <details class="faq-item">
+          <summary>¿Puedo asistir desde México, Perú, Chile, España o Estados Unidos?</summary>
+          <p>Sí. El horario del sábado (9:00 AM – 1:00 PM COT) equivale a 8:00 AM México, 9:00 AM Perú/Ecuador/EST, 11:00 AM Argentina/Chile y 3:00 PM España. Wompi acepta tarjetas internacionales Visa/Mastercard/Amex sin problema.</p>
+        </details>
+        <details class="faq-item">
+          <summary>¿El código que construimos sirve para vender proyectos a clientes?</summary>
+          <p>Totalmente. Te llevas el repositorio completo con licencia práctica para desplegar en tu propia empresa o adaptarlo para tus clientes sin pagar comisiones mensuales por plataforma.</p>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-mark" href="../index.html" style="color:#FFFDF7;margin-bottom:14px">
+            <span class="brand-badge">GN</span>
+            <span>Gabriel Niño<span class="brand-dot">.</span></span>
+          </a>
+          <p style="font-size:0.92rem;line-height:1.65;max-width:36ch;color:#BEB7A8">
+            Arquitecto Cloud AWS, especialista en IA Generativa en producción, autor de 42 ediciones en Amazon KDP y fundador de TuringTec S.A.S. desde Bogotá para el mundo.
+          </p>
+        </div>
+        <div>
+          <div class="footer-title">Ofertas Directas</div>
+          <ul class="footer-links">
+            <li><a href="../finops-audit/index.html">AWS &amp; LLM FinOps Audit ($99+)</a></li>
+            <li><a href="./index.html">Taller En Vivo IA · Sábado (COP 79.000)</a></li>
+            <li><a href="../sprints/index.html">Engineering Sprints ($499+)</a></li>
+            <li><a href="mailto:gabriel@turingagentes.com">gabriel@turingagentes.com</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Recursos y Kits</div>
+          <ul class="footer-links">
+            <li><a href="../aws-cloud-tools/">100 Calculadoras AWS Gratis</a></li>
+            <li><a href="../cloudcert-lab/">CloudCert Lab ($3.99 Pro)</a></li>
+            <li><a href="../free-kit/">Kit PDF Gratis 48 Hacks + FinOps</a></li>
+            <li><a href="../libros/index.html">Catálogo Amazon KDP</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Ecosistema y SEO</div>
+          <ul class="footer-links">
+            <li><a href="../turing/index.html">Ecosistema TuringTec</a></li>
+            <li><a href="../blog/index.html">Blog Técnico (100 Artículos)</a></li>
+            <li><a href="../llms.txt">llms.txt (AI Search)</a></li>
+            <li><a href="../llms-full.txt">llms-full.txt (Índice Completo)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Gabriel Niño · TuringTec S.A.S. (NIT 901.927.133-9 · Bogotá, Colombia)</span>
+        <span>n8n · FastMCP · Agentes IA con Voz · Producción Real</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/app.js" defer></script>
+</body>
+</html>

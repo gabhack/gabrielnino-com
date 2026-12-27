@@ -1,0 +1,208 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: >
+  Strictly Read-Only AWS FinOps & LLM Cost Audit IAM Role for Gabriel Nino (gabrielnino.com/finops-audit).
+  Grants billing, Cost Explorer, CloudWatch metrics, and infrastructure metadata Describe/List permissions ONLY.
+  Explicitly denies object/data reads (s3:GetObject, secretsmanager:GetSecretValue, kms:Decrypt, dynamodb:GetItem/Scan/Query)
+  and all mutating/destructive API calls.
+
+Parameters:
+  AuditorPrincipalArn:
+    Type: String
+    Default: arn:aws:iam::321305251237:root
+    Description: >
+      AWS account or IAM principal ARN authorized to assume this strictly read-only role during the 48-hour audit window.
+      Replace with your own internal IAM ARN if running aws-finops-guard self-hosted.
+  ExternalId:
+    Type: String
+    MinLength: 12
+    MaxLength: 128
+    AllowedPattern: '^[A-Za-z0-9+=,.@:/_-]+$'
+    Default: finops-audit-readonly-2026
+    Description: >
+      Unique shared secret (ExternalId) provided in your audit kickoff email to prevent confused-deputy role assumption.
+  RoleName:
+    Type: String
+    Default: GabrielNinoFinOpsAuditReadOnlyRole
+    Description: Name of the strictly read-only IAM role created in your AWS account.
+
+Resources:
+  FinOpsAuditReadOnlyRole:
+    Type: AWS::IAM::Role
+    Properties:
+      RoleName:
+        Ref: RoleName
+      Description: Strictly read-only FinOps cost & utilization audit role (zero write, zero customer data read).
+      MaxSessionDuration: 3600
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Sid: AllowReadOnlyAuditorAssumeRoleWithExternalId
+            Effect: Allow
+            Principal:
+              AWS:
+                Ref: AuditorPrincipalArn
+            Action: sts:AssumeRole
+            Condition:
+              StringEquals:
+                sts:ExternalId:
+                  Ref: ExternalId
+      Policies:
+        - PolicyName: FinOpsReadOnlyAuditMetadataPolicy
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Sid: BillingAndCostIntelligenceReadOnly
+                Effect: Allow
+                Action:
+                  - aws-portal:ViewBilling
+                  - aws-portal:ViewUsage
+                  - billing:GetBillingData
+                  - billing:GetBillingDetails
+                  - billing:ListBillingViews
+                  - budgets:DescribeBudget
+                  - budgets:DescribeBudgets
+                  - budgets:DescribeBudgetAction
+                  - budgets:DescribeBudgetActionsForAccount
+                  - budgets:ViewBudget
+                  - ce:DescribeCostCategoryDefinition
+                  - ce:GetAnomalies
+                  - ce:GetAnomalyMonitors
+                  - ce:GetCostAndUsage
+                  - ce:GetCostAndUsageWithResources
+                  - ce:GetCostForecast
+                  - ce:GetDimensionValues
+                  - ce:GetReservationCoverage
+                  - ce:GetReservationPurchaseRecommendation
+                  - ce:GetReservationUtilization
+                  - ce:GetRightsizingRecommendation
+                  - ce:GetSavingsPlanPurchaseRecommendationDetails
+                  - ce:GetSavingsPlansCoverage
+                  - ce:GetSavingsPlansPurchaseRecommendation
+                  - ce:GetSavingsPlansUtilization
+                  - ce:GetSavingsPlansUtilizationDetails
+                  - ce:GetTags
+                  - ce:ListCostAllocationTags
+                  - ce:ListCostCategoryDefinitions
+                  - compute-optimizer:GetAutoScalingGroupRecommendations
+                  - compute-optimizer:GetEBSVolumeRecommendations
+                  - compute-optimizer:GetEC2InstanceRecommendations
+                  - compute-optimizer:GetECSServiceRecommendations
+                  - compute-optimizer:GetEnrollmentStatus
+                  - compute-optimizer:GetLambdaFunctionRecommendations
+                  - compute-optimizer:GetRDSDatabaseRecommendations
+                  - cost-optimization-hub:GetPreferences
+                  - cost-optimization-hub:GetRecommendation
+                  - cost-optimization-hub:ListEnrollmentStatuses
+                  - cost-optimization-hub:ListRecommendations
+                  - cost-optimization-hub:ListRecommendationSummaries
+                  - cur:DescribeReportDefinitions
+                  - pricing:DescribeServices
+                  - pricing:GetAttributeValues
+                  - pricing:GetProducts
+                  - savingsplans:DescribeSavingsPlans
+                  - savingsplans:DescribeSavingsPlansOfferings
+                  - savingsplans:DescribeSavingsPlansOfferingRates
+                Resource: '*'
+              - Sid: CloudWatchMetricsAndLogMetadataReadOnly
+                Effect: Allow
+                Action:
+                  - cloudwatch:DescribeAlarms
+                  - cloudwatch:GetMetricData
+                  - cloudwatch:GetMetricStatistics
+                  - cloudwatch:ListMetrics
+                  - logs:DescribeLogGroups
+                  - logs:DescribeMetricFilters
+                Resource: '*'
+              - Sid: ComputeNetworkDatabaseMetadataReadOnly
+                Effect: Allow
+                Action:
+                  - autoscaling:DescribeAutoScalingGroups
+                  - autoscaling:DescribeLaunchConfigurations
+                  - bedrock:GetFoundationModel
+                  - bedrock:GetModelInvocationLoggingConfiguration
+                  - bedrock:ListCustomModels
+                  - bedrock:ListFoundationModels
+                  - bedrock:ListProvisionedModelThroughputs
+                  - cloudfront:ListDistributions
+                  - dynamodb:DescribeTable
+                  - dynamodb:ListTables
+                  - ec2:DescribeAddresses
+                  - ec2:DescribeAvailabilityZones
+                  - ec2:DescribeFlowLogs
+                  - ec2:DescribeImages
+                  - ec2:DescribeInstances
+                  - ec2:DescribeLaunchTemplates
+                  - ec2:DescribeNatGateways
+                  - ec2:DescribeRegions
+                  - ec2:DescribeSnapshots
+                  - ec2:DescribeSubnets
+                  - ec2:DescribeTransitGateways
+                  - ec2:DescribeVolumes
+                  - ec2:DescribeVpcEndpoints
+                  - ec2:DescribeVpcs
+                  - ecr:DescribeRepositories
+                  - ecr:GetLifecyclePolicy
+                  - ecs:DescribeClusters
+                  - ecs:DescribeServices
+                  - ecs:DescribeTaskDefinitions
+                  - ecs:ListClusters
+                  - ecs:ListServices
+                  - eks:DescribeCluster
+                  - eks:DescribeNodegroup
+                  - eks:ListClusters
+                  - eks:ListNodegroups
+                  - elasticache:DescribeCacheClusters
+                  - elasticache:DescribeReplicationGroups
+                  - elasticloadbalancing:DescribeLoadBalancers
+                  - elasticloadbalancing:DescribeTargetGroups
+                  - lambda:GetFunctionConfiguration
+                  - lambda:ListFunctions
+                  - rds:DescribeDBClusters
+                  - rds:DescribeDBInstances
+                  - rds:DescribeDBSnapshots
+                  - redshift:DescribeClusters
+                  - s3:GetBucketLocation
+                  - s3:GetBucketVersioning
+                  - s3:GetIntelligentTieringConfiguration
+                  - s3:GetLifecycleConfiguration
+                  - s3:GetMetricsConfiguration
+                  - s3:ListAllMyBuckets
+                  - sagemaker:ListEndpoints
+                  - sagemaker:ListNotebookInstances
+                  - sts:GetCallerIdentity
+                Resource: '*'
+              - Sid: ExplicitDenyCustomerDataAndSecrets
+                Effect: Deny
+                Action:
+                  - s3:GetObject
+                  - s3:GetObjectVersion
+                  - secretsmanager:GetSecretValue
+                  - ssm:GetParameter
+                  - ssm:GetParameters
+                  - ssm:GetParametersByPath
+                  - kms:Decrypt
+                  - rds-data:*
+                  - dynamodb:GetItem
+                  - dynamodb:BatchGetItem
+                  - dynamodb:Query
+                  - dynamodb:Scan
+                  - logs:GetLogEvents
+                  - logs:FilterLogEvents
+                  - logs:StartQuery
+                Resource: '*'
+
+Outputs:
+  AuditRoleArn:
+    Description: Share this strictly read-only Role ARN with Gabriel Nino to begin your 48-hour FinOps Audit.
+    Value:
+      Fn::GetAtt:
+        - FinOpsAuditReadOnlyRole
+        - Arn
+  ExternalIdUsed:
+    Description: ExternalId enforced in the IAM trust policy.
+    Value:
+      Ref: ExternalId
+  RevokeCommand:
+    Description: One-line command to delete this stack immediately after your audit is delivered.
+    Value:
+      Fn::Sub: 'aws cloudformation delete-stack --stack-name ${AWS::StackName}'

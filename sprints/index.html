@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fixed-Price AI &amp; AWS Engineering Sprints ($499–$1,999) — Gabriel Niño</title>
+  <meta name="description" content="Fixed-scope, fixed-price AI and AWS cloud engineering sprints delivered in 7–14 days. Custom MCP servers &amp; n8n workflows ($499), Production AI Agents + RAG ($1,299), and AWS Terraform Infrastructure ($1,999).">
+  <link rel="canonical" href="https://gabrielnino.com/sprints/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fixed-Price AI &amp; AWS Engineering Sprints (7–14 Days) — Gabriel Niño">
+  <meta property="og:description" content="Ship production MCP servers, n8n AI workflows, RAG agents, or AWS Terraform IaC in 7–14 days with 100% repo ownership and launch pricing from $499 USD.">
+  <meta property="og:url" content="https://gabrielnino.com/sprints/">
+  <meta property="og:image" content="https://gabrielnino.com/assets/img/gabriel-hero-solar.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fixed-Price AI &amp; AWS Engineering Sprints ($499–$1,999 USD)">
+  <meta name="twitter:description" content="Custom MCP Server / n8n ($499 · 7d), Production AI Agent + RAG + CRM ($1,299 · 14d), AWS Terraform for AI/SaaS ($1,999 · 14d).">
+  <meta name="twitter:image" content="https://gabrielnino.com/assets/img/gabriel-hero-solar.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8NYSKT483"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-Y8NYSKT483');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "name": "Fixed-Price AI & AWS Cloud Engineering Sprints",
+        "serviceType": "AI Agent, MCP Server & AWS Terraform Engineering",
+        "url": "https://gabrielnino.com/sprints/",
+        "description": "Fixed-scope 7-to-14-day production engineering sprints covering custom MCP servers, n8n AI workflows, RAG + CRM agents, and AWS Terraform SaaS infrastructure.",
+        "provider": {
+          "@type": "Person",
+          "name": "Gabriel Niño",
+          "url": "https://gabrielnino.com/",
+          "jobTitle": "AWS Cloud & AI Solutions Architect"
+        },
+        "areaServed": "Worldwide",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Fixed-Price Engineering Sprints",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "name": "Sprint 1 — Custom MCP Server or n8n AI Workflow (7 Days)",
+              "description": "Production FastMCP server or Dockerized n8n AI workflow with strict JSON schemas, retries, auth, and handover docs.",
+              "price": "499",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://gabrielnino.com/sprints/#paquetes"
+            },
+            {
+              "@type": "Offer",
+              "name": "Sprint 2 — Production AI Agent + RAG + CRM Integration (14 Days)",
+              "description": "Production AI agent connected to your knowledge base (hybrid RAG), CRM/webhooks, prompt caching, guardrails, and observability.",
+              "price": "1299",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://gabrielnino.com/sprints/#paquetes"
+            },
+            {
+              "@type": "Offer",
+              "name": "Sprint 3 — AWS Terraform Infrastructure for AI / SaaS (14 Days)",
+              "description": "Production Terraform IaC for AWS AI/SaaS: ECS Fargate ARM64 or Lambda, PostgreSQL RDS, VPC private networking, GitHub Actions OIDC keyless CI/CD, and Bedrock budget alarms.",
+              "price": "1999",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://gabrielnino.com/sprints/#paquetes"
+            }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Who owns the source code and Terraform modules?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You own 100% of the code, repositories, prompts, and Terraform state from day one. Everything is pushed directly to your GitHub/GitLab organization."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are milestones and payments structured?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "50% at scope lock (Day 0) and 50% upon verified staging/production delivery and walkthrough handover. Invoices available in USD globally or COP via Wompi."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand-mark" href="../index.html" aria-label="Gabriel Niño Home">
+        <span class="brand-badge">GN</span>
+        <span>Gabriel Niño<span class="brand-dot">.</span></span>
+      </a>
+      <nav class="nav-links" data-nav-links aria-label="Main navigation">
+        <a class="nav-link" href="../finops-audit/index.html">FinOps Audit</a>
+        <a class="nav-link" href="../taller-ia/index.html">Taller IA</a>
+        <a class="nav-link active" aria-current="page" href="./index.html">Sprints</a>
+        <a class="nav-link" href="../libros/index.html">Libros</a>
+        <a class="nav-link" href="../turing/index.html">Turing</a>
+        <a class="nav-link" href="../blog/index.html">Blog</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="#paquetes">View Packages</a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Toggle menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- HERO -->
+    <section class="offer-hero">
+      <div class="container">
+        <div class="hero-pill">
+          <span class="hero-pill-dot"></span>
+          FIXED-PRICE LAUNCH SPRINTS · 7–14 DAY DELIVERY · 100% CODE OWNERSHIP
+        </div>
+        <h1>Production <span class="hero-highlight">AI &amp; AWS</span> code shipped in 7–14 days.</h1>
+        <p class="offer-lead">
+          Skip $15,000 agency retainers and 6-week discovery decks. Work directly with a Senior AWS &amp; AI Solutions Architect to ship a tested MCP server, production RAG agent, or Terraform cloud foundation on a locked scope and fixed USD price — starting at <strong>$499</strong>.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-solar" href="#portafolio">Inspect Live Production Proof →</a>
+          <a class="btn btn-outline" href="#proceso">How Delivery Works</a>
+        </div>
+        <div class="trust-strip">
+          <span class="trust-chip">✓ Direct Senior Architect (Zero Junior Handoff)</span>
+          <span class="trust-chip">✓ Daily Git Commits + Staging Preview</span>
+          <span class="trust-chip">✓ US EST / COT Timezone Overlap</span>
+          <span class="trust-chip">✓ 14-Day Post-Launch Bug Warranty</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 FIXED-SCOPE SPRINT PACKAGES -->
+    <section class="section" id="paquetes">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Launch Pricing · Fixed Scope · Zero Hourly Surprises</div>
+            <h2 class="section-title">Three high-velocity sprints built to ship fast.</h2>
+            <p class="section-desc">
+              50% kickoff / 50% on verified handover. Every deliverable lands directly in your Git repository with tests, Docker/Terraform configs, and a recorded walkthrough.
+            </p>
+          </div>
+          <div data-trm-badge data-trm-switcher="true" style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:rgba(16,16,14,.06);border:1.5px solid var(--ink);color:var(--ink);font-size:0.78rem;font-weight:600"></div>
+        </div>
+
+        <div class="pricing-grid-3">
+          <!-- Sprint 1 -->
+          <article class="price-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+              <span class="tag tag-solar">SPRINT 1 · 7 DAYS</span>
+              <span class="tag tag-light">Fast Win</span>
+            </div>
+            <h3>Custom MCP Server or n8n AI Workflow</h3>
+            <div class="price-amount">
+              <span class="price-figure">$499</span>
+              <span class="price-unit">USD fixed · 7 days</span>
+            </div>
+            <div class="price-subref" data-price-ref-usd="499"></div>
+            <ul class="check-list">
+              <li><span class="check-mark">✓</span><span>1 production FastMCP server (Python/TS, Streamable HTTP or stdio) <em>OR</em> 1 Dockerized n8n AI workflow</span></li>
+              <li><span class="check-mark">✓</span><span>Up to 5 typed tool endpoints / API integrations with strict JSON schema validation</span></li>
+              <li><span class="check-mark">✓</span><span>Auth headers, structured retries, rate limits, and unit tests</span></li>
+              <li><span class="check-mark">✓</span><span>Docker Compose deployment + client config for Claude, Cursor, or n8n</span></li>
+              <li><span class="check-mark">✓</span><span>Full README + 10-min Loom handover walkthrough</span></li>
+            </ul>
+            <div class="price-cta-stack">
+              <a class="btn btn-primary" href="mailto:gabriel@turingagentes.com?subject=Sprint%201%20(%24499%20USD)%20-%20Custom%20MCP%20Server%20or%20n8n%20Workflow&amp;body=Hi%20Gabriel%2C%0A%0AI%20want%20to%20scope%20Sprint%201%20(%24499%20%2F%207%20days).%0A-%20What%20we%20want%20to%20automate%20or%20connect%3A%20%0A-%20Target%20APIs%20%2F%20systems%3A%20%0A-%20Desired%20start%20date%3A%20">Scope Sprint 1 ($499) →</a>
+            </div>
+          </article>
+
+          <!-- Sprint 2 -->
+          <article class="price-card featured">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+              <span class="tag tag-orange">SPRINT 2 · 14 DAYS · MOST POPULAR</span>
+              <span class="tag tag-light">End-to-End Agent</span>
+            </div>
+            <h3>Production AI Agent + RAG + CRM Integration</h3>
+            <div class="price-amount">
+              <span class="price-figure">$1,299</span>
+              <span class="price-unit">USD fixed · 14 days</span>
+            </div>
+            <div class="price-subref" data-price-ref-usd="1299"></div>
+            <ul class="check-list">
+              <li><span class="check-mark">✓</span><span>Complete multi-turn AI agent (Bedrock, Claude, or OpenAI) built for real customer/internal traffic</span></li>
+              <li><span class="check-mark">✓</span><span>Hybrid RAG pipeline over your docs/catalog (PostgreSQL pgvector or Bedrock KB) with citation grounding</span></li>
+              <li><span class="check-mark">✓</span><span>Live CRM / Calendar / Webhook integration (HubSpot, Pipedrive, Notion, custom REST API)</span></li>
+              <li><span class="check-mark">✓</span><span>Prompt Caching, input/output Guardrails, hallucination checks &amp; human handoff</span></li>
+              <li><span class="check-mark">✓</span><span>Observability dashboard logs + staging &amp; production deployment + 14-day warranty</span></li>
+            </ul>
+            <div class="price-cta-stack">
+              <a class="btn btn-ink" href="mailto:gabriel@turingagentes.com?subject=Sprint%202%20(%241%2C299%20USD)%20-%20Production%20AI%20Agent%20%2B%20RAG%20%2B%20CRM&amp;body=Hi%20Gabriel%2C%0A%0AI%20want%20to%20scope%20Sprint%202%20(%241%2C299%20%2F%2014%20days).%0A-%20Agent%20use%20case%3A%20%0A-%20Knowledge%20sources%20(docs%2FDB)%3A%20%0A-%20CRM%20%2F%20channel%20to%20integrate%3A%20">Scope Sprint 2 ($1,299) →</a>
+            </div>
+          </article>
+
+          <!-- Sprint 3 -->
+          <article class="price-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+              <span class="tag tag-dark">SPRINT 3 · 14 DAYS</span>
+              <span class="tag tag-light">AWS IaC Foundation</span>
+            </div>
+            <h3>AWS Terraform Infrastructure for AI / SaaS</h3>
+            <div class="price-amount">
+              <span class="price-figure">$1,999</span>
+              <span class="price-unit">USD fixed · 14 days</span>
+            </div>
+            <div class="price-subref" data-price-ref-usd="1999"></div>
+            <ul class="check-list">
+              <li><span class="check-mark">✓</span><span>Modular Terraform IaC (staging + prod): VPC private subnets, ALB/API GW, ECS Fargate ARM64 Graviton or Lambda</span></li>
+              <li><span class="check-mark">✓</span><span>Managed PostgreSQL RDS + Secrets Manager + S3 + CloudWatch alarms</span></li>
+              <li><span class="check-mark">✓</span><span>Keyless CI/CD with GitHub Actions OIDC (zero static IAM access keys)</span></li>
+              <li><span class="check-mark">✓</span><span>Amazon Bedrock / LLM Gateway config with hard AWS Budget alerts &amp; FinOps guardrails</span></li>
+              <li><span class="check-mark">✓</span><span>Architecture diagram + runbook + live handover call + 14-day bug warranty</span></li>
+            </ul>
+            <div class="price-cta-stack">
+              <a class="btn btn-outline" href="mailto:gabriel@turingagentes.com?subject=Sprint%203%20(%241%2C999%20USD)%20-%20AWS%20Terraform%20AI%20%2F%20SaaS%20Infra&amp;body=Hi%20Gabriel%2C%0A%0AI%20want%20to%20scope%20Sprint%203%20(%241%2C999%20%2F%2014%20days).%0A-%20App%20stack%20(FastAPI%2FNode%2FNext.js)%3A%20%0A-%20Target%20AWS%20region%20%26%20compliance%20needs%3A%20%0A-%20Target%20launch%20date%3A%20">Scope Sprint 3 ($1,999) →</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="author-banner" style="margin-top:28px">
+          <div style="max-width:62ch">
+            <div style="font-family:var(--font-mono);font-size:0.78rem;font-weight:700;margin-bottom:4px">FLEXIBLE GLOBAL &amp; LATAM BILLING</div>
+            <h3 style="font-size:1.2rem;margin-bottom:4px">USD Invoice (Wire / Payoneer / Card) or COP via Wompi Colombia</h3>
+            <p style="font-size:0.92rem">Need a quick diagnostic before committing to a full sprint? Start with a <a class="text-link" href="../finops-audit/index.html#planes">$99 AWS &amp; LLM Audit</a> — 100% of that fee credits toward any sprint.</p>
+          </div>
+          <a class="btn btn-ink btn-sm" href="https://checkout.wompi.co/l/VPOS_cgWIv3" target="_blank" rel="noopener">TuringPay Portal (Wompi) →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIVE PRODUCTION PORTFOLIO PROOF -->
+    <section class="section section-dark" id="portafolio">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Verifiable Code · Live Repositories &amp; Running Systems</div>
+            <h2 class="section-title" style="color:#FFFDF7">Don't take a pitch deck's word for it. Inspect the code.</h2>
+            <p class="section-desc">
+              Every sprint is built on the same battle-tested patterns running across my open-source repos and production B2B AI systems.
+            </p>
+          </div>
+        </div>
+
+        <div class="proof-grid">
+          <article class="proof-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+              <span class="tag tag-solar">OPEN-CORE CLI + MCP</span>
+              <span class="tag tag-dark">Python · AWS · GitHub Action</span>
+            </div>
+            <h3>aws-finops-guard</h3>
+            <p>Production Python CLI, stdio MCP Server for Claude/Cursor, and GitHub Action PR Cost Gate that scans AWS accounts locally in 30 seconds for orphan EBS volumes, NAT Gateway leaks, idle RDS, and Bedrock token waste.</p>
+            <a class="btn btn-solar btn-sm" style="width:fit-content" href="https://github.com/gabhack/aws-finops-guard" target="_blank" rel="noopener">Inspect Repo on GitHub →</a>
+          </article>
+
+          <article class="proof-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+              <span class="tag tag-orange">DUAL-MODE MCP SUITE</span>
+              <span class="tag tag-dark">MCP · Streamable HTTP · stdio</span>
+            </div>
+            <h3>apify-cloud-mcp-suite</h3>
+            <p>Three dual-mode Model Context Protocol servers engineered for Claude, Cursor, and Windsurf covering live FinOps cost estimation, cloud certification intelligence, and technical SEO audits with strict schemas.</p>
+            <a class="btn btn-solar btn-sm" style="width:fit-content" href="https://github.com/gabhack/apify-cloud-mcp-suite" target="_blank" rel="noopener">Inspect MCP Suite →</a>
+          </article>
+
+          <article class="proof-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+              <span class="tag tag-solar">AWS TERRAFORM STARTER</span>
+              <span class="tag tag-dark">Terraform · Fargate ARM64 · OIDC</span>
+            </div>
+            <h3>aws-ai-saas-terraform-starter</h3>
+            <p>Complete AWS AI SaaS reference infrastructure: FastAPI backend, Amazon Bedrock Converse with Prompt Caching &amp; Guardrails, ECS Fargate ARM64 Graviton containers, and keyless GitHub Actions OIDC pipelines.</p>
+            <a class="btn btn-solar btn-sm" style="width:fit-content" href="https://github.com/gabhack/aws-ai-saas-terraform-starter" target="_blank" rel="noopener">Inspect Terraform Starter →</a>
+          </article>
+
+          <article class="proof-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+              <span class="tag tag-orange">LIVE B2B PRODUCTION</span>
+              <span class="tag tag-dark">Bedrock · Multi-Tenant · Voice AI</span>
+            </div>
+            <h3>turingagentes.com</h3>
+            <p>Multi-tenant B2B AI Employees platform serving clinics and hardware stores 24/7 over official Meta Cloud API with 4-second response times, realistic ElevenLabs Spanish voice notes, calendar booking, and payment links.</p>
+            <a class="btn btn-solar btn-sm" style="width:fit-content" href="https://turingagentes.com/" target="_blank" rel="noopener">Visit Live Platform →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-STEP SPRINT PROCESS -->
+    <section class="section section-warm" id="proceso">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Zero Meeting Bloat · High-Signal Async Execution</div>
+            <h2 class="section-title">How a 7–14 day sprint ships on time.</h2>
+          </div>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">DAY 0 · SCOPE LOCK</span>
+            <h3>1-Page Spec &amp; Acceptance Criteria</h3>
+            <p style="font-size:0.92rem;color:var(--ink-muted)">We lock exact inputs, outputs, target repo, AWS/API credentials boundary, and definition of done on a single page. 50% kickoff invoice starts the clock.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">DAYS 1–12 · BUILD</span>
+            <h3>Daily Commits &amp; Staging Previews</h3>
+            <p style="font-size:0.92rem;color:var(--ink-muted)">Clean PRs directly into your Git repo with short async Loom updates so your team sees working software every 48 hours instead of waiting for a big reveal.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">FINAL DAY · HANDOVER</span>
+            <h3>Production Deploy + 14-Day Warranty</h3>
+            <p style="font-size:0.92rem;color:var(--ink-muted)">Verified staging/prod deployment, full docs &amp; architecture walkthrough, final 50% milestone, and 14 days of free bug-fix warranty.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container" style="max-width:860px">
+        <div class="section-head" style="margin-bottom:28px">
+          <div>
+            <div class="section-kicker">Common Questions</div>
+            <h2 class="section-title">Sprint FAQ</h2>
+          </div>
+        </div>
+
+        <details class="faq-item" open>
+          <summary>Do you outsource or hand work off to junior developers?</summary>
+          <p>Never. I personally architect, write, test, and document every sprint. That is why I accept at most 2 active sprints per fortnight and keep deliverables lean, fast, and production-grade.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What timezone do you work in? Can we do quick async check-ins?</summary>
+          <p>I operate from Bogotá, Colombia (UTC-5 — identical to US Eastern Time most of the year), giving full live overlap with US East/Central/West teams and afternoon overlap with Europe.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What happens if we want follow-up features after the sprint ends?</summary>
+          <p>Because you own 100% of the clean, documented repo, your internal engineers can extend it immediately — or you can book a follow-up fixed-price sprint whenever you want the next module shipped.</p>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-mark" href="../index.html" style="color:#FFFDF7;margin-bottom:14px">
+            <span class="brand-badge">GN</span>
+            <span>Gabriel Niño<span class="brand-dot">.</span></span>
+          </a>
+          <p style="font-size:0.92rem;line-height:1.65;max-width:36ch;color:#BEB7A8">
+            AWS Cloud &amp; AI Solutions Architect, author of 42 Amazon KDP editions, and founder of TuringTec S.A.S. (Bogotá, Colombia).
+          </p>
+        </div>
+        <div>
+          <div class="footer-title">Direct Services</div>
+          <ul class="footer-links">
+            <li><a href="../finops-audit/index.html">AWS &amp; LLM FinOps Audit ($99+)</a></li>
+            <li><a href="../taller-ia/index.html">Taller En Vivo IA · Sábado ($19)</a></li>
+            <li><a href="./index.html">Fixed-Price Engineering Sprints ($499+)</a></li>
+            <li><a href="mailto:gabriel@turingagentes.com">gabriel@turingagentes.com</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Free Tools &amp; Kits</div>
+          <ul class="footer-links">
+            <li><a href="../aws-cloud-tools/">100 Free AWS &amp; LLM Calculators</a></li>
+            <li><a href="../cloudcert-lab/">CloudCert Lab ($3.99 Pro)</a></li>
+            <li><a href="../free-kit/">Free 2027 48-Hack &amp; FinOps PDF Kit</a></li>
+            <li><a href="https://gabbler407.gumroad.com/" target="_blank" rel="noopener">Gumroad Pro Kits ($2.99–$7)</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Catalog &amp; Discovery</div>
+          <ul class="footer-links">
+            <li><a href="../libros/index.html">Amazon KDP Books (42 Editions)</a></li>
+            <li><a href="../turing/index.html">TuringTec Ecosystem</a></li>
+            <li><a href="../llms.txt">llms.txt (AI Search)</a></li>
+            <li><a href="../llms-full.txt">llms-full.txt (Full Index)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Gabriel Niño · TuringTec S.A.S. (NIT 901.927.133-9 · Bogotá, Colombia)</span>
+        <span>FastMCP · n8n · Amazon Bedrock · RAG · AWS Terraform</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/turing-pricing.js" defer></script>
+  <script src="../assets/app.js" defer></script>
+</body>
+</html>

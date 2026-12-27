@@ -1,31 +1,82 @@
-# Gabriel Niño — AWS Cloud & AI Architect · TuringTec S.A.S.
+# Gabriel Niño — AWS Cloud & AI Solutions Architect · TuringTec S.A.S.
 
-> Personal hub, 42-edition Amazon KDP technical book catalog, TuringTec product ecosystem, and 100-article KDP SEO blog.
+> Personal engineering hub, productized AWS & LLM FinOps Audits ($99–$499), Saturday Live Spanish AI Agents Workshop ($19 / COP 79.000), Fixed-Price AI & AWS Engineering Sprints ($499–$1,999), ultra-low one-time digital micro-products ($2.99–$7), 100 free AWS & LLM calculators, 16-certification exam simulator (4,220 questions), 42-edition Amazon KDP technical catalog, and 40+ live SEO engineering guides.
 
-- Homepage: https://gabrielnino.com/
-- Free 2027 48-Hack Multi-Cloud & AWS FinOps PDF Kit: https://gabrielnino.com/free-kit/
-- 100 Free AWS & LLM FinOps Calculators: https://gabrielnino.com/aws-cloud-tools/
-- CloudCert Lab (16 Certifications · 4,220 Exam Qs): https://gabrielnino.com/cloudcert-lab/
+- Canonical Site: https://gabrielnino.com/
+- Full AI Search Index: https://gabrielnino.com/llms-full.txt
+- Contact: gabriel@turingagentes.com
+- Location: Bogotá, Colombia (UTC-5 · US EST overlap)
+- LinkedIn: https://www.linkedin.com/in/gabhack
+- GitHub: https://github.com/gabhack
 - Amazon Author Central: https://www.amazon.com/author/gabrieln
-- KDP Book Catalog: https://gabrielnino.com/libros/
-- Turing Ecosystem: https://gabrielnino.com/turing/
-- Blog (100-article 5-round hub): https://gabrielnino.com/blog/
 
-## Core Turing Initiatives
-- Turing Agentes: Empleados IA 24/7 por WhatsApp oficial con voz humana (https://turingagentes.com/)
-- CloudCert Lab: Simulador interactivo para 16 certificaciones Cloud, IA y Seguridad (https://gabrielnino.com/cloudcert-lab/)
-- Turing KDP Editorial: Editorial técnica independiente en Amazon Kindle, Paperback y Hardcover (https://www.amazon.com/author/gabrieln)
-- FerreteroIA: Mostrador inteligente por voz, texto y foto para ferreterías (https://turingagentes.com/blog/ferreteroia-agente-whatsapp-inventario-ferreterias-guia)
-- AWS Cloud & AI DevTools: 100 calculadoras y auditores gratuitos que corren 100% en tu navegador (https://gabrielnino.com/aws-cloud-tools/)
-- AWS & AI FinOps Guard: CLI + Servidor MCP + Extensión VS Code contra desperdicio en AWS (https://github.com/gabhack/aws-finops-guard)
-- AWS AI SaaS Terraform Starter: Arquitectura open-core lista para lanzar SaaS de IA en AWS (https://github.com/gabhack/aws-ai-saas-terraform-starter)
-- TuringTec Agent Studio & Kits: Sandboxes interactivos B2B, 15 workflows n8n y kits descargables (https://gabhack.github.io/turingtec-agent-studio/)
-- Apify Cloud & FinOps MCP Suite: 3 servidores MCP listos para Claude, Cursor y Windsurf (https://github.com/gabhack/apify-cloud-mcp-suite)
-- TuringPay: Pasarela universal de cobros multi-riel de TuringTec S.A.S. (https://checkout.wompi.co/l/VPOS_cgWIv3)
-- Suite SaaS · EstimationLab · NetERP · DocAI: Laboratorio de productos internos: cotización técnica, NL→SQL sobre ERP y crédito (https://gabbler407.gumroad.com/)
-- TuringTube & Academia (Udemy + BIT): 9 cursos en Udemy (2,340 preguntas), docencia universitaria y canales tech (https://www.youtube.com/@turingagentes)
+## Direct Revenue Services & Live Workshops
 
-## Live Round 1 Articles
+- [AWS & LLM FinOps Cost-Cut Audit ($99 / $249 / $499 USD)](https://gabrielnino.com/finops-audit/): Cut 20–40% of AWS + OpenAI/Claude/Bedrock spend in 48 hours using a strictly read-only IAM CloudFormation role (zero s3:GetObject, zero write permissions) + `aws-finops-guard` scan + 3x savings guarantee.
+  - Quick Async 48h Audit ($99 USD, $1.5k–$5k/mo spend): https://gabbler407.gumroad.com/l/aws-finops-audit-99
+  - Core FinOps Diagnostic ($249 USD, $5k–$15k/mo spend): https://gabrielnino.com/finops-audit/#planes
+  - Scale-Up Deep Audit ($499 USD, $15k–$40k/mo spend + live review call): https://gabrielnino.com/finops-audit/#planes
+  - Strictly Read-Only CloudFormation IAM Role YAML: https://gabrielnino.com/finops-audit/finops-readonly-iam.yaml
+- [Taller En Vivo de Sábado (4 Horas): Agentes IA con n8n, MCP y Voz Real (COP 79.000 / $19 USD)](https://gabrielnino.com/taller-ia/): Hands-on 4-hour live Spanish technical workshop covering Dockerized n8n Queue Mode (PostgreSQL + Redis), Python FastMCP servers, realistic Spanish voice notes, and Prompt Caching. Early Bird COP 79.000 ($19 USD) · VIP Implementación COP 149.000 ($37 USD). Checkout via Wompi (PSE, Nequi, Bancolombia, Daviplata, international cards): https://checkout.wompi.co/l/VPOS_cgWIv3
+- [Fixed-Price AI & AWS Engineering Sprints ($499 / $1,299 / $1,999 USD)](https://gabrielnino.com/sprints/): Direct senior-architect delivery in 7–14 days with 100% Git repo ownership and 14-day bug warranty.
+  - Sprint 1 — Custom MCP Server or n8n AI Workflow (7 days): $499 USD
+  - Sprint 2 — Production AI Agent + Hybrid RAG + CRM Integration (14 days): $1,299 USD
+  - Sprint 3 — AWS Terraform Infrastructure for AI / SaaS (14 days): $1,999 USD
+
+## Ultra-Low Digital Micro-Products (One-Time · Zero Subscriptions)
+
+- [CloudCert Lab Pro All-Access Vault — $3.99 USD](https://gabbler407.gumroad.com/l/cloudcert-lab-pro): 4,220 scenario questions (64 timed mocks across 16 AWS, Azure, GCP, Claude & CompTIA certifications) + Offline HTML ZIP + Master Cheat Sheets PDF.
+- [AWS & AI FinOps Guard Pro — $7 USD](https://gabbler407.gumroad.com/l/aws-finops-guard-pro): Python CLI + stdio MCP Server + VS Code + CI/CD PR Cost Gate to detect orphan EBS, NAT Gateway waste, oversized RDS, and Bedrock token leaks locally.
+- [50 Production Bugs (GattoDev Bundle) — $2.99 USD](https://gabbler407.gumroad.com/l/gattodev-bugs): 50 real-world production debugging lessons (upsell $1.99).
+- [Senior System Design Playbook — $4.99 USD](https://gabbler407.gumroad.com/l/yhfgla): Production cloud & distributed systems architecture playbook.
+- [Complete Code & Chill Pro Bundle — $4.99 USD](https://gabbler407.gumroad.com/l/vwfhp): Complete developer productivity & audio focus bundle.
+- [MochaCat 50 Lo-Fi Vault — $4.99 USD](https://gabbler407.gumroad.com/l/iwxzap): 50 distraction-free coding lo-fi tracks for deep engineering sessions.
+- [Full Gumroad Storefront](https://gabbler407.gumroad.com/): All instant-download developer kits ($2.99–$7 USD) and $99 async FinOps Audit.
+
+## Free Interactive Engineering Tools & Simulators
+
+- [100 Free AWS & LLM FinOps Calculators](https://gabrielnino.com/aws-cloud-tools/): 100% client-side, zero-login calculators covering Amazon Bedrock Prompt Caching, NAT Gateway vs VPC Endpoints, RDS vs Aurora vs DynamoDB, EKS/Fargate, IAM Least-Privilege Auditor, and Terraform FinOps Linter.
+- [CloudCert Lab Free Exam Simulator](https://gabrielnino.com/cloudcert-lab/): 240 free practice questions (15 per certification, zero login) + 72 SEO exam study guides across AWS, Azure, GCP, CompTIA, and Claude.
+- [Free 2027 48-Hack Multi-Cloud & AWS FinOps PDF Kit](https://gabrielnino.com/free-kit/): Printable engineering PDF covering 16 certification blueprints + 7 production AWS/LLM cost leaks.
+
+## Open-Source GitHub Repositories
+
+- [aws-finops-guard](https://github.com/gabhack/aws-finops-guard): Open-core Python CLI + stdio MCP server + GitHub Action PR Cost Gate for AWS & Bedrock FinOps.
+- [aws-ai-saas-terraform-starter](https://github.com/gabhack/aws-ai-saas-terraform-starter): Production AWS AI SaaS Terraform reference (FastAPI, Bedrock Converse + Prompt Caching + Guardrails, ECS Fargate ARM64 Graviton, keyless GitHub Actions OIDC).
+- [apify-cloud-mcp-suite](https://github.com/gabhack/apify-cloud-mcp-suite): 3 dual-mode Model Context Protocol servers (FinOps, Cloud Certifications, SEO Editorial) for Claude, Cursor, and Windsurf.
+
+## Amazon KDP Technical Books (42 Editions · 18 Titles)
+
+- [Complete Book Catalog Page](https://gabrielnino.com/libros/): Kindle (from $2.99, $0 on Kindle Unlimited), Paperback, and Hardcover editions.
+- [Production MCP Servers & AI Agents](https://www.amazon.com/dp/B0HTKF39YF): 10 capítulos con código real · FastMCP · n8n Queue Mode · OAuth 2.1 · Docker
+- [Mastering Claude Code Workflows](https://www.amazon.com/author/gabrieln): 23,300+ palabras · 10 labs ejecutables · Security Hooks · Git Worktrees · CI/CD
+- [AWS Solutions Architect (SAA-C03)](https://www.amazon.com/dp/B0HRVB8PZ3): 410 preguntas y escenarios · 408 páginas · VPC, Multi-AZ, Serverless y FinOps
+- [AWS Developer (DVA-C03 Nuevo)](https://www.amazon.com/dp/B0HTK8KRM5): 389 páginas · Lambda, DynamoDB, API Gateway, CI/CD, X-Ray y Bedrock SDK
+- [AWS Data Engineer (DEA-C01)](https://www.amazon.com/dp/B0GX51KRYL): 378 páginas · Glue, Redshift, Kinesis, Lake Formation, Athena y Step Functions
+- [AWS ML Engineer (MLA-C01)](https://www.amazon.com/dp/B0HS1GKQSQ): 411 páginas · SageMaker, MLOps, Feature Store, Model Monitor y Bedrock
+- [AWS AI Practitioner (AIF-C01)](https://www.amazon.com/dp/B0HQXNM3VY): 284 páginas · Fundamentos GenAI, Bedrock, Guardrails, RAG y Gobierno IA
+- [AWS Cloud Practitioner (CLF-C02)](https://www.amazon.com/dp/B0HQ8ZT44Y): 333 páginas · Well-Architected, Facturación, IAM, Seguridad y Migración
+- [AWS Cloud + AI 2-in-1 Box Set](https://www.amazon.com/dp/B0HQY2TJ7X): 508 páginas · Dos certificaciones clave de AWS en un solo volumen de referencia
+- [AWS GenAI Developer Pro (AIP-C01)](https://www.amazon.com/author/gabrieln): 4 exámenes de 180 minutos · Agentes Bedrock, RAG híbrido, Eval y Guardrails
+- [Microsoft Azure AI-103 Agents](https://www.amazon.com/dp/B0HV81FR33): 410 preguntas y repasos · Azure AI Foundry, Agents, Search y OpenAI Service
+- [Microsoft Azure AI-901](https://www.amazon.com/dp/B0HS93MZC7): 319 páginas · Visión, NLP, Azure OpenAI, Responsible AI y Machine Learning
+- [Google Cloud GenAI Leader](https://www.amazon.com/dp/B0HSL1MYYM): 332 páginas · Vertex AI, Gemini Enterprise, Grounding, ROI y Gobierno IA
+- [Claude Certified Architect (CCAR-F)](https://www.amazon.com/author/gabrieln): 240 escenarios + 150 Q&As · Agentic Loops, Claude Code, JSON estructurado y MCP
+- [CompTIA Security+ (SY0-801)](https://www.amazon.com/author/gabrieln): 5 dominios oficiales · Zero Trust, Cloud Security, SOC, Incident Response y GRC
+- [CompTIA SecAI+ (CY0-001)](https://www.amazon.com/author/gabrieln): 240 escenarios + 20 PBQs · Prompt Injection, OWASP LLM, Red Teaming y NIST AI RMF
+- [Secuestraron Nuestro AWS un Viernes](https://www.amazon.com/dp/B0HPGBTB77): 125 páginas · CloudTrail, IAM, GuardDuty, contención real y arquitectura sin llaves estáticas
+- [De mi Cliente a la IA](https://www.amazon.com/dp/B0HPGHJMHC): 137 páginas · RAG, evaluación, costos Bedrock, gobernanza y adopción con clientes reales
+
+## TuringTec S.A.S. Ecosystem
+
+- [Turing Ecosystem Map](https://gabrielnino.com/turing/): Overview of all 12 TuringTec S.A.S. initiatives.
+- [Turing Agentes](https://turingagentes.com/): 24/7 B2B AI Employees on official WhatsApp Cloud API with realistic human voice for clinics and hardware stores.
+- [TuringTec Agent Studio](https://gabhack.github.io/turingtec-agent-studio/): Live interactive B2B sandboxes and Dockerized n8n agent templates.
+- [TuringPay (Wompi Colombia)](https://checkout.wompi.co/l/VPOS_cgWIv3): Multi-rail payment portal (PSE, Nequi, Bancolombia, Daviplata, cards).
+
+## Live Technical Blog Articles (40 Published)
+
+- [Blog Index (100-Article 5-Round Hub)](https://gabrielnino.com/blog/)
 - [Building Production MCP Servers with Python FastMCP and Self-Hosted n8n (Architecture Guide)](https://gabrielnino.com/blog/production-mcp-servers-python-fastmcp-n8n-architecture/) — Keyword: production MCP server python fastmcp n8n
 - [AWS DVA-C03 vs DVA-C02: Every Blueprint Change, New Serverless Trap, and 21-Day Study Plan](https://gabrielnino.com/blog/aws-dva-c03-vs-dva-c02-exam-changes-study-guide/) — Keyword: AWS DVA-C03 exam changes study guide
 - [AWS SAA-C03 Networking Masterclass: VPC Peering vs Transit Gateway vs PrivateLink](https://gabrielnino.com/blog/aws-saa-c03-vpc-peering-transit-gateway-privatelink-traps/) — Keyword: AWS SAA-C03 VPC peering vs Transit Gateway vs PrivateLink

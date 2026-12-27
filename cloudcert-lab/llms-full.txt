@@ -2,7 +2,7 @@
 
 Updated: 2026-12-22
 Live Simulator (240 Free Questions + Interactive Flashcards + Readiness Calculator): https://gabrielnino.com/cloudcert-lab/
-Pro All-Access Vault ($9.99 New Year Launch · Reg. $19.99 · 4,220 Questions · 64 Timed Mocks · Offline ZIP · Master Cheat Sheets PDF): https://gabbler407.gumroad.com/l/cloudcert-lab-pro
+Pro All-Access Vault ($3.99 USD Launch · 4,220 Questions · 64 Timed Mocks · Offline ZIP · Master Cheat Sheets PDF): https://gabbler407.gumroad.com/l/cloudcert-lab-pro
 Amazon Kindle Unlimited Companion Books ($0 on KU / $2.99 eBook): https://www.amazon.com/author/gabrieln
 Production MCP & Self-Hosted AI Agents Handbook (Python & n8n · $2.99 / KU $0): https://www.amazon.com/dp/B0HTKF39YF
 Free 100 AWS Cloud, FinOps & LLM Calculators: https://gabrielnino.com/aws-cloud-tools/
@@ -199,7 +199,7 @@ Free 100 AWS Cloud, FinOps & LLM Calculators: https://gabrielnino.com/aws-cloud-
 - Summary: Microsoft transitions Azure AI Fundamentals from legacy AI-900 toward the modern AI-901 blueprint built around Microsoft Foundry, Agentic AI orchestration, serverless partner models, RAG grounding, and Responsible AI governance. Compare both exams and launch 15 free AI-901 scenario questions.
   - **Drill Microsoft Foundry Hubs vs Projects:** AI-901 scenarios heavily test when to isolate teams via Foundry Projects inside a shared Hub with Entra ID Managed Identities instead of sharing raw API keys.
   - **Master RAG vs Fine-Tuning Trade-offs:** Default to Retrieval-Augmented Generation (Azure AI Search + Grounding) when fresh private data or citation accuracy is required; reserve fine-tuning for consistent tone or format.
-  - **Test Yourself Across 260 Scenarios Before Paying $99:** Start with our 15 free interactive AI-901 questions, read the companion Kindle edition (free on Kindle Unlimited), or unlock all 4,220 multi-cloud scenarios for $9.99 New Year Launch (Reg. $19.99).
+  - **Test Yourself Across 260 Scenarios Before Paying $99:** Start with our 15 free interactive AI-901 questions, read the companion Kindle edition (free on Kindle Unlimited), or unlock all 4,220 multi-cloud scenarios for $3.99 Launch.
 
 ### AWS CLF-C02 vs AIF-C01 vs SAA-C03 (2026–2027): Which AWS Certification First?
 - URL: https://gabrielnino.com/cloudcert-lab/exams/aws-clf-c02-vs-aif-c01-vs-saa-c03/
