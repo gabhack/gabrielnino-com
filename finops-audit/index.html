@@ -171,6 +171,38 @@
           <div data-trm-badge data-trm-switcher="true" style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:rgba(16,16,14,.06);border:1.5px solid var(--ink);color:var(--ink);font-size:0.78rem;font-weight:600"></div>
         </div>
 
+        <!-- Interactive 10-Second AWS + LLM Savings ROI Calculator -->
+        <div class="roi-calc-box" style="margin-bottom:32px;padding:24px 26px;background:var(--paper-warm);border:2px solid var(--ink);border-radius:var(--radius-md);box-shadow:4px 4px 0 var(--ink)">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-bottom:16px">
+            <div>
+              <div style="font-family:var(--font-mono);font-size:0.75rem;font-weight:700;color:var(--tangerine-dark);letter-spacing:0.04em">10-SECOND PAYBACK CALCULATOR · CONSERVATIVE 28% WASTE BENCHMARK</div>
+              <label for="finopsSpendSlider" style="display:block;font-family:var(--font-display);font-size:1.25rem;font-weight:800;margin-top:4px">
+                Your Monthly AWS + LLM Spend: <span id="finopsSpendLabel" style="color:var(--tangerine-dark)">$5,000/mo</span>
+              </label>
+            </div>
+            <div style="font-family:var(--font-mono);font-size:0.82rem;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--ink);color:#FFFDF7" id="finopsRecBadge">Recommended: $99 Quick Audit</div>
+          </div>
+          <input id="finopsSpendSlider" type="range" min="1500" max="40000" step="500" value="5000" aria-label="Monthly AWS and LLM spend in USD" style="width:100%;accent-color:var(--tangerine-dark);cursor:pointer;height:8px;margin-bottom:18px">
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:12px">
+            <div style="padding:14px 16px;background:#FFFDF7;border:1.5px solid var(--ink);border-radius:var(--radius-sm)">
+              <div style="font-size:0.75rem;color:var(--ink-muted);font-weight:600">Est. Recoverable Waste</div>
+              <div id="finopsMonthlySave" style="font-family:var(--font-display);font-size:1.45rem;font-weight:800;color:var(--ok)">$1,400/mo</div>
+            </div>
+            <div style="padding:14px 16px;background:#FFFDF7;border:1.5px solid var(--ink);border-radius:var(--radius-sm)">
+              <div style="font-size:0.75rem;color:var(--ink-muted);font-weight:600">Annualized Cash Saved</div>
+              <div id="finopsAnnualSave" style="font-family:var(--font-display);font-size:1.45rem;font-weight:800;color:var(--ink)">$16,800/yr</div>
+            </div>
+            <div style="padding:14px 16px;background:#FFFDF7;border:1.5px solid var(--ink);border-radius:var(--radius-sm)">
+              <div style="font-size:0.75rem;color:var(--ink-muted);font-weight:600">Audit Pays for Itself In</div>
+              <div id="finopsPayback" style="font-family:var(--font-display);font-size:1.45rem;font-weight:800;color:var(--tangerine-dark)">~2 days</div>
+            </div>
+            <div style="padding:14px 16px;background:#FFFDF7;border:1.5px solid var(--ink);border-radius:var(--radius-sm)">
+              <div style="font-size:0.75rem;color:var(--ink-muted);font-weight:600">Year-1 Return Multiple</div>
+              <div id="finopsRoiMultiple" style="font-family:var(--font-display);font-size:1.45rem;font-weight:800;color:var(--ok)">170× ROI</div>
+            </div>
+          </div>
+        </div>
+
         <div class="pricing-grid-3">
           <!-- Tier 1 -->
           <article class="price-card">
@@ -517,6 +549,35 @@ aws cloudformation delete-stack --stack-name gabriel-finops-readonly-audit</pre>
             btn.textContent = "Select & Copy Above";
           }
         });
+      }
+
+      const slider = document.getElementById("finopsSpendSlider");
+      if (slider) {
+        const spendLbl = document.getElementById("finopsSpendLabel");
+        const recBadge = document.getElementById("finopsRecBadge");
+        const mSave = document.getElementById("finopsMonthlySave");
+        const aSave = document.getElementById("finopsAnnualSave");
+        const payback = document.getElementById("finopsPayback");
+        const roiMul = document.getElementById("finopsRoiMultiple");
+        const fmt = (n) => "$" + Math.round(n).toLocaleString("en-US");
+        const updateRoi = () => {
+          const spend = Number(slider.value) || 5000;
+          const monthly = Math.round(spend * 0.28);
+          const annual = monthly * 12;
+          let fee = 99, tierName = "Recommended: $99 Quick Audit";
+          if (spend > 15000) { fee = 499; tierName = "Recommended: $499 Scale-Up Audit"; }
+          else if (spend > 5000) { fee = 249; tierName = "Recommended: $249 Core Diagnostic"; }
+          const days = Math.max(1, Math.round((fee / (monthly / 30))));
+          const mult = Math.max(1, Math.round(annual / fee));
+          spendLbl.textContent = fmt(spend) + "/mo";
+          recBadge.textContent = tierName;
+          mSave.textContent = fmt(monthly) + "/mo";
+          aSave.textContent = fmt(annual) + "/yr";
+          payback.textContent = days <= 1 ? "~1 day" : "~" + days + " days";
+          roiMul.textContent = mult + "× ROI";
+        };
+        slider.addEventListener("input", updateRoi);
+        updateRoi();
       }
     })();
   </script>
