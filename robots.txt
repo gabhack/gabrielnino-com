@@ -1,8 +1,25 @@
 User-agent: *
 Allow: /
 
-# AI Search & LLM Crawlers welcome — see structured catalogs:
-# https://gabrielnino.com/llms.txt
-# https://gabrielnino.com/llms-full.txt
+# Explicitly welcome AI search & research crawlers (GEO / Citation Discovery)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
 
 Sitemap: https://gabrielnino.com/sitemap.xml
+# AI Machine-Readable Index: https://gabrielnino.com/llms.txt
+# Full Catalog Index: https://gabrielnino.com/llms-full.txt
