@@ -30,6 +30,8 @@
 - [50 Production Bugs (GattoDev Bundle) — $2.99 USD](https://gabbler407.gumroad.com/l/gattodev-bugs): 50 real-world production debugging lessons (upsell $1.99).
 - [Senior System Design Playbook — $4.99 USD](https://gabbler407.gumroad.com/l/yhfgla): Production cloud & distributed systems architecture playbook.
 - [Complete Code & Chill Pro Bundle — $4.99 USD](https://gabbler407.gumroad.com/l/vwfhp): Complete developer productivity & audio focus bundle.
+- [Claude Code + MCP + Terraform FinOps Starter Kit (2027) — $3.99 USD](https://gabbler407.gumroad.com/l/claude-mcp-finops-kit): Production `.mcp.json` (`uvx`), `CLAUDE.md` FinOps & Security Guardrails, 5 Terraform cost-cut snippets, and Bedrock Prompt Caching template.
+- [n8n + WhatsApp Official API B2B Lead Recovery Blueprint (2027) — $4.99 USD](https://gabbler407.gumroad.com/l/n8n-whatsapp-b2b-blueprint): Importable n8n AI workflow JSON, Official Meta WhatsApp Cloud API checklist, 3 B2B prompts, and 30-day ROI proposal template.
 - [MochaCat 50 Lo-Fi Vault — $4.99 USD](https://gabbler407.gumroad.com/l/iwxzap): 50 distraction-free coding lo-fi tracks for deep engineering sessions.
 - [Full Gumroad Storefront](https://gabbler407.gumroad.com/): All instant-download developer kits ($2.99–$7 USD) and $99 async FinOps Audit.
 

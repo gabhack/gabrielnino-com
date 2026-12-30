@@ -69,6 +69,8 @@
 - **50 Production Bugs / GattoDev Bundle ($2.99 USD; upsell $1.99):** https://gabbler407.gumroad.com/l/gattodev-bugs
 - **Senior System Design Playbook ($4.99 USD):** https://gabbler407.gumroad.com/l/yhfgla
 - **Complete Code & Chill Pro Bundle ($4.99 USD):** https://gabbler407.gumroad.com/l/vwfhp
+- **Claude Code + MCP + Terraform FinOps Starter Kit (2027) ($3.99 USD):** https://gabbler407.gumroad.com/l/claude-mcp-finops-kit — Ready-to-paste `.mcp.json`, `CLAUDE.md` FinOps guardrails, 5 Terraform cost-cut modules, and Bedrock Prompt Caching snippet.
+- **n8n + WhatsApp Official API B2B Lead Recovery Blueprint (2027) ($4.99 USD):** https://gabbler407.gumroad.com/l/n8n-whatsapp-b2b-blueprint — Importable n8n AI Agent JSON, Official Meta WhatsApp Cloud API compliance checklist, 3 vertical B2B prompts, and 30-day ROI guarantee proposal template.
 - **MochaCat 50 Lo-Fi Vault ($4.99 USD):** https://gabbler407.gumroad.com/l/iwxzap
 - **Quick Async 48h AWS & LLM FinOps Audit ($99 USD):** https://gabbler407.gumroad.com/l/aws-finops-audit-99
 
