@@ -105,6 +105,230 @@
   }
   </script>
   <script src="https://gumroad.com/js/gumroad.js" defer></script>
+  <style>
+    /* 30-Second AWS & LLM Waste Self-Diagnostic Widget */
+    .diag-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
+      gap: 24px;
+      align-items: start;
+    }
+    .diag-checklist {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .diag-check {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 15px 17px;
+      background: var(--paper-card);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      transition: background 160ms var(--ease), transform 160ms var(--ease), box-shadow 160ms var(--ease);
+    }
+    .diag-check:hover {
+      transform: translate(-1px, -1px);
+      box-shadow: 3px 3px 0 var(--ink);
+    }
+    .diag-check.is-checked {
+      background: var(--solar-soft);
+      box-shadow: 4px 4px 0 var(--ink);
+    }
+    .diag-check input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      margin-top: 2px;
+      flex-shrink: 0;
+      accent-color: var(--tangerine-dark);
+      cursor: pointer;
+    }
+    .diag-check-body {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      min-width: 0;
+      flex: 1;
+    }
+    .diag-check-title {
+      font-weight: 700;
+      font-size: 0.95rem;
+      line-height: 1.38;
+      color: var(--ink);
+    }
+    .diag-check-range {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--tangerine-dark);
+    }
+    .diag-panel {
+      background: var(--paper-card);
+      border: 2.5px solid var(--ink);
+      border-radius: var(--radius-lg);
+      box-shadow: 6px 6px 0 var(--ink);
+      overflow: hidden;
+      position: sticky;
+      top: 90px;
+    }
+    .diag-panel-head {
+      background: var(--dark-surface);
+      color: #FFFDF7;
+      padding: 16px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      border-bottom: 2px solid var(--ink);
+    }
+    .diag-panel-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: var(--solar);
+    }
+    .diag-risk-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 700;
+      border: 1.5px solid rgba(255,255,255,0.22);
+    }
+    .diag-risk-low { background: #0F8A4B; color: #FFFFFF; }
+    .diag-risk-medium { background: #FFCA00; color: #10100E; }
+    .diag-risk-high { background: #FF4F00; color: #FFFFFF; }
+    .diag-risk-critical { background: #B91C1C; color: #FFFFFF; }
+    .diag-panel-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .diag-metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .diag-metric {
+      padding: 13px 14px;
+      background: var(--paper-warm);
+      border: 1.5px solid var(--ink);
+      border-radius: var(--radius-sm);
+    }
+    .diag-metric-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+      margin-bottom: 4px;
+    }
+    .diag-metric-val {
+      font-family: var(--font-display);
+      font-size: 1.32rem;
+      font-weight: 800;
+      line-height: 1.15;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+    .diag-metric-val.is-waste {
+      color: var(--tangerine-dark);
+    }
+    .diag-fix-box {
+      padding: 14px 15px;
+      background: var(--paper);
+      border: 1.5px solid var(--ink);
+      border-radius: var(--radius-sm);
+    }
+    .diag-fix-label {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--ok);
+      margin-bottom: 6px;
+    }
+    .diag-fix-text {
+      font-size: 0.88rem;
+      line-height: 1.5;
+      color: var(--ink-2);
+      margin-bottom: 12px;
+    }
+    .diag-cmd-wrap {
+      background: var(--dark-surface);
+      border: 1.5px solid var(--ink);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+    }
+    .diag-cmd-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 7px 11px;
+      background: #1F1E1B;
+      border-bottom: 1px solid var(--dark-border);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: #CFC8BA;
+    }
+    .diag-copy-btn {
+      padding: 4px 10px;
+      border-radius: 5px;
+      border: 1.5px solid var(--solar);
+      background: var(--solar);
+      color: var(--ink);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+    .diag-copy-btn:hover {
+      background: var(--solar-deep);
+    }
+    .diag-cmd-code {
+      display: block;
+      margin: 0;
+      padding: 10px 12px;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      line-height: 1.45;
+      color: #EAE4D7;
+      overflow-x: auto;
+      white-space: nowrap;
+    }
+    .diag-cta-slot .btn {
+      width: 100%;
+      white-space: normal;
+      text-align: center;
+    }
+    .diag-cta-note {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      text-align: center;
+      margin-top: 8px;
+    }
+    @media (max-width: 900px) {
+      .diag-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .diag-panel {
+        position: static;
+      }
+    }
+    @media (max-width: 480px) {
+      .diag-metrics {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -154,6 +378,114 @@
           <span class="trust-chip">✓ Powered by aws-finops-guard + Senior Review</span>
           <span class="trust-chip">✓ 3× Savings Guarantee or 100% Refund</span>
           <span class="trust-chip">✓ Revoke Role in 1 CLI Command After Delivery</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 30-SECOND AWS & LLM WASTE SELF-DIAGNOSTIC -->
+    <section class="section section-warm" id="self-diagnostic">
+      <div class="container">
+        <div class="section-head" style="margin-bottom:28px">
+          <div>
+            <div class="section-kicker">Zero-Signup Interactive Check · Instant Read-Only Preview</div>
+            <h2 class="section-title">30-Second AWS &amp; LLM Waste Self-Diagnostic</h2>
+            <p class="section-desc">
+              Toggle the patterns currently running in your stack to estimate recoverable waste, calculate your risk level, and get a 1-line zero-install local scan command.
+            </p>
+          </div>
+          <div style="font-family:var(--font-mono);font-size:0.8rem;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--paper-card);border:1.5px solid var(--ink)" id="diagSelectedCount">2 of 6 waste signals selected</div>
+        </div>
+
+        <div class="diag-grid">
+          <div class="diag-checklist" role="group" aria-label="AWS and LLM waste diagnostic checklist">
+            <label class="diag-check is-checked">
+              <input type="checkbox" class="diag-input" data-min="240" data-max="900" data-weight="900" data-fix="Attach free S3 &amp; DynamoDB VPC Gateway Endpoints so private ECS/EC2 traffic stops paying $0.045/GB through NAT Gateways." checked>
+              <span class="diag-check-body">
+                <span class="diag-check-title">NAT Gateways routing S3/DynamoDB traffic without free Gateway Endpoints</span>
+                <span class="diag-check-range">~$240–$900/mo typical leak</span>
+              </span>
+            </label>
+
+            <label class="diag-check">
+              <input type="checkbox" class="diag-input" data-min="180" data-max="650" data-weight="650" data-fix="Convert live gp2 EBS volumes to gp3 online (instant ~20% cut, zero downtime), delete unattached disks, and enforce DLM snapshot expiry.">
+              <span class="diag-check-body">
+                <span class="diag-check-title">Legacy gp2 EBS volumes, unattached disks, or 90+ day old snapshots</span>
+                <span class="diag-check-range">~$180–$650/mo typical leak</span>
+              </span>
+            </label>
+
+            <label class="diag-check">
+              <input type="checkbox" class="diag-input" data-min="350" data-max="1400" data-weight="1400" data-fix="Switch Dev/Staging RDS to Single-AZ with nightly stop schedules and upgrade versions before RDS/EKS Extended Support surcharges compound.">
+              <span class="diag-check-body">
+                <span class="diag-check-title">Dev/Staging RDS running Multi-AZ 24/7 or hitting RDS/EKS Extended Support</span>
+                <span class="diag-check-range">~$350–$1,400/mo typical leak</span>
+              </span>
+            </label>
+
+            <label class="diag-check is-checked">
+              <input type="checkbox" class="diag-input" data-min="300" data-max="1800" data-weight="1800" data-fix="Enable Anthropic/Bedrock Prompt Caching (up to 90% cached input discount) and route classification or triage calls to fast-tier models." checked>
+              <span class="diag-check-body">
+                <span class="diag-check-title">Bedrock / Claude / OpenAI agents sending uncached system prompts &amp; tool schemas</span>
+                <span class="diag-check-range">~$300–$1,800/mo typical leak</span>
+              </span>
+            </label>
+
+            <label class="diag-check">
+              <input type="checkbox" class="diag-input" data-min="120" data-max="450" data-weight="450" data-fix="Set 14-day staging / 30-day prod retention across CloudWatch Log Groups and move noisy debug streams to Infrequent Access (50% lower ingest).">
+              <span class="diag-check-body">
+                <span class="diag-check-title">CloudWatch Log Groups with "Never Expire" retention &amp; verbose debug logs</span>
+                <span class="diag-check-range">~$120–$450/mo typical leak</span>
+              </span>
+            </label>
+
+            <label class="diag-check">
+              <input type="checkbox" class="diag-input" data-min="150" data-max="500" data-weight="500" data-fix="Migrate Lambda functions and ECS Fargate task definitions from x86_64 to AWS Graviton ARM64 for ~20% immediate compute savings.">
+              <span class="diag-check-body">
+                <span class="diag-check-title">Lambda / ECS Fargate still running x86 instead of Graviton ARM64</span>
+                <span class="diag-check-range">~$150–$500/mo typical leak</span>
+              </span>
+            </label>
+          </div>
+
+          <aside class="diag-panel" aria-live="polite">
+            <div class="diag-panel-head">
+              <span class="diag-panel-kicker">LIVE DIAGNOSTIC RESULT</span>
+              <span class="diag-risk-pill diag-risk-high" id="diagRiskBadge">Risk: High</span>
+            </div>
+            <div class="diag-panel-body">
+              <div class="diag-metrics">
+                <div class="diag-metric">
+                  <div class="diag-metric-label">Detected Monthly Waste</div>
+                  <div class="diag-metric-val is-waste" id="diagMonthlyRange">$540 – $2,700/mo</div>
+                </div>
+                <div class="diag-metric">
+                  <div class="diag-metric-label">Annualized Exposure</div>
+                  <div class="diag-metric-val" id="diagAnnualRange">$6,480 – $32,400/yr</div>
+                </div>
+              </div>
+
+              <div class="diag-fix-box">
+                <div class="diag-fix-label">INSTANT TOP ACTIONABLE FIX PREVIEW</div>
+                <p class="diag-fix-text" id="diagTopFix">
+                  Enable Anthropic/Bedrock Prompt Caching (up to 90% cached input discount) and route classification or triage calls to fast-tier models.
+                </p>
+                <div class="diag-cmd-wrap">
+                  <div class="diag-cmd-top">
+                    <span>Zero-install local scan preview (MIT · read-only)</span>
+                    <button class="diag-copy-btn" type="button" id="copyUvxCmd">Copy Command</button>
+                  </div>
+                  <code class="diag-cmd-code" id="diagUvxCode">uvx --from git+https://github.com/gabhack/aws-finops-guard aws-finops-guard demo</code>
+                </div>
+              </div>
+
+              <div>
+                <div class="diag-cta-slot" id="diagCtaSlot">
+                  <a class="btn btn-primary" id="diagRecCta" href="https://gabbler407.gumroad.com/l/aws-finops-audit-99?wanted=true" rel="noopener" data-gumroad-overlay-checkout="true">Fix High Waste — Book $99 48h Async Audit →</a>
+                </div>
+                <div class="diag-cta-note" id="diagCtaNote">High waste detected · 3× savings guarantee or 100% refund</div>
+              </div>
+            </div>
+          </aside>
         </div>
       </div>
     </section>
@@ -579,6 +911,130 @@ aws cloudformation delete-stack --stack-name gabriel-finops-readonly-audit</pre>
         };
         slider.addEventListener("input", updateRoi);
         updateRoi();
+      }
+
+      const diagInputs = Array.from(document.querySelectorAll(".diag-input"));
+      if (diagInputs.length) {
+        const countEl = document.getElementById("diagSelectedCount");
+        const riskEl = document.getElementById("diagRiskBadge");
+        const monthlyEl = document.getElementById("diagMonthlyRange");
+        const annualEl = document.getElementById("diagAnnualRange");
+        const fixEl = document.getElementById("diagTopFix");
+        const ctaSlot = document.getElementById("diagCtaSlot");
+        const ctaNote = document.getElementById("diagCtaNote");
+        const copyUvxBtn = document.getElementById("copyUvxCmd");
+        const uvxCode = document.getElementById("diagUvxCode");
+        const fmt = (n) => "$" + Math.round(n).toLocaleString("en-US");
+        let currentCtaMode = "";
+
+        const setDynamicCta = (mode, href, label, btnClass, note) => {
+          ctaNote.textContent = note;
+          if (currentCtaMode === mode) {
+            const existing = document.getElementById("diagRecCta");
+            if (existing) {
+              existing.textContent = label;
+              existing.className = "btn " + btnClass;
+            }
+            return;
+          }
+          currentCtaMode = mode;
+          const a = document.createElement("a");
+          a.id = "diagRecCta";
+          a.className = "btn " + btnClass;
+          a.href = href;
+          a.rel = "noopener";
+          a.setAttribute("data-gumroad-overlay-checkout", "true");
+          a.textContent = label;
+          ctaSlot.replaceChildren(a);
+        };
+
+        const updateDiagnostic = () => {
+          let minSum = 0;
+          let maxSum = 0;
+          let checkedCount = 0;
+          let topWeight = -1;
+          let topFix = "Run the 1-line read-only uvx demo below to verify hidden NAT, EBS, RDS, and LLM token leaks before they hit next month's invoice.";
+
+          diagInputs.forEach((input) => {
+            const card = input.closest(".diag-check");
+            if (card) card.classList.toggle("is-checked", input.checked);
+            if (input.checked) {
+              checkedCount += 1;
+              minSum += Number(input.dataset.min) || 0;
+              maxSum += Number(input.dataset.max) || 0;
+              const weight = Number(input.dataset.weight) || 0;
+              if (weight > topWeight) {
+                topWeight = weight;
+                topFix = input.dataset.fix || topFix;
+              }
+            }
+          });
+
+          countEl.textContent = checkedCount + " of " + diagInputs.length + " waste signals selected";
+          monthlyEl.textContent = checkedCount === 0 ? "$0/mo" : fmt(minSum) + " – " + fmt(maxSum) + "/mo";
+          annualEl.textContent = checkedCount === 0 ? "$0/yr" : fmt(minSum * 12) + " – " + fmt(maxSum * 12) + "/yr";
+          fixEl.textContent = topFix;
+
+          let riskLabel = "Low";
+          let riskClass = "diag-risk-low";
+          if (checkedCount >= 4 || minSum >= 900) {
+            riskLabel = "Critical";
+            riskClass = "diag-risk-critical";
+            setDynamicCta(
+              "audit99",
+              "https://gabbler407.gumroad.com/l/aws-finops-audit-99?wanted=true",
+              "Critical Waste — Book $99 48h Async Audit →",
+              "btn-primary",
+              "Critical multi-layer waste · Pays for itself in days (3× guarantee)"
+            );
+          } else if (checkedCount >= 2) {
+            riskLabel = "High";
+            riskClass = "diag-risk-high";
+            setDynamicCta(
+              "audit99",
+              "https://gabbler407.gumroad.com/l/aws-finops-audit-99?wanted=true",
+              "Fix High Waste — Book $99 48h Async Audit →",
+              "btn-primary",
+              "High waste detected · 3× savings guarantee or 100% refund"
+            );
+          } else if (checkedCount === 1) {
+            riskLabel = "Medium";
+            riskClass = "diag-risk-medium";
+            setDynamicCta(
+              "pro7",
+              "https://gabbler407.gumroad.com/l/aws-finops-guard-pro?wanted=true",
+              "Run $7 DIY Scan + Terraform Fixes (Guard Pro) →",
+              "btn-solar",
+              "Targeted leak · Unlock local HCL auto-remediation & SARIF for $7 one-time"
+            );
+          } else {
+            setDynamicCta(
+              "pro7",
+              "https://gabbler407.gumroad.com/l/aws-finops-guard-pro?wanted=true",
+              "Verify Locally with FinOps Guard Pro ($7) →",
+              "btn-solar",
+              "Low apparent risk · Keep CI/CD PR cost gates active for $7 one-time"
+            );
+          }
+          riskEl.textContent = "Risk: " + riskLabel;
+          riskEl.className = "diag-risk-pill " + riskClass;
+        };
+
+        diagInputs.forEach((input) => input.addEventListener("change", updateDiagnostic));
+        updateDiagnostic();
+
+        if (copyUvxBtn && uvxCode) {
+          copyUvxBtn.addEventListener("click", async () => {
+            try {
+              await navigator.clipboard.writeText(uvxCode.textContent.trim());
+              const prev = copyUvxBtn.textContent;
+              copyUvxBtn.textContent = "Copied ✓";
+              setTimeout(() => { copyUvxBtn.textContent = prev; }, 2200);
+            } catch (_) {
+              copyUvxBtn.textContent = "Select & Copy";
+            }
+          });
+        }
       }
     })();
   </script>
