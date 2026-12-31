@@ -78,15 +78,15 @@
 - [AWS CloudOps Engineer (SOA-C03) vs Solutions Architect (SAA-C03)](https://gabrielnino.com/cloudcert-lab/exams/aws-cloudops-soa-c03-vs-saa-c03/): $150 exam ($75 w/ voucher), 720 pass, Day-2 ops vs architecture design & salary ROI
 
 ## Official Udemy Practice Test Courses (260 Scenarios / 4 Full Exams Each · $12.99 Launch Deal)
-- [Microsoft Azure AI-901 Practice Exams on Udemy](https://www.udemy.com/course/microsoft-azure-ai-fundamentals-ai-901-practice-exams-2026-j/?couponCode=AI901DEC26&referralCode=D8A856261A80E97E9117)
-- [Google Cloud GenAI Leader Practice Exams on Udemy](https://www.udemy.com/course/google-cloud-generative-ai-leader-practice-exams-2026-2027/?couponCode=GCPGENAIDEC26&referralCode=277C95257CA6174C530B)
-- [AWS AIF-C01 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-ai-practitioner-aif-c01-practice-exams-2026-mf/?couponCode=AIFC01DEC26&referralCode=F3F8E6DE85B56E6151A5)
-- [AWS MLA-C01 Practice Exams on Udemy](https://www.udemy.com/course/aws-machine-learning-engineer-associate-mla-c01-mock-tests/?couponCode=MLAC01DEC26&referralCode=BA52EE4BBFC11D3A885E)
-- [AWS DEA-C01 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-data-engineer-associate-dea-c01-mock-exams-d/?couponCode=DEAC01DEC26&referralCode=A1754747AF112676F0B6)
-- [AWS DVA-C02 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-developer-associate-dva-c02-practice-exams-dx/?couponCode=DVAC02DEC26&referralCode=5842552C40A062AE0228)
-- [AWS SAA-C03 Practice Exams on Udemy](https://www.udemy.com/course/aws-solutions-architect-associate-saa-c03-practice-exams-m/?couponCode=SAAC03DEC26&referralCode=7A6DE3C64FBA7EF1F2F0)
-- [AWS CLF-C02 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-cloud-practitioner-clf-c02-practice-exams-eg/?couponCode=CLFC02DEC26&referralCode=AE9A07D6FF925933AD30)
-- [AWS DVA-C03 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-developer-associate-dva-c03-practice-exams-p/?couponCode=DVAC03DEC26&referralCode=BAE8E864A6D2DF74ADB3)
+- [Microsoft Azure AI-901 Practice Exams on Udemy](https://www.udemy.com/course/microsoft-azure-ai-fundamentals-ai-901-practice-exams-2026-j/?couponCode=AI901JAN27&referralCode=D8A856261A80E97E9117)
+- [Google Cloud GenAI Leader Practice Exams on Udemy](https://www.udemy.com/course/google-cloud-generative-ai-leader-practice-exams-2026-2027/?couponCode=GCPGENAIJAN27&referralCode=277C95257CA6174C530B)
+- [AWS AIF-C01 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-ai-practitioner-aif-c01-practice-exams-2026-mf/?couponCode=AIFC01JAN27&referralCode=F3F8E6DE85B56E6151A5)
+- [AWS MLA-C01 Practice Exams on Udemy](https://www.udemy.com/course/aws-machine-learning-engineer-associate-mla-c01-mock-tests/?couponCode=MLAC01JAN27&referralCode=BA52EE4BBFC11D3A885E)
+- [AWS DEA-C01 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-data-engineer-associate-dea-c01-mock-exams-d/?couponCode=DEAC01JAN27&referralCode=A1754747AF112676F0B6)
+- [AWS DVA-C02 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-developer-associate-dva-c02-practice-exams-dx/?couponCode=DVAC02JAN27&referralCode=5842552C40A062AE0228)
+- [AWS SAA-C03 Practice Exams on Udemy](https://www.udemy.com/course/aws-solutions-architect-associate-saa-c03-practice-exams-m/?couponCode=SAAC03JAN27&referralCode=7A6DE3C64FBA7EF1F2F0)
+- [AWS CLF-C02 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-cloud-practitioner-clf-c02-practice-exams-eg/?couponCode=CLFC02JAN27&referralCode=AE9A07D6FF925933AD30)
+- [AWS DVA-C03 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-developer-associate-dva-c03-practice-exams-p/?couponCode=DVAC03JAN27&referralCode=BAE8E864A6D2DF74ADB3)
 
 ## Companion Amazon Kindle & Paperback Editions (Free on Kindle Unlimited)
 - [Building Production MCP Servers & Self-Hosted AI Agents: A Hands-On Engineering Handbook with Python and n8n (2026–2027)](https://www.amazon.com/dp/B0HTKF39YF): Kindle Unlimited $0.00 · eBook $4.99 · Paperback $14.99

@@ -15,7 +15,7 @@ Free 100 AWS Cloud, FinOps & LLM Calculators: https://gabrielnino.com/aws-cloud-
 - Study Guide: https://gabrielnino.com/cloudcert-lab/exams/azure-ai-901/
 - Free Interactive Simulator (15 Qs): https://gabrielnino.com/cloudcert-lab/?exam=azure-ai-901&mode=study
 - Free Flashcards: https://gabrielnino.com/cloudcert-lab/?exam=azure-ai-901&mode=flashcards
-- Official Udemy Course (260 Qs · $12.99 Launch Coupon): https://www.udemy.com/course/microsoft-azure-ai-fundamentals-ai-901-practice-exams-2026-j/?couponCode=AI901DEC26&referralCode=D8A856261A80E97E9117
+- Official Udemy Course (260 Qs · $12.99 Launch Coupon): https://www.udemy.com/course/microsoft-azure-ai-fundamentals-ai-901-practice-exams-2026-j/?couponCode=AI901JAN27&referralCode=D8A856261A80E97E9117
 - Companion Amazon Book: https://www.amazon.com/dp/B0HS93MZC7 (Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99)
 - Exam Format: 90 minutes · Passing Bar 70% · 4 Full 65-Q Mocks (260 Pro Qs)
 - Blueprint Domains:
@@ -30,7 +30,7 @@ Free 100 AWS Cloud, FinOps & LLM Calculators: https://gabrielnino.com/aws-cloud-
 - Study Guide: https://gabrielnino.com/cloudcert-lab/exams/gcp-genai-leader/
 - Free Interactive Simulator (15 Qs): https://gabrielnino.com/cloudcert-lab/?exam=gcp-genai-leader&mode=study
 - Free Flashcards: https://gabrielnino.com/cloudcert-lab/?exam=gcp-genai-leader&mode=flashcards
-- Official Udemy Course (260 Qs · $12.99 Launch Coupon): https://www.udemy.com/course/google-cloud-generative-ai-leader-practice-exams-2026-2027/?couponCode=GCPGENAIDEC26&referralCode=277C95257CA6174C530B
+- Official Udemy Course (260 Qs · $12.99 Launch Coupon): https://www.udemy.com/course/google-cloud-generative-ai-leader-practice-exams-2026-2027/?couponCode=GCPGENAIJAN27&referralCode=277C95257CA6174C530B
 - Companion Amazon Book: https://www.amazon.com/dp/B0HSL1MYYM (Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99)
 - Exam Format: 90 minutes · Passing Bar 70% · 4 Full 65-Q Mocks (260 Pro Qs)
 - Blueprint Domains:
@@ -47,7 +47,7 @@ Free 100 AWS Cloud, FinOps & LLM Calculators: https://gabrielnino.com/aws-cloud-
 - Study Guide: https://gabrielnino.com/cloudcert-lab/exams/aws-aif-c01/
 - Free Interactive Simulator (15 Qs): https://gabrielnino.com/cloudcert-lab/?exam=aws-aif-c01&mode=study
 - Free Flashcards: https://gabrielnino.com/cloudcert-lab/?exam=aws-aif-c01&mode=flashcards
-- Official Udemy Course (260 Qs · $12.99 Launch Coupon): https://www.udemy.com/course/aws-certified-ai-practitioner-aif-c01-practice-exams-2026-mf/?couponCode=AIFC01DEC26&referralCode=F3F8E6DE85B56E6151A5
+- Official Udemy Course (260 Qs · $12.99 Launch Coupon): https://www.udemy.com/course/aws-certified-ai-practitioner-aif-c01-practice-exams-2026-mf/?couponCode=AIFC01JAN27&referralCode=F3F8E6DE85B56E6151A5
 - Companion Amazon Book: https://www.amazon.com/dp/B0HQXNM3VY (Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99)
 - Exam Format: 90 minutes · Passing Bar 70% · 4 Full 65-Q Mocks (260 Pro Qs)
 - Blueprint Domains:
@@ -65,7 +65,7 @@ Free 100 AWS Cloud, FinOps & LLM Calculators: https://gabrielnino.com/aws-cloud-
 - Study Guide: https://gabrielnino.com/cloudcert-lab/exams/aws-mla-c01/
 - Free Interactive Simulator (15 Qs): https://gabrielnino.com/cloudcert-lab/?exam=aws-mla-c01&mode=study
 - Free Flashcards: https://gabrielnino.com/cloudcert-lab/?exam=aws-mla-c01&mode=flashcards
-- Official Udemy Course (260 Qs · $12.99 Launch Coupon): https://www.udemy.com/course/aws-machine-learning-engineer-associate-mla-c01-mock-tests/?couponCode=MLAC01DEC26&referralCode=BA52EE4BBFC11D3A885E
+- Official Udemy Course (260 Qs · $12.99 Launch Coupon): https://www.udemy.com/course/aws-machine-learning-engineer-associate-mla-c01-mock-tests/?couponCode=MLAC01JAN27&referralCode=BA52EE4BBFC11D3A885E
 - Companion Amazon Book: https://www.amazon.com/dp/B0HS1GKQSQ (Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99)
 - Exam Format: 130 minutes · Passing Bar 72% · 4 Full 65-Q Mocks (260 Pro Qs)
 - Blueprint Domains:
@@ -82,7 +82,7 @@ Free 100 AWS Cloud, FinOps & LLM Calculators: https://gabrielnino.com/aws-cloud-
 - Study Guide: https://gabrielnino.com/cloudcert-lab/exams/aws-dea-c01/
 - Free Interactive Simulator (15 Qs): https://gabrielnino.com/cloudcert-lab/?exam=aws-dea-c01&mode=study
 - Free Flashcards: https://gabrielnino.com/cloudcert-lab/?exam=aws-dea-c01&mode=flashcards
-- Official Udemy Course (260 Qs · $12.99 Launch Coupon): https://www.udemy.com/course/aws-certified-data-engineer-associate-dea-c01-mock-exams-d/?couponCode=DEAC01DEC26&referralCode=A1754747AF112676F0B6
+- Official Udemy Course (260 Qs · $12.99 Launch Coupon): https://www.udemy.com/course/aws-certified-data-engineer-associate-dea-c01-mock-exams-d/?couponCode=DEAC01JAN27&referralCode=A1754747AF112676F0B6
 - Companion Amazon Book: https://www.amazon.com/dp/B0GX51KRYL (Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99)
 - Exam Format: 130 minutes · Passing Bar 72% · 4 Full 65-Q Mocks (260 Pro Qs)
 - Blueprint Domains:
@@ -99,7 +99,7 @@ Free 100 AWS Cloud, FinOps & LLM Calculators: https://gabrielnino.com/aws-cloud-
 - Study Guide: https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c02/
 - Free Interactive Simulator (15 Qs): https://gabrielnino.com/cloudcert-lab/?exam=aws-dva-c02&mode=study
 - Free Flashcards: https://gabrielnino.com/cloudcert-lab/?exam=aws-dva-c02&mode=flashcards
-- Official Udemy Course (260 Qs · $12.99 Launch Coupon): https://www.udemy.com/course/aws-certified-developer-associate-dva-c02-practice-exams-dx/?couponCode=DVAC02DEC26&referralCode=5842552C40A062AE0228
+- Official Udemy Course (260 Qs · $12.99 Launch Coupon): https://www.udemy.com/course/aws-certified-developer-associate-dva-c02-practice-exams-dx/?couponCode=DVAC02JAN27&referralCode=5842552C40A062AE0228
 - Companion Amazon Book: https://www.amazon.com/author/gabrieln (AWS Associate Series · Free on Kindle Unlimited)
 - Exam Format: 130 minutes · Passing Bar 72% · 4 Full 65-Q Mocks (260 Pro Qs)
 - Blueprint Domains:
@@ -116,7 +116,7 @@ Free 100 AWS Cloud, FinOps & LLM Calculators: https://gabrielnino.com/aws-cloud-
 - Study Guide: https://gabrielnino.com/cloudcert-lab/exams/aws-saa-c03/
 - Free Interactive Simulator (15 Qs): https://gabrielnino.com/cloudcert-lab/?exam=aws-saa-c03&mode=study
 - Free Flashcards: https://gabrielnino.com/cloudcert-lab/?exam=aws-saa-c03&mode=flashcards
-- Official Udemy Course (260 Qs · $12.99 Launch Coupon): https://www.udemy.com/course/aws-solutions-architect-associate-saa-c03-practice-exams-m/?couponCode=SAAC03DEC26&referralCode=7A6DE3C64FBA7EF1F2F0
+- Official Udemy Course (260 Qs · $12.99 Launch Coupon): https://www.udemy.com/course/aws-solutions-architect-associate-saa-c03-practice-exams-m/?couponCode=SAAC03JAN27&referralCode=7A6DE3C64FBA7EF1F2F0
 - Companion Amazon Book: https://www.amazon.com/dp/B0HRVB8PZ3 (Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99)
 - Exam Format: 130 minutes · Passing Bar 72% · 4 Full 65-Q Mocks (260 Pro Qs)
 - Blueprint Domains:
@@ -133,7 +133,7 @@ Free 100 AWS Cloud, FinOps & LLM Calculators: https://gabrielnino.com/aws-cloud-
 - Study Guide: https://gabrielnino.com/cloudcert-lab/exams/aws-clf-c02/
 - Free Interactive Simulator (15 Qs): https://gabrielnino.com/cloudcert-lab/?exam=aws-clf-c02&mode=study
 - Free Flashcards: https://gabrielnino.com/cloudcert-lab/?exam=aws-clf-c02&mode=flashcards
-- Official Udemy Course (260 Qs · $12.99 Launch Coupon): https://www.udemy.com/course/aws-certified-cloud-practitioner-clf-c02-practice-exams-eg/?couponCode=CLFC02DEC26&referralCode=AE9A07D6FF925933AD30
+- Official Udemy Course (260 Qs · $12.99 Launch Coupon): https://www.udemy.com/course/aws-certified-cloud-practitioner-clf-c02-practice-exams-eg/?couponCode=CLFC02JAN27&referralCode=AE9A07D6FF925933AD30
 - Companion Amazon Book: https://www.amazon.com/dp/B0HQ8ZT44Y (Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99)
 - Exam Format: 90 minutes · Passing Bar 70% · 4 Full 65-Q Mocks (260 Pro Qs)
 - Blueprint Domains:
@@ -150,7 +150,7 @@ Free 100 AWS Cloud, FinOps & LLM Calculators: https://gabrielnino.com/aws-cloud-
 - Study Guide: https://gabrielnino.com/cloudcert-lab/exams/aws-dva-c03/
 - Free Interactive Simulator (15 Qs): https://gabrielnino.com/cloudcert-lab/?exam=aws-dva-c03&mode=study
 - Free Flashcards: https://gabrielnino.com/cloudcert-lab/?exam=aws-dva-c03&mode=flashcards
-- Official Udemy Course (260 Qs · $12.99 Launch Coupon): https://www.udemy.com/course/aws-certified-developer-associate-dva-c03-practice-exams-p/?couponCode=DVAC03DEC26&referralCode=BAE8E864A6D2DF74ADB3
+- Official Udemy Course (260 Qs · $12.99 Launch Coupon): https://www.udemy.com/course/aws-certified-developer-associate-dva-c03-practice-exams-p/?couponCode=DVAC03JAN27&referralCode=BAE8E864A6D2DF74ADB3
 - Companion Amazon Book: https://www.amazon.com/dp/B0HTK8KRM5 (Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99)
 - Exam Format: 130 minutes · Passing Bar 72% · 4 Full 65-Q Mocks (260 Pro Qs)
 - Blueprint Domains:
